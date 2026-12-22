@@ -33436,7 +33436,7 @@ yS:function yS(a,b,c){this.c=a
 this.d=b
 this.a=c},
 am1:function am1(){},
-b1O(b6,b7,b8,b9,c0,c1,c2,c3,c4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6='<g transform="rotate(',a7={},a8=b6!=="sir",a9=c1?"#2f6f7e":"#ec5a86",b0=c1?"#e2b03a":"#ffc233",b1=a8?"#8a3ea6":"#a9cbf2",b2=new A.aYk(),b3=new A.aYi(b2,b1),b4=new A.aYl(b2),b5=a8?'<path d="M294 152Q330 134 366 152Q378 162 384 262H276Q282 162 294 152Z" fill="'+a9+'"/><path d="M300 148Q344 196 384 262H358Q326 208 294 156Z" fill="'+b0+'"/><path d="M302 154Q344 202 378 262" stroke="#ff8a1f" stroke-width="2" fill="none" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M280 238H382" stroke="#ffc233" stroke-width="7"/><path d="M280 244H382" stroke="#ff8a1f" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M316 141Q330 153 344 141" stroke="#ffc233" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="330" cy="150" r="3" fill="#ff5a5f"/>':'<path d="M294 152Q330 136 366 152Q378 162 382 262H278Q282 162 294 152Z" fill="#a9cbf2"/><path d="M298 154Q312 148 318 150L330 186L342 150Q348 148 362 154Q372 166 376 262H284Q288 166 298 154Z" fill="#2d4a7a"/><path d="M318 142L330 156L322 160Z M342 142L330 156L338 160Z" fill="#ffffff"/><path d="M330 156L326 168L330 190L334 168Z" fill="#e8574a"/><rect x="346" y="176" width="14" height="10" rx="2" fill="#3c5d93"/><path d="M350 170V180" stroke="#ffc233" stroke-width="2.4" stroke-linecap="round"/>'
+b1O(b6,b7,b8,b9,c0,c1,c2,c3,c4,c5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6='<g transform="rotate(',a7={},a8=b6!=="sir",a9=c1?"#2f6f7e":"#ec5a86",b0=c1?"#e2b03a":"#ffc233",b1=a8?"#8a3ea6":"#a9cbf2",b2=new A.aYk(),b3=new A.aYi(b2,b1),b4=new A.aYl(b2),b5=a8?'<path d="M294 152Q330 134 366 152Q378 162 384 262H276Q282 162 294 152Z" fill="'+a9+'"/><path d="M300 148Q344 196 384 262H358Q326 208 294 156Z" fill="'+b0+'"/><path d="M302 154Q344 202 378 262" stroke="#ff8a1f" stroke-width="2" fill="none" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M280 238H382" stroke="#ffc233" stroke-width="7"/><path d="M280 244H382" stroke="#ff8a1f" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M316 141Q330 153 344 141" stroke="#ffc233" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="330" cy="150" r="3" fill="#ff5a5f"/>':'<path d="M294 152Q330 136 366 152Q378 162 382 262H278Q282 162 294 152Z" fill="#a9cbf2"/><path d="M298 154Q312 148 318 150L330 186L342 150Q348 148 362 154Q372 166 376 262H284Q288 166 298 154Z" fill="#2d4a7a"/><path d="M318 142L330 156L322 160Z M342 142L330 156L338 160Z" fill="#ffffff"/><path d="M330 156L326 168L330 190L334 168Z" fill="#e8574a"/><rect x="346" y="176" width="14" height="10" rx="2" fill="#3c5d93"/><path d="M350 170V180" stroke="#ffc233" stroke-width="2.4" stroke-linecap="round"/>'
 if(a8)s='<ellipse cx="330" cy="90" rx="40" ry="41" fill="#211a24"/><path d="M292 96Q288 122 300 132L306 104Z M368 96Q372 122 360 132L354 104Z" fill="#211a24"/><circle cx="362" cy="58" r="15" fill="#211a24"/>'+(c1?"":'<g fill="#fff"><circle cx="352" cy="49" r="3.4"/><circle cx="360" cy="45" r="3.4"/><circle cx="368" cy="47" r="3.4"/><circle cx="373" cy="54" r="3.4"/></g><g fill="#ffc233"><circle cx="352" cy="49" r="1.2"/><circle cx="360" cy="45" r="1.2"/><circle cx="368" cy="47" r="1.2"/><circle cx="373" cy="54" r="1.2"/></g>')
 else s='<path d="M295 98Q290 52 332 50Q373 54 365 98Q363 80 352 72Q332 66 312 72Q300 80 295 98Z" fill="#211a24"/>'
 r=a8?'<path d="M298 92Q298 56 330 56Q362 56 362 92Q356 70 332 66Q330 69 328 66Q306 70 298 92Z" fill="#211a24"/><path d="M312 62Q322 58 330 60" stroke="#fff" stroke-opacity=".28" stroke-width="3" fill="none" stroke-linecap="round"/>':'<path d="M298 86Q300 56 336 54Q364 56 365 84Q358 68 342 66Q326 64 318 76Q312 64 298 86Z" fill="#211a24"/><path d="M318 76Q320 62 334 57" stroke="#4a3c4c" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M326 58Q340 54 352 60" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none" stroke-linecap="round"/>'
@@ -33445,10 +33445,10 @@ if(b8==="point")a7.b=-2.5
 if(b8==="chin"||b7==="thinking"){a7.b=-2
 a7.a=-2.5}q=b8==="ear"
 if(q)a7.b=2
-p=new A.aYj(a7,c0,b2,b7,c1)
+p=new A.aYj(a7,c0,b2,b7,c1,c4)
 o=new A.aYm(b2)
 n=new A.aYo(a7,b2)
-m=new A.aYn(a7,a8,c0,c1,b2)
+m=new A.aYn(a7,a8,c0,c1,c4,b2)
 l=b7!=="laugh"
 if(!l||b7==="proud")k=J.m4(o.$1(318),o.$1(342))
 else if(b7==="wink")k=B.d.V(J.m4(o.$1(318),p.$1(342)),m.$2(342,1))
@@ -33465,13 +33465,13 @@ if(!e||b7==="thinking")h="M335 78Q343 71 351 76"
 d=b7==="surprised"
 if(d||b7==="excited"){i="M309 78Q317 72 325 76"
 h="M335 76Q343 72 351 78"}c=a8?'<g fill="none" stroke="#7a4a2e" stroke-width="1.7" opacity=".9"><circle cx="318" cy="97" r="10.5"/><circle cx="342" cy="97" r="10.5"/><path d="M328.5 96Q330 94 331.5 96"/></g>':'<g fill="none" stroke="#24304f" stroke-width="2"><rect x="306.5" y="89" width="23" height="16" rx="5"/><rect x="330.5" y="89" width="23" height="16" rx="5"/><path d="M329.5 95H330.5"/></g>'
-if(c4)b=c2?'<ellipse cx="330" cy="116" rx="6.2" ry="5.2" fill="#9a2f45"/><ellipse cx="330" cy="119" rx="3.8" ry="2.2" fill="#ff8f9a"/>':'<path d="M324 115Q330 119 336 115" stroke="#9a2f45" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+if(c5)b=c2?'<ellipse cx="330" cy="116" rx="6.2" ry="5.2" fill="#9a2f45"/><ellipse cx="330" cy="119" rx="3.8" ry="2.2" fill="#ff8f9a"/>':'<path d="M324 115Q330 119 336 115" stroke="#9a2f45" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
 else if(!l||b7==="excited")b='<path d="M318 111Q330 128 342 111Z" fill="#9a2f45"/><ellipse cx="330" cy="120.5" rx="5" ry="3" fill="#ff8f9a"/><path d="M320 112H340" stroke="#fff" stroke-width="2.2" opacity=".9"/>'
 else if(j)b='<path d="M323 116Q330 114 337 116" stroke="#9a2f45" stroke-width="2.8" fill="none" stroke-linecap="round"/>'
 else if(d)b='<ellipse cx="330" cy="117" rx="4.4" ry="5.4" fill="#9a2f45"/>'
 else b=!e||b7==="thinking"?'<path d="M325 116Q331 113 336 116" stroke="#9a2f45" stroke-width="2.6" fill="none" stroke-linecap="round"/>':'<path d="M320 112Q330 122 340 112" stroke="#9a2f45" stroke-width="2.8" fill="none" stroke-linecap="round"/>'
 a=B.b.n(A.b(["laugh","proud","excited","wink","kind","happy"],t.s),b7)
-if(c1)a0=a?0.25:0.12
+if(c1||c4)a0=a?0.3:0.15
 else a0=a?0.5:0.28
 l=A.d(a0)
 a1=a8?'<circle cx="330" cy="75" r="2.8" fill="#e0283f"/><g fill="#ffc233"><circle cx="297" cy="108" r="2.6"/><path d="M293 110h8l-4 7.5z"/><circle cx="363" cy="108" r="2.6"/><path d="M359 110h8l-4 7.5z"/></g>':'<path d="M320 109Q330 103 340 109Q335 112 330 110Q325 112 320 109Z" fill="#211a24"/>'
@@ -33480,7 +33480,7 @@ else if(f)a2='<text x="372" y="62" font-family="NunitoSans, sans-serif" font-wei
 else{j=b7==="thinking"?'<g fill="#fff" stroke="#c9d6ee" stroke-width="1.2"><circle cx="372" cy="70" r="3"/><circle cx="380" cy="60" r="4.5"/><circle cx="391" cy="47" r="7"/></g>':""
 a2=j}if(q)a3=-6
 else if(g||f)a3=5
-else{q=c4?c3*3:0
+else{q=c5?c3*3:0
 a3=q}q=A.d(b2.$1(a3))
 switch(b8){case"point":a4=a6+A.d(b2.$1(-6-4*c3))+' 296 154)">'+A.d(b3.$7(296,154,266,148,240,124,'<path d="M240 124L176 84" stroke="#8a5a33" stroke-width="4.5" stroke-linecap="round"/><circle cx="176" cy="84" r="3.4" fill="#f4f1de"/>'))+"</g>"
 break
@@ -33559,21 +33559,23 @@ aYk:function aYk(){},
 aYi:function aYi(a,b){this.a=a
 this.b=b},
 aYl:function aYl(a){this.a=a},
-aYj:function aYj(a,b,c,d,e){var _=this
+aYj:function aYj(a,b,c,d,e,f){var _=this
 _.a=a
 _.b=b
 _.c=c
 _.d=d
-_.e=e},
+_.e=e
+_.f=f},
 aYm:function aYm(a){this.a=a},
 aYo:function aYo(a,b){this.a=a
 this.b=b},
-aYn:function aYn(a,b,c,d,e){var _=this
+aYn:function aYn(a,b,c,d,e,f){var _=this
 _.a=a
 _.b=b
 _.c=c
 _.d=d
-_.e=e},
+_.e=e
+_.f=f},
 KQ(a){var s=0,r=A.p(t.H),q,p
 var $async$KQ=A.l(function(b,c){if(b===1)return A.m(c,r)
 for(;;)switch(s){case 0:s=3
@@ -116598,10 +116600,10 @@ A.aNL.prototype={
 $0(){return this.a.f=!1},
 $S:0}
 A.a3k.prototype={
-K(a){var s,r,q,p,o,n,m,l,k=null,j="happy",i='viewBox="150 0 250 262"',h='viewBox="262 22 136 140"',g=B.d.fJ(A.b1O("didi",j,"rest",0,!1,!1,!1,0,!1),i,h),f=this.c
+K(a){var s,r,q,p,o,n,m,l,k=null,j="happy",i='viewBox="150 0 250 262"',h='viewBox="262 22 136 140"',g=B.d.fJ(A.b1O("didi",j,"rest",0,!1,!1,!1,0,!1,!1),i,h),f=this.c
 g=A.ZT(g,B.L,B.f_,f?118:210,k)
 s=A.c4(k,k,f?6:14)
-r=B.d.fJ(A.b1O("sir",j,"rest",0,!1,!1,!1,0,!1),i,h)
+r=B.d.fJ(A.b1O("sir",j,"rest",0,!1,!1,!1,0,!1,!1),i,h)
 q=t.p
 p=A.cm(A.b([g,s,A.ZT(r,B.L,B.f_,f?112:200,k)],q),B.fc,B.ft,B.B,0)
 g=f?26:48
@@ -119472,7 +119474,7 @@ $0(){return this.a.z5(this.b)},
 $S:0}
 A.aPn.prototype={
 $2(a,b){var s=null,r=b.b
-return A.a0(r!=null&&r.length!==0?"TuitionPal version "+A.d(r)+" \xb7 web 1441":"",s,s,s,B.ab2,B.c5,s,s)},
+return A.a0(r!=null&&r.length!==0?"TuitionPal version "+A.d(r)+" \xb7 web 1442":"",s,s,s,B.ab2,B.c5,s,s)},
 $S:753}
 A.vB.prototype={
 ad(){return new A.Ok(A.b([],t.c))}}
@@ -121000,7 +121002,7 @@ g=l.f
 f=l.ax
 e=l.r
 l=e&&!l.w&&(s.f&1)===0
-e=A.ZT(A.b1O(i,k,h,g,s.r,f==="grown",l,d.d,e),B.qp,B.f_,c,c)
+e=A.ZT(A.b1O(i,k,h,g,s.r,f==="grown",l,d.d,f==="middle",e),B.qp,B.f_,c,c)
 l=e}p=A.qN(0,A.jh(c,A.a_p(B.h9,q,A.KR(l,new A.k(0,j))),B.U,!1,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,p,c,c,c,c,c,c,!1,B.c0),a,c,c,0,c,b*250/480)
 j=A.e_(99)
 s=s.a.c
@@ -121039,7 +121041,7 @@ A.aYj.prototype={
 $2$s(a,b){var s,r,q,p,o,n,m,l=this,k=l.a,j=a+k.b,i=97+k.a
 if(l.b){k=l.c
 return'<path d="M'+A.d(k.$1(j-5))+" "+A.d(k.$1(i))+"Q"+A.d(k.$1(j))+" "+A.d(k.$1(i+2.5))+" "+A.d(k.$1(j+5))+" "+A.d(k.$1(i))+'" stroke="#2a2140" stroke-width="2.4" fill="none" stroke-linecap="round"/>'}s=l.d==="excited"&&!l.e
-r=l.e?0.8:1
+r=l.e||l.f?0.85:1
 k=l.c
 q=A.d(k.$1(j))
 p=A.d(k.$1(i))
@@ -121059,7 +121061,7 @@ return'<path d="M'+A.d(s.$1(a-6.5+r.b))+" "+A.d(s.$1(94+r.a))+"H"+A.d(s.$1(a+6.5
 $S:139}
 A.aYn.prototype={
 $2(a,b){var s,r,q=this
-if(q.b&&!q.c&&!q.d){s=q.e
+if(q.b&&!q.c&&!q.d&&!q.e){s=q.f
 r=q.a
 r='<path d="M'+A.d(s.$1(a+b*4.6+r.b))+" "+A.d(s.$1(91.8+r.a))+"l"+A.d(b*2.6)+" -2.2M"+A.d(s.$1(a+b*5.4+r.b))+" "+A.d(s.$1(94.4+r.a))+"l"+A.d(b*2.8)+' -1" stroke="#2a2140" stroke-width="1.5" stroke-linecap="round"/>'
 s=r}else s=""
