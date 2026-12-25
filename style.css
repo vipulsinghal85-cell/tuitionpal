@@ -311,3 +311,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 @media (max-width: 480px) { .numbers { grid-template-columns: 1fr; } }
 
 .langhead { margin: 26px auto 10px; font-weight: 800; color: var(--ink); max-width: 60ch; }
+
+.soon { margin-top: 22px; background: #FFF4C2; border: 2px solid #F59E0B; border-radius: 18px; padding: 16px 18px; }
+.soon p { margin: 8px 0 0; color: var(--ink); line-height: 1.5; }
+.soonbadge { display: inline-block; background: #F59E0B; color: #1a1200; font-weight: 800; font-size: 13px; border-radius: 20px; padding: 3px 12px; }
