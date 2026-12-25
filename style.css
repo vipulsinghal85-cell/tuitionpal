@@ -299,3 +299,13 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 
 .allin { margin: 14px 0 0; display: inline-block; background: #fff; color: var(--ink); border-radius: 14px; padding: 12px 18px; font-size: clamp(15px, 1.7vw, 18px); font-weight: 600; line-height: 1.5; box-shadow: 0 2px 0 rgba(122,62,0,.25); }
 .allin strong { color: #0A7A4F; font-weight: 900; white-space: nowrap; }
+
+.numhead { margin: 44px 0 16px; font-size: clamp(20px, 2.4vw, 26px); color: var(--ink); }
+.numbers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; }
+.numbers li { background: #fff; border: 2px solid #E8EDF6; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.numbers b { font-size: clamp(30px, 3.6vw, 40px); font-weight: 900; color: var(--navy, #1E3A8A); line-height: 1; }
+.numbers span { color: var(--ink); line-height: 1.45; flex: 1; }
+.numbers a { font-size: 13px; color: #5B6478; text-decoration: underline; text-underline-offset: 2px; }
+.numbers a:focus-visible { outline: 3px solid #1E3A8A; outline-offset: 2px; }
+@media (max-width: 860px) { .numbers { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .numbers { grid-template-columns: 1fr; } }
