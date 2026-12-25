@@ -41,6 +41,7 @@ p { margin: 0 0 1em; }
 .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 18px; height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 900; font-size: 21px; }
+.brand .h { color: var(--sun); }
 .brand img { width: 38px; height: 38px; border-radius: 11px; }
 .nav { display: flex; gap: 22px; margin-left: auto; align-items: center; }
 .nav a { text-decoration: none; color: var(--ink); font-weight: 700; font-size: 16px; }
