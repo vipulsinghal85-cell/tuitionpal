@@ -39,9 +39,9 @@
   <tr><td>Child profile</td><td>First name, class, board, school, city, state, age, language (optional fields can be left blank)</td><td>So the teacher teaches at the right level, syllabus and language</td></tr>
   <tr><td>Homework</td><td>Photos of the school diary, homework or notebook pages; homework tasks</td><td>So the teacher can help with the right questions</td></tr>
   <tr><td>Lessons</td><td>What the child types or says to the teacher, and the teacher's replies, while a lesson is running</td><td>To teach. See section 4 for what is kept</td></tr>
-  <tr><td>Lesson records</td><td>Short lesson summaries, an unfinished-lesson recap, quiz and speaking scores, study and voice minutes used each day</td><td>Progress reports for you, resuming a lesson, daily limits</td></tr>
+  <tr><td>Lesson records</td><td>Short lesson summaries, an unfinished-lesson recap, quiz and speaking scores, study and voice minutes used each day</td><td>Progress reports, resuming a lesson and daily limits</td></tr>
   <tr><td>Payments</td><td>Plan bought, amount, date, payment ID, and a device identifier</td><td>Billing, refunds, and keeping the trial week to once per family and per phone</td></tr>
-  <tr><td>Safety</td><td>Safety alerts and strikes for abusive language</td><td>To keep children safe and tell you</td></tr>
+  <tr><td>Safety</td><td>Safety alerts and strikes for abusive language</td><td>To keep children safe and to alert you</td></tr>
   <tr><td>TV</td><td>A code linking the TV to your account, and basic error logs from the TV app</td><td>To run lessons on the family TV and fix problems</td></tr>
 </table>
 <p>We do not collect your child's precise location, contacts, or biometric data. The teacher is instructed not to ask children for personal details, and to tell a child not to share them.</p>
@@ -56,7 +56,7 @@
 
 <h2>4. Lessons, voice and what is kept</h2>
 <ul>
-  <li><b>Live voice calls are not recorded.</b> The child's voice is sent to our AI provider to understand it and to make the teacher's voice, and is not stored by us.</li>
+  <li><b>Live voice calls are not recorded.</b> The child's voice is sent to our AI provider so the teacher can understand it and reply aloud. We do not store it.</li>
   <li><b>Speaking practice recordings</b> are processed to give feedback and then deleted. We keep the scores and feedback.</li>
   <li><b>The full chat is not stored on our servers.</b> The app keeps the latest lesson on the device for up to 12 hours so a child can continue it.</li>
   <li><b>What we keep:</b> a short summary of each lesson, a recap of an unfinished lesson, quiz and speaking scores and minutes used.</li>
@@ -67,7 +67,7 @@
   <tr><th>Provider</th><th>What they do</th><th>Data they handle</th></tr>
   <tr><td>Google (Gemini API, Vertex AI, Cloud Text-to-Speech)</td><td>The AI teacher: understanding speech and photos, writing replies, speaking</td><td>Lesson messages, homework photos, voice during a lesson</td></tr>
   <tr><td>Supabase</td><td>Database, sign-in and secure file storage, hosted in Mumbai, India</td><td>Account, profile and lesson-record data</td></tr>
-  <tr><td>Razorpay</td><td>Payments by UPI, card and net banking</td><td>Payment details. We never see your card or bank details</td></tr>
+  <tr><td>Razorpay</td><td>Payments by UPI, card and net banking</td><td>Payment details. We never see your card or bank details.</td></tr>
   <tr><td>GitHub Pages</td><td>Hosting this website and the web app's files</td><td>No personal data</td></tr>
 </table>
 <p>We use Google's paid AI services. Under Google's terms for paid services, the content we send is not used to train Google's models. Our providers process data only to provide their service to us. Some may process data outside India.</p>
