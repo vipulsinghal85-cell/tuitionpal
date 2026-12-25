@@ -433,3 +433,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .plan .litebox { margin: 6px 0 18px; background: #F1F6FF; border: 1px dashed #B9CCF0; border-radius: 14px; padding: 12px 14px; font-size: 15px; color: #374151; }
 .plan .litebox p { margin: 0 0 8px; } .plan .litebox p:last-child { margin: 0; }
 .plan .litebox b { color: var(--navy); }
+
+.vshead .yes .duo { display: inline-flex; }
+.vshead .yes .duo img { width: 44px; height: 44px; border-radius: 50%; background: #FFE9A8; object-fit: cover; object-position: 50% 8%; border: 2px solid #fff; }
+.vshead .yes .duo img + img { margin-left: -12px; background: #D6ECFF; }
