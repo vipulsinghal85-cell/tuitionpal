@@ -276,11 +276,11 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .vsgrid .no { color: #6B7280; }
 .vshead .no { color: #6B7280; }
 .vsgrid .yes { color: var(--teal); font-weight: 800; }
-.vsgrid li .no::before { content: "✕ "; color: #B8BEC9; font-weight: 900; }
+.vsgrid li .no::before { content: "– "; color: #B8BEC9; font-weight: 900; }
 .vsgrid li .yes::before { content: "✓ "; font-weight: 900; }
 .punch { margin: 26px 0 0; font-size: clamp(20px, 2.4vw, 26px); font-weight: 900; color: var(--ink); }
 @media (max-width: 700px) {
   .vshead { display: none; }
   .vsgrid li { grid-template-columns: 1fr; gap: 4px; }
-  .vsgrid li .no::after { content: " (chat app)"; color: #9AA1AD; font-weight: 400; }
+  .vsgrid li .no::after { content: " (do-it-yourself chat app)"; color: #9AA1AD; font-weight: 400; }
 }
