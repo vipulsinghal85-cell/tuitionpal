@@ -284,3 +284,6 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid li { grid-template-columns: 1fr; gap: 4px; }
   .vsgrid li .no::after { content: " (do-it-yourself chat app)"; color: #9AA1AD; font-weight: 400; }
 }
+.vsgrid li.star { background: #FFF6E0; margin: 0 -22px; padding: 16px 22px; border-radius: 16px; }
+.vsgrid li.star .yes { font-size: 17.5px; }
+@media (max-width: 700px) { .vsgrid li.star { margin: 0 -12px; padding: 14px 12px; } }
