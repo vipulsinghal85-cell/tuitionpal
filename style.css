@@ -334,7 +334,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid { padding: 16px 14px 8px; }
   .vsgrid li { gap: 8px; padding: 14px 0; }
   .vsgrid li .no::after { content: none; }
-  .vsgrid li .no::before { content: "AI chat"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
+  .vsgrid li .no::before { content: "Any other AI chat platform"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
 }
 
 .famsave { display: inline-block; margin: 10px auto 0; background: #FFF4C2; border: 2px solid var(--sun); border-radius: 999px; padding: 8px 18px; font-size: 17px; color: var(--ink); }
@@ -363,4 +363,8 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vshead { position: static; }
   .vsgrid li { padding: 14px 10px; }
   .vsgrid li b { font-size: 17px; }
+}
+@media (max-width: 760px) {
+  .vsgrid li .no { flex-direction: column; gap: 4px; }
+  .vsgrid li .no::before { align-self: flex-start; }
 }
