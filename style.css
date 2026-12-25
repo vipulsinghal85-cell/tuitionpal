@@ -417,3 +417,12 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .ticks .sub li { position: relative; padding-left: 18px; margin: 4px 0; font-size: .97em; }
 .ticks .sub li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--sun); }
 .newtag { display: inline-block; background: #FFE9A8; color: #7A4A00; font-size: 12px; font-weight: 900; border-radius: 999px; padding: 1px 8px; vertical-align: 2px; }
+
+/* Plan highlights under the prices heading */
+.planperks { list-style: none; margin: 18px auto 6px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1000px; text-align: left; }
+.planperks li { display: flex; gap: 10px; align-items: flex-start; background: #fff; border-radius: 16px; padding: 12px 14px; font-size: 15px; line-height: 1.45; color: #374151; box-shadow: 0 6px 16px rgba(30,41,90,.08); }
+.planperks li i { font-style: normal; font-size: 22px; line-height: 1; flex: none; margin-top: 1px; }
+.planperks li b { color: var(--navy); }
+.planperks li.fam { background: #FFF4C2; border: 2px solid var(--sun); }
+.planperks li.fam b { color: #0A7A4F; }
+@media (max-width: 800px) { .planperks { grid-template-columns: 1fr; } }
