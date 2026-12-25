@@ -284,9 +284,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid li { grid-template-columns: 1fr; gap: 4px; }
   .vsgrid li .no::after { content: " (do-it-yourself chat app)"; color: #9AA1AD; font-weight: 400; }
 }
-.vsgrid li { margin: 0 -22px; padding: 14px 22px; border-radius: 12px; }
-.vsgrid li:nth-child(odd) { background: #FFF8E8; }
-@media (max-width: 700px) { .vsgrid li { margin: 0 -12px; padding: 14px 12px; } }
+
 
 /* Proof cards in the "why" section */
 .proof { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
@@ -318,3 +316,23 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 
 .pains .n4 { background: #E3F4EC; } .pains .n5 { background: #E4ECFB; } .pains .n6 { background: #FCE4EC; }
 .pains .n4 .ic { background: var(--grass); } .pains .n5 .ic { background: var(--navy); } .pains .n6 .ic { background: #D6336C; }
+
+/* Chat app comparison: a cleaner, two-tone table */
+.vsgrid { padding: 22px 26px 14px; }
+.vshead { border-bottom: 0; padding: 0 0 12px; align-items: center; }
+.vshead .no, .vshead .yes { justify-self: start; border-radius: 999px; padding: 8px 16px; font-size: 14.5px; }
+.vshead .no { background: #EEF0F4; color: #4B5563; }
+.vshead .yes { background: var(--grass); color: #fff; box-shadow: 0 6px 14px rgba(5,150,105,.25); }
+.vsgrid li { padding: 12px 0; border-bottom: 1px dashed #E3E6EC; align-items: center; }
+.vsgrid li b { font-size: 16.5px; display: flex; align-items: center; gap: 10px; }
+.vsgrid li b::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); flex: none; }
+.vsgrid li .no { color: #6B7280; display: flex; gap: 10px; align-items: flex-start; }
+.vsgrid li .no::before { content: "–"; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #EEF0F4; color: #9AA1AD; font-weight: 900; flex: none; font-size: 14px; }
+.vsgrid li .yes { color: #04573F; font-weight: 700; background: #E6F6EF; border-radius: 14px; padding: 10px 14px; display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+.vsgrid li .yes::before { content: "✓"; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--grass); color: #fff; font-weight: 900; flex: none; font-size: 13px; margin-top: 1px; }
+@media (max-width: 700px) {
+  .vsgrid { padding: 16px 14px 8px; }
+  .vsgrid li { gap: 8px; padding: 14px 0; }
+  .vsgrid li .no::after { content: none; }
+  .vsgrid li .no::before { content: "Chat app"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
+}
