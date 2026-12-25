@@ -1,58 +1,286 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-IN">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/tuitionpal/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="My HomeTeacher: Didi and Sir, friendly AI teachers who help your child with school homework.">
-
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="My HomeTeacher">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>My HomeTeacher</title>
-  <link rel="manifest" href="manifest.json">
+<meta charset="utf-8">
+<script>
+  // Sign-in and payment returns, and old app links, go straight to the app.
+  (function () {
+    var s = location.search, h = location.hash;
+    if (/[?&](code|error|error_description|paid|token_hash|type|tv)=/.test(s) || /^#(\/|access_token|refresh_token|error)/.test(h)) {
+      location.replace("app/" + s + h);
+    }
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My HomeTeacher: a patient home teacher for every child, Nursery to Class 12</title>
+<meta name="description" content="Ma'am and Sir are friendly AI home teachers for Nursery to Class 12. Homework help, school chapters, quizzes and speaking practice, in English, Hindi, Hinglish and 11 more Indian languages, on phone, web and TV. Start with a 7-day trial week for ₹59.">
+<meta property="og:title" content="My HomeTeacher: Ma'am and Sir, home teachers for every child">
+<meta property="og:description" content="Homework help, chapters, quizzes and speaking practice for Nursery to Class 12. Start with 7 days for ₹59.">
+<meta property="og:image" content="https://vipulsinghal85-cell.github.io/tuitionpal/img/lineup.webp">
+<meta name="theme-color" content="#1E3A8A">
+<link rel="icon" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="">My HomeTeacher</a>
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#teachers">Teachers</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">Questions</a>
+      <a class="btn btn-main" href="app/">Open the app</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Nursery to Class 12 · every subject</span>
+      <h1>A patient home teacher, <span>every evening.</span></h1>
+      <p class="lead">Ma'am and Sir sit with your child for homework, explain school chapters step by step, give quizzes, and help them speak with confidence. They follow your school board and speak your language, on phone, web and TV.</p>
+      <div class="btn-row">
+        <a class="btn btn-main" href="app/">Start 7 days for ₹59</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="note">No free trial and no hidden costs. The ₹59 covers the voice teacher for a full week.</p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="board">Namaste! Aaj ka homework kya hai?<small>Let's do it together, one step at a time.</small></div>
+      <img class="t t1" src="img/hero_maam.webp" alt="">
+      <img class="t t2" src="img/hero_sir.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <ul class="wrap">
+    <li>CBSE, ICSE and state boards</li>
+    <li>14 languages, including Hinglish</li>
+    <li>Phone, web and TV</li>
+    <li>No ads, ever</li>
+    <li>Parents see every lesson</li>
+  </ul>
+</div>
+
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">Sound familiar?</span>
+    <h2>Homework time shouldn't mean tears</h2>
+    <p class="lead">Most parents in India know the evening routine: a tired child, a full school diary, and a chapter nobody at home remembers how to explain.</p>
+    <div class="grid g3" style="margin-top:34px;text-align:left">
+      <div class="card"><div class="ico i-blush">😓</div><h3>Stuck and upset</h3><p>The child gets stuck on one question, and the whole evening goes with it.</p></div>
+      <div class="card"><div class="ico i-sun">⏰</div><h3>Parents are tired too</h3><p>After a long day, there's little time or patience left to teach maths or Sanskrit.</p></div>
+      <div class="card"><div class="ico i-sky">🏠</div><h3>Tuition isn't always there</h3><p>Tutors are costly, and they take leave for holidays, festivals and weekends. Exams don't.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="soft">
+  <div class="wrap center">
+    <span class="eyebrow">How it works</span>
+    <h2>One evening with Ma'am</h2>
+    <p class="lead">Your child just taps "Talk to Ma'am" and speaks, like talking to a teacher sitting beside them.</p>
+    <div class="steps">
+      <div class="step"><img src="img/pose_wave.webp" alt="Ma'am waving hello"><h3>Say hello</h3><p>Ma'am greets your child by name and asks what's due tomorrow.</p></div>
+      <div class="step"><img src="img/pose_think.webp" alt="Ma'am thinking"><h3>Show the diary</h3><p>A photo of the school diary or notebook becomes a homework list.</p></div>
+      <div class="step"><img src="img/pose_explain.webp" alt="Ma'am explaining"><h3>Learn step by step</h3><p>She explains, gives hints and lets the child try. She never just hands over answers.</p></div>
+      <div class="step"><img src="img/pose_praise.webp" alt="Ma'am clapping"><h3>Quiz and cheer</h3><p>A quick quiz checks it stuck. Parents get a short report.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="row">
+      <div class="pic"><div class="phone"><img src="img/n_hw.webp" alt="Homework help screen in the app"></div></div>
+      <div>
+        <span class="eyebrow">Homework and school chapters</span>
+        <h2>Help with the exact homework from school</h2>
+        <p class="lead">Ma'am and Sir know your child's class, board and books, so help matches what the school teaches.</p>
+        <ul class="ticks">
+          <li><b>Photo of the diary</b> turns into a homework list, with reminders at 7 pm.</li>
+          <li><b>Check my notebook:</b> snap the work and get gentle corrections.</li>
+          <li><b>Chapters from the child's own books</b>, explained in small steps with examples.</li>
+          <li><b>Chapter tests and quizzes</b>, with scores saved for parents.</li>
+          <li>Buttons like "I don't understand", "Give me a hint" and "Explain with an example".</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row flip">
+      <div class="pic">
+        <div class="fb">
+          <h4>Speaking feedback: "My favourite festival"</h4>
+          <div class="bar">Clarity <i><b style="width:80%"></b></i> 8/10</div>
+          <div class="bar">Fluency <i><b style="width:70%"></b></i> 7/10</div>
+          <div class="bar">Grammar <i><b style="width:60%"></b></i> 6/10</div>
+          <div class="bar">Confidence <i><b style="width:90%"></b></i> 9/10</div>
+          <div class="tip"><b>Try this:</b> "We goes to my nani's house" → "We <u>go</u> to my nani's house." Slow down a little at the end of each sentence.</div>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow" style="background:var(--skill-soft);color:#4F36B8">Confidence to speak</span>
+        <h2>Speaking practice, in any language</h2>
+        <p class="lead">Your child reads aloud or speaks on a topic, after a "Ready, Steady, Go!" countdown. Then Ma'am gives feedback a child can act on.</p>
+        <ul class="ticks">
+          <li>Scores for clarity, fluency, grammar and confidence.</li>
+          <li>The exact words to fix, with the correct sentence.</li>
+          <li>Tips on pace, pauses and pronunciation.</li>
+          <li>English, Hindi, Sanskrit, or any language your child is learning.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teachers" class="soft">
+  <div class="wrap center">
+    <span class="eyebrow">Teachers who grow with your child</span>
+    <h2>Meet Ma'am and Sir</h2>
+    <p class="lead">Friendly and patient, never tired and never cross. The teachers change look and style as your child moves from Nursery to Class 12: playful for little ones, sharper and exam-focused for seniors.</p>
+    <img class="lineup" src="img/lineup.webp" alt="Ma'am and Sir in different looks for different classes and subjects" >
+    <div class="langs">
+      <span>English</span><span>Hinglish</span><span>हिन्दी</span><span>ਪੰਜਾਬੀ</span><span>বাংলা</span><span>मराठी</span><span>ગુજરાતી</span><span>தமிழ்</span><span>తెలుగు</span><span>ಕನ್ನಡ</span><span>മലയാളം</span><span>ଓଡ଼ିଆ</span><span>অসমীয়া</span><span>اردو</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="row">
+      <div class="pic"><div class="phone"><img src="img/n_home.webp" alt="The child's home screen with Ma'am"></div></div>
+      <div>
+        <span class="eyebrow">Always there</span>
+        <h2>Compared with home tuition</h2>
+        <table class="vs">
+          <tr><th></th><th>Home tutor</th><th>My HomeTeacher</th></tr>
+          <tr><td><b>When</b></td><td>Fixed days. Takes leave on holidays and festivals</td><td>Every day, whenever homework happens</td></tr>
+          <tr><td><b>Subjects</b></td><td>Often one or two</td><td>Every subject, every chapter</td></tr>
+          <tr><td><b>Patience</b></td><td>Depends on the day</td><td>Explains again and again, happily</td></tr>
+          <tr><td><b>Language</b></td><td>Usually one</td><td>14 languages, including Hinglish</td></tr>
+          <tr><td><b>Parents see</b></td><td>Little</td><td>Every lesson, quiz and minute</td></tr>
+          <tr><td><b>Cost</b></td><td>Often thousands a month</td><td>From ₹499 a month</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="promise">
+      <span class="eyebrow">For parents</span>
+      <h2>You stay in charge</h2>
+      <div class="grid g3">
+        <div class="card"><h3>📊 Reports every day</h3><p>What was studied, quiz scores and minutes used, for each child.</p></div>
+        <div class="card"><h3>⏳ Study-time limits</h3><p>Set a daily limit. The teacher tells your child when time is up.</p></div>
+        <div class="card"><h3>🛡️ Safety alerts</h3><p>If a child sounds upset or unsafe, the lesson stops and you are told.</p></div>
+        <div class="card"><h3>🚫 No ads, no selling</h3><p>No ads, ever. Your family's data is never sold or used for advertising.</p></div>
+        <div class="card"><h3>🔇 Calls are not recorded</h3><p>Voice is processed live and not stored. We keep short lesson summaries only.</p></div>
+        <div class="card"><h3>📺 Learn on the TV</h3><p>Premium families can open lessons on the family TV, Samsung or Android TV.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Plans</span>
+      <h2>Simple prices, all including GST</h2>
+      <p class="lead">Every family starts with a 7-day trial week. We charge only for the voice teacher, and it still costs less than one week of tuition.</p>
+    </div>
+    <div class="trial">
+      <div class="price">₹59<small>for 7 days</small></div>
+      <div><h3>Trial week</h3><p>Homework help, chapters and tests, talking with the everyday voice, and a 5-minute live call. Once per family and per phone.</p></div>
+      <a class="btn btn-sun" href="app/">Start the trial week</a>
+    </div>
+    <div class="grid g2">
+      <div class="plan">
+        <h3>Lite</h3>
+        <div class="amt">₹499</div>
+        <div class="per">a month, any class · ₹5,489 a year</div>
+        <ul class="ticks">
+          <li>Talk: tap Talk and speak; the teacher answers in a clear voice</li>
+          <li>150 talking minutes a month, up to 15 a day</li>
+          <li>15 minutes of live calls a month</li>
+          <li>Typing help any time, within your study-time limit</li>
+          <li>3 photos a day: diary, homework or notebook checks</li>
+          <li>Phone and web app</li>
+        </ul>
+        <a class="btn btn-ghost" href="app/">Choose Lite</a>
+      </div>
+      <div class="plan pop">
+        <h3>Premium</h3>
+        <div class="amt">from ₹899</div>
+        <div class="per">a month, by class</div>
+        <table class="ptable">
+          <tr><td>Nursery to Class 5</td><td>₹899</td></tr>
+          <tr><td>Classes 6 to 8</td><td>₹1,099</td></tr>
+          <tr><td>Classes 9 and 10</td><td>₹1,299</td></tr>
+          <tr><td>Classes 11 and 12</td><td>₹1,599</td></tr>
+          <tr><td>Family: all your children</td><td>₹2,099</td></tr>
+        </table>
+        <ul class="ticks">
+          <li>Live calls: talk naturally, like a video call, and interrupt any time</li>
+          <li>The warmest teacher voice</li>
+          <li>200 to 450 talking minutes a month by class (Family: 600 shared)</li>
+          <li>Unlimited photo checks</li>
+          <li>Phone, web and the TV app</li>
+        </ul>
+        <a class="btn btn-main" href="app/">Choose Premium</a>
+      </div>
+    </div>
+    <p class="fine center">Yearly plans cost the same as 11 months. Plans are paid in advance for 1 month or 1 year and don't renew by themselves. Pay securely by UPI, card or net banking through Razorpay. See our <a href="refund/">refund policy</a>.</p>
+  </div>
+</section>
+
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Questions</span><h2>Parents often ask</h2></div>
+    <div class="faq">
+      <details><summary>Is it a real teacher?</summary><p>No. Ma'am and Sir are AI teachers built for Indian school children. They are patient and careful, but like any teacher they can sometimes make a mistake, so please check important work. They support school and tuition; they don't replace them.</p></details>
+      <details><summary>Will it just give my child the answers?</summary><p>No. The teacher guides your child to the answer with hints and small steps, and asks them to try. It won't write essays or projects for a child to hand in as their own.</p></details>
+      <details><summary>Which classes, boards and subjects?</summary><p>Nursery to Class 12, every school subject, for CBSE (NCERT), ICSE and state boards. You choose your child's class and board when you add them.</p></details>
+      <details><summary>Which languages can the teacher speak?</summary><p>English (North or South Indian accent), Hinglish, Hindi, Punjabi, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Odia, Assamese and Urdu. Speaking practice works in any language your child is learning.</p></details>
+      <details><summary>Why ₹59 and not a free trial?</summary><p>The voice teacher costs us money for every minute a child talks. A small ₹59 for a full week keeps the trial fair for every family and keeps our prices low. It's charged once, and doesn't turn into a plan by itself.</p></details>
+      <details><summary>Is my child safe? What do you keep?</summary><p>There are no ads and no strangers, ever. Live calls are not recorded. We keep short lesson summaries, quiz scores and minutes used so you can see progress. If a child sounds upset or unsafe, the lesson stops and you are alerted. Read our <a href="privacy/">privacy policy</a>.</p></details>
+      <details><summary>Which devices does it work on?</summary><p>Android phones, any web browser on a phone or computer, and Samsung and Android TVs (TV is on Premium).</p></details>
+      <details><summary>Can I get a refund?</summary><p>Yes, on a first plan payment within 7 days, and always for failed or double payments. See the <a href="refund/">refund policy</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>Give your child a teacher who's always there</h2>
+      <p class="lead">Start with 7 days for ₹59. Nothing renews by itself: the trial simply ends.</p>
+      <div class="btn-row"><a class="btn btn-main" href="app/">Open My HomeTeacher</a></div>
+      <div class="duo"><img src="img/pose_wave.webp" alt=""><img src="img/hero_sir.webp" alt=""></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="./"><img src="img/icon.png" alt="">My HomeTeacher</a>
+        <p>AI home teachers for Nursery to Class 12. Run by Vipul Singhal (My HomeTeacher), Dehradun, Uttarakhand, India.</p>
+      </div>
+      <div><h4>The app</h4><a href="app/">Open the app</a><a href="#plans">Plans and prices</a><a href="#faq">Questions</a></div>
+      <div><h4>Help and policies</h4><a href="contact/">Contact us</a><a href="privacy/">Privacy policy</a><a href="terms/">Terms of use</a><a href="refund/">Refund and cancellation</a></div>
+    </div>
+    <div class="copy">© 2026 Vipul Singhal (My HomeTeacher). All rights reserved.</div>
+  </div>
+</footer>
 </body>
 </html>
