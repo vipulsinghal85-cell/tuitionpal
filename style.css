@@ -334,9 +334,33 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid { padding: 16px 14px 8px; }
   .vsgrid li { gap: 8px; padding: 14px 0; }
   .vsgrid li .no::after { content: none; }
-  .vsgrid li .no::before { content: "Chat app"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
+  .vsgrid li .no::before { content: "AI chat"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
 }
 
 .famsave { display: inline-block; margin: 10px auto 0; background: #FFF4C2; border: 2px solid var(--sun); border-radius: 999px; padding: 8px 18px; font-size: 17px; color: var(--ink); }
 .famsave b { color: #0A7A4F; }
 .ptable .famrow td { font-weight: 900; color: #0A7A4F; }
+
+/* Livelier comparison */
+.vsgrid { padding: 26px 28px 18px; border: 3px solid #fff; background: linear-gradient(180deg,#FFFFFF 0%,#FFFBF0 100%); }
+.vshead { padding: 4px 10px 14px; }
+.vshead .no { font-size: 15px; padding: 10px 18px; }
+.vshead .no i { font-style: normal; margin-right: 4px; }
+.vshead .yes { font-size: 17px; padding: 6px 20px 6px 6px; display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg,#059669,#0EA371); }
+.vshead .yes img { width: 44px; height: 44px; border-radius: 50%; background: #FFE9A8; object-fit: cover; object-position: top; border: 2px solid #fff; }
+.vsgrid li { border-radius: 16px; padding: 12px 10px; border-bottom: 0; margin: 4px 0; transition: background .2s; }
+.vsgrid li:nth-child(odd) { background: #FFF7E3; }
+.vsgrid li b::before { content: none; }
+.vsgrid li b { font-size: 17px; }
+.vic { font-style: normal; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 14px; font-size: 22px; flex: none; background: #FFE9A8; box-shadow: 0 4px 10px rgba(122,62,0,.12); }
+.vsgrid li:nth-child(5n+2) .vic { background: #D6ECFF; }
+.vsgrid li:nth-child(5n+3) .vic { background: #FFD9E4; }
+.vsgrid li:nth-child(5n+4) .vic { background: #E5DCFF; }
+.vsgrid li:nth-child(5n+5) .vic { background: #D4F5E4; }
+.vsgrid li .no { opacity: .85; }
+.vsgrid li .yes { background: #DDF5EA; border: 2px solid #A7E3C6; box-shadow: 0 6px 14px rgba(5,150,105,.12); font-size: 16.5px; }
+@media (max-width: 760px) {
+  .vshead { position: static; }
+  .vsgrid li { padding: 14px 10px; }
+  .vsgrid li b { font-size: 17px; }
+}
