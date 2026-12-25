@@ -419,10 +419,17 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .newtag { display: inline-block; background: #FFE9A8; color: #7A4A00; font-size: 12px; font-weight: 900; border-radius: 999px; padding: 1px 8px; vertical-align: 2px; }
 
 /* Plan highlights under the prices heading */
-.planperks { list-style: none; margin: 18px auto 6px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1000px; text-align: left; }
-.planperks li { display: flex; gap: 10px; align-items: flex-start; background: #fff; border-radius: 16px; padding: 12px 14px; font-size: 15px; line-height: 1.45; color: #374151; box-shadow: 0 6px 16px rgba(30,41,90,.08); }
-.planperks li i { font-style: normal; font-size: 22px; line-height: 1; flex: none; margin-top: 1px; }
-.planperks li b { color: var(--navy); }
-.planperks li.fam { background: #FFF4C2; border: 2px solid var(--sun); }
-.planperks li.fam b { color: #0A7A4F; }
-@media (max-width: 800px) { .planperks { grid-template-columns: 1fr; } }
+.planperks { list-style: none; margin: 22px auto 8px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1040px; text-align: left; }
+.planperks li { position: relative; display: grid; grid-template-columns: 52px 1fr; grid-template-rows: auto auto; column-gap: 14px; align-items: center; border-radius: 20px; padding: 16px 18px; box-shadow: 0 10px 24px rgba(30,41,90,.10); }
+.planperks li i { grid-row: 1 / span 2; font-style: normal; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; font-size: 26px; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,.06); }
+.planperks li b { font-size: 17px; color: var(--navy); line-height: 1.25; }
+.planperks li span { font-size: 14.5px; color: #4B5563; line-height: 1.45; margin-top: 2px; }
+.planperks .pk1 { background: #E8F1FF; }
+.planperks .pk2 { background: #FFF2C6; border: 2px solid var(--sun); }
+.planperks .pk2 b { color: #0A7A4F; }
+.planperks .pk3 { background: #E3F7EC; }
+@media (max-width: 860px) { .planperks { grid-template-columns: 1fr; max-width: 520px; } }
+
+.plan .litebox { margin: 6px 0 18px; background: #F1F6FF; border: 1px dashed #B9CCF0; border-radius: 14px; padding: 12px 14px; font-size: 15px; color: #374151; }
+.plan .litebox p { margin: 0 0 8px; } .plan .litebox p:last-child { margin: 0; }
+.plan .litebox b { color: var(--navy); }
