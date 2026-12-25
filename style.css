@@ -287,3 +287,12 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .vsgrid li.star { background: #FFF6E0; margin: 0 -22px; padding: 16px 22px; border-radius: 16px; }
 .vsgrid li.star .yes { font-size: 17.5px; }
 @media (max-width: 700px) { .vsgrid li.star { margin: 0 -12px; padding: 14px 12px; } }
+
+/* Proof cards in the "why" section */
+.proof { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+.pf { background: var(--ink); color: #fff; border-radius: 20px; padding: 20px; }
+.pf b { display: block; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.1; color: #FFD27A; margin-bottom: 8px; }
+.pf p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.5; color: #E4EAF8; }
+.pf small { font-size: 13px; color: #A9B6D3; } .pf small a { color: #A9B6D3; }
+@media (max-width: 960px) { .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .proof { grid-template-columns: 1fr; } }
