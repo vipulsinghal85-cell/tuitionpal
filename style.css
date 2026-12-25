@@ -336,3 +336,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid li .no::after { content: none; }
   .vsgrid li .no::before { content: "Chat app"; width: auto; height: auto; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 800; color: #6B7280; }
 }
+
+.famsave { display: inline-block; margin: 10px auto 0; background: #FFF4C2; border: 2px solid var(--sun); border-radius: 999px; padding: 8px 18px; font-size: 17px; color: var(--ink); }
+.famsave b { color: #0A7A4F; }
+.ptable .famrow td { font-weight: 900; color: #0A7A4F; }
