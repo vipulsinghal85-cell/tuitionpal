@@ -126526,8 +126526,8 @@ $0(){A.bw(this.a,!1).bR(null)
 return null},
 $S:0}
 A.aVW.prototype={
-$1(a){var s=null,r=this.a,q=A.x(r?"Sign out of the guest account?":"Sign out?",s,s,s,s,s,s,s),p=A.x(r?"You are trying My HomeTeacher without an account. If you sign out, your children, homework and reports here are lost for good, because a guest account cannot be opened again. Tap Cancel to keep using them.":"You can sign in again any time with the same Google account or email.",s,s,s,s,s,s,s),o=A.cr(B.fc,s,s,new A.aVU(a),s,s),n=r?A.dG(B.tV,s,s,s,s,s,s,s):s
-return A.i5(A.b([o,A.e7(A.x(r?"Sign out and lose it":"Sign out",s,s,s,s,s,s,s),new A.aVV(a),n)],t.p),s,p,q)},
+$1(a){var s=null,r=this.a,q=A.x(r?"Sign out of the guest account?":"Sign out?",s,s,s,s,s,s,s),p=A.x(r?"You're using My HomeTeacher as a guest, without an account. If you sign out, your children's details, homework and reports will be deleted, and you can't get them back. To keep them, tap Cancel.":"You can sign in again any time with the same Google account or email.",s,s,s,s,s,s,s),o=A.cr(B.fc,s,s,new A.aVU(a),s,s),n=r?A.dG(B.tV,s,s,s,s,s,s,s):s
+return A.i5(A.b([o,A.e7(A.x(r?"Sign out and delete":"Sign out",s,s,s,s,s,s,s),new A.aVV(a),n)],t.p),s,p,q)},
 $S:40}
 A.aVU.prototype={
 $0(){A.bw(this.a,!1).bR(!1)
@@ -126754,7 +126754,7 @@ $0(){return this.a.A_(this.b)},
 $S:0}
 A.aWh.prototype={
 $2(a,b){var s=null,r=b.b
-return A.x(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1508":"",s,s,s,B.Il,B.bx,s,s)},
+return A.x(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1509":"",s,s,s,B.Il,B.bx,s,s)},
 $S:794}
 A.rS.prototype={
 ac(){var s=t.XE,r=A.b([],s),q=A.b([],t.Y),p=A.b5P("hinglish"),o=A.b([],t.s),n=A.b8I(),m=A.bdi()
