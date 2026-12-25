@@ -395,3 +395,20 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .cmp .ck, .cmp .cx { width: 24px; height: 24px; font-size: 13px; }
   .cmph { font-size: 19px; }
 }
+
+/* New this month */
+.whatsnew { padding: 54px 0 46px; background: linear-gradient(180deg, #FFF8E6 0%, #FFFFFF 100%); }
+.whatsnew h2 { margin: 4px 0 26px; }
+.newgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.newgrid li { background: #fff; border-radius: 22px; padding: 22px 22px 20px; box-shadow: 0 12px 28px rgba(30,41,90,.10); border: 2px solid transparent; }
+.newgrid li i { font-style: normal; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; font-size: 28px; margin-bottom: 12px; }
+.newgrid h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); line-height: 1.25; }
+.newgrid p { margin: 0; color: #4B5563; font-size: 15.5px; line-height: 1.55; }
+.newgrid .n1 i { background: #FFE9A8; } .newgrid .n1 { border-color: #FFE9A8; }
+.newgrid .n2 i { background: #D4F5E4; }
+.newgrid .n3 i { background: #E5DCFF; }
+.newgrid .n4 i { background: #D6ECFF; }
+.newgrid .n5 i { background: #FFD9E4; } .newgrid .n5 { border-color: #FFD9E4; }
+.newgrid .n6 i { background: #D4F5E4; }
+@media (max-width: 900px) { .newgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .newgrid { grid-template-columns: 1fr; } .whatsnew { padding: 40px 0 34px; } }
