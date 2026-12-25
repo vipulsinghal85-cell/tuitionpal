@@ -33043,7 +33043,7 @@ afh:function afh(a){this.a=a},
 afi:function afi(){},
 wX:function wX(a,b){this.a=a
 this.b=b},
-aCQ(a){return B.b.kG(B.a_b,new A.aCR(a),new A.aCS(a))},
+aCQ(a){return B.b.kG(B.a_c,new A.aCR(a),new A.aCS(a))},
 byJ(a){var s=J.i4(t.j.a(a.h(0,"alternates")),new A.aKz(),t.Rq)
 s=A.a4(s,s.$ti.i("aw.E"))
 return new A.pQ(s,B.e.cd(A.ec(a.h(0,"resultType"))))},
@@ -35888,7 +35888,7 @@ r="tc"+c9+A.d(d1.h(0,a2))
 d3=d3+A.b0(s,A.X(d1.h(0,a5)),a1)+('<clipPath id="'+r+'"><path d="'+s+'"/></clipPath><g clip-path="url(#'+r+')">')
 if(d1.h(0,a6)!=null){for(q=62;q<240;q+=12){d2=A.X(d1.h(0,a6))
 d3+='<path d="'+("M"+q+" 190V342")+'" stroke="'+d2+c7}for(p=196;p<342;p+=12){d2=A.X(d1.h(0,a6))
-d3+='<path d="'+("M62 "+p+"H238")+'" stroke="'+d2+c7}}if(d1.h(0,a7)!=null)for(o=0;o<10;++o){n=B.ZM[o]
+d3+='<path d="'+("M62 "+p+"H238")+'" stroke="'+d2+c7}}if(d1.h(0,a7)!=null)for(o=0;o<10;++o){n=B.ZN[o]
 d3+='<circle cx="'+n[0]+'" cy="'+n[1]+'" r="3.2" fill="'+A.d(d1.h(0,a7))+'" opacity=".9"/><circle cx="'+n[0]+'" cy="'+n[1]+'" r="6.5" fill="none" stroke="'+A.d(d1.h(0,a7))+'" stroke-width="1" opacity=".55"/>'}d3+=A.cI("M200 214C220 222 230 240 232 270L238 342H206C210 300 208 250 200 214Z",A.X(d1.h(0,"sh")),0.75)+"</g>"
 if(J.c(d1.h(0,a2),a8)){if(J.c(d1.h(0,"neck"),"mandarin"))d3+=A.b0(a9,A.X(d1.h(0,a5)),1.6)+A.bv("M150 204V252",b0,1.4,a1)+b1
 else d3=J.c(d1.h(0,"neck"),"round")?d3+(A.b0("M132 192Q150 212 168 192Z",d0.h(0,a0),1.6)+A.bv("M150 210V236",A.X(d1.h(0,"sh")),1.6,a1)):d3+A.b0("M134 192L150 218L166 192Z",d0.h(0,a0),1.6)
@@ -41890,7 +41890,7 @@ aGD(a,b,c){var s,r,q,p,o,n,m,l=this.auU(c.c)
 for(s=l.length,r=A.W(a).i("aC<1>"),q=r.i("H.E"),p=0;p<s;++p){o=A.a4(new A.aC(a,new A.alJ(l[p],b),r),q)
 if(o.length!==0)return B.b.gO(this.a1i(o,b))}n=this.a1i(a,b)
 if(n.length===1)return B.b.gO(n)
-for(p=0;p<7;++p){m=A.btG(n,new A.alK(B.ZG[p]))
+for(p=0;p<7;++p){m=A.btG(n,new A.alK(B.ZH[p]))
 if(m!=null)return m}return B.b.gO(n)},
 auU(a){var s,r,q
 if(B.lh.av(a)){s=B.lh.h(0,a)
@@ -62181,7 +62181,7 @@ r=A.l_(B.a5q,B.j,r==null?1:r)
 r.toString
 q=p.ah(q.gp())
 if(q==null)q=1
-return A.a1w(A.bgQ(null,B.t,new A.AE(q,B.a_g,new A.dz(B.Kt,this.e)),s,1,B.abp),r)}}
+return A.a1w(A.bgQ(null,B.t,new A.AE(q,B.a_h,new A.dz(B.Kt,this.e)),s,1,B.abp),r)}}
 A.RN.prototype={
 l(){var s=this,r=s.bH$
 if(r!=null)r.M(s.ghj())
@@ -68359,7 +68359,7 @@ A.aZb.prototype={
 $2(a,b){return this.a.q$.cD(a,this.b)},
 $S:21}
 A.a3t.prototype={
-gMW(){return B.ZF},
+gMW(){return B.ZG},
 Sy(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -73171,7 +73171,7 @@ A.aZq.prototype={
 $0(){return A.b([],t.q1)},
 $S:323}
 A.a4l.prototype={
-gMW(){return B.ZW},
+gMW(){return B.ZX},
 Sy(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -74398,7 +74398,7 @@ return 28}return B.wP[b-1]},
 a1x(a){if(a<10)return"0"+a
 return""+a},
 U6(a){var s=B.l2[a.gd_()-1]
-return B.ZB[a.gyT()-1]+", "+s+" "+a.gey()+", "+a.gdG()},
+return B.ZC[a.gyT()-1]+", "+s+" "+a.gey()+", "+a.gdG()},
 U7(a){var s=B.f.k(a.gdG())
 return B.l2[a.gd_()-1]+" "+s},
 aVt(a){var s,r,q,p,o,n,m=null
@@ -121320,7 +121320,7 @@ if(B.b.n(A.b(["9","10","11","12"],t.s),h.gl5())){c=h.gl5()
 if(h.gl5()==="11"||h.gl5()==="12"){o=h.ga2c()
 if(o==null)o="boards"}else o="boards"
 s=A.b([B.RZ],s)
-if(h.gl5()==="11"||h.gl5()==="12")B.b.E(s,B.ZV)
+if(h.gl5()==="11"||h.gl5()==="12")B.b.E(s,B.ZW)
 B.b.E(r,A.b([B.a3,A.zJ(B.X4,o,!1,s,new A.dK(c,t._b),new A.aNI(h),q)],p))}r.push(B.ed)
 c=h.ch?g:h.gaG8()
 r.push(A.e7(A.x(d?"Add child":"Save changes",g,g,g,g,g,g,g),c,g))
@@ -122070,7 +122070,7 @@ A.aON.prototype={
 $1(a){var s,r,q,p,o,n,m=null,l=this.b,k=A.x(l.h(0,"num")!=null?A.d(l.h(0,"num"))+". "+A.d(l.h(0,"name")):l.h(0,"name"),m,m,m,B.Ij,m,m,m),j=l.h(0,"num")!=null&&this.a.w.h(0,l.h(0,"book"))!=null,i=A.fJ(l.h(0,"status"))
 if(i==null)i=0
 s=A.b([],t.M9)
-for(r=t.kZ,q=0;q<4;++q){p=B.ZO[q]
+for(r=t.kZ,q=0;q<4;++q){p=B.ZP[q]
 o=[B.ac,$.jX,B.bJ,B.Y][q]
 s.push(new A.fl(q,A.x(p,m,m,m,new A.w(!0,o,m,m,m,m,m,B.ad,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m),B.bo,m,r))}r=this.a
 n=new A.r0(s,i,m,m,new A.aOy(r,l),m,m,8,m,B.HC,m,m,m,24,!1,!1,48,m,m,!1,m,m,m,m,B.bo,m,!0,m,m,m,!1,m,t.CB)
@@ -124546,7 +124546,7 @@ i=A.dG($.jX,a5,a5,a5,a5,a5,a5,a5)
 h=A.d2(B.Us,a5,a5,a4.goR()?20:26)
 p.push(new A.an(B.e2,A.c3(A.e_(h,A.x("Check my notebook",a5,a5,a5,A.bp(a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a4.goR()?15.5:18,a5,a5,a5,a5,a5,!0,a5,a5,a5,a5,a5,a5,a5,a5),a5,a5,a5),new A.avX(a4),i),j,1/0),a5))}if(a4.gPS()&&b2.length!==0&&!a4.as&&a4.am==null)p.push(a4.aAs())
 if(!a4.gPS()&&b2.length!==0&&!a4.as&&a4.am==null){j=A.b([],q)
-for(a0=0;a0<6;++a0){a2=B.a_7[a0]
+for(a0=0;a0<6;++a0){a2=B.a_8[a0]
 j.push(A.yv(a5,A.x(a2,a5,a5,a5,a5,a5,a5,a5),new A.avK(a4,a2),a5))}p.push(A.eG(j,B.aQ,4,6))}j=a4.x
 if(j!=null)i=b2.length===0||r.length!==0
 else i=!1
@@ -124708,7 +124708,7 @@ s=p.ad=!1
 if(q.d?!q.e:s){s=p.a.c.h(0,"class")
 s=s==null?null:J.cC(s)
 r=A.fq(s==null?"":s,null)
-s=(r==null?6:r)<=5?B.ZE:B.Z3}else s=A.b([],t.s)
+s=(r==null?6:r)<=5?B.ZF:B.Z3}else s=A.b([],t.s)
 p.c6=s},
 $S:0}
 A.ayt.prototype={
@@ -125487,7 +125487,7 @@ $2(a,b){var s,r,q=null,p="NunitoSans",o=this.a,n=new A.axI(o,b),m=new A.axJ()
 if(!o.ax)s="off"
 else s=o.aV?"natural":"phone"
 r=t.N
-m=A.b([new A.an(B.SM,A.x("Teacher settings",q,q,q,A.bX(22,B.o),q,q,q),q),new A.an(B.SQ,A.x("Language, Ma'am or Sir, and blackboard writing: use the language button next to Settings.",q,q,q,A.bp(q,q,B.ac,q,q,q,q,q,p,B.A,q,13,q,q,B.a4,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),m.$1("Typed answers"),new A.an(B.SL,A.x("When your child types, should the teacher also read her answer aloud?",q,q,q,A.bp(q,q,B.ac,q,q,q,q,q,p,B.A,q,13.5,q,q,B.a4,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),new A.an(B.kv,A.b9m(new A.axC(o,n),B.a_0,A.cU([s],r),!1,r),q),m.$1("Homework"),A.a15(q,new A.axD(o,n),B.ajQ,B.ajr,o.xr),A.a15(q,new A.axE(o,n),B.aiw,B.ake,o.A),m.$1("Younger children"),A.a15(q,new A.axF(o,n),B.ajj,B.ajY,o.gPS())],t.p)
+m=A.b([new A.an(B.SM,A.x("Teacher settings",q,q,q,A.bX(22,B.o),q,q,q),q),new A.an(B.SQ,A.x("Language, Ma'am or Sir, and blackboard writing: use the language button next to Settings.",q,q,q,A.bp(q,q,B.ac,q,q,q,q,q,p,B.A,q,13,q,q,B.a4,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),m.$1("Typed answers"),new A.an(B.SL,A.x("When your child types, should the teacher also read her answer aloud?",q,q,q,A.bp(q,q,B.ac,q,q,q,q,q,p,B.A,q,13.5,q,q,B.a4,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),new A.an(B.kv,A.b9m(new A.axC(o,n),B.a_1,A.cU([s],r),!1,r),q),m.$1("Homework"),A.a15(q,new A.axD(o,n),B.ajQ,B.ajr,o.xr),A.a15(q,new A.axE(o,n),B.aiw,B.ake,o.A),m.$1("Younger children"),A.a15(q,new A.axF(o,n),B.ajj,B.ajY,o.gPS())],t.p)
 if(o.y){r=o.ry
 r=!(r==="lite"||r==="trial")}else r=!1
 if(r)m.push(A.a15(q,new A.axG(o,n),B.aiK,B.ak_,o.ay))
@@ -126754,7 +126754,7 @@ $0(){return this.a.A_(this.b)},
 $S:0}
 A.aWh.prototype={
 $2(a,b){var s=null,r=b.b
-return A.x(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1509":"",s,s,s,B.Il,B.bx,s,s)},
+return A.x(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1510":"",s,s,s,B.Il,B.bx,s,s)},
 $S:794}
 A.rS.prototype={
 ac(){var s=t.XE,r=A.b([],s),q=A.b([],t.Y),p=A.b5P("hinglish"),o=A.b([],t.s),n=A.b8I(),m=A.bdi()
@@ -129494,12 +129494,12 @@ o.push(A.pg(B.Io,new A.b6C(a),r))
 return A.jl(!0,A.tf(A.f_(new A.eh(B.KS,A.bb(o,B.bl,B.k,B.m),r),r,r),B.T4,!1),!1,B.a1,!0)},
 $S:303}
 A.b6B.prototype={
-$2(a,b){var s,r,q,p,o="class",n=this.a,m=new A.Pi("Lite","\u20b9499","a month, any class",n==="lite",B.cq,B.a_j,null),l=this.b,k=l.length===1?A.kt(A.mG(B.b.gO(l).h(0,o)).a):"from \u20b9599",j=l.length
+$2(a,b){var s,r,q,p,o="class",n=this.a,m=new A.Pi("Lite","\u20b9499","a month, any class",n==="lite",B.cq,B.ZA,null),l=this.b,k=l.length===1?A.kt(A.mG(B.b.gO(l).h(0,o)).a):"from \u20b9599",j=l.length
 if(j===0)l="a month, set by your child's class"
 else if(j===1)l="a month for "+A.d(B.b.gO(l).h(0,"name"))+" ("+A.b58(B.b.gO(l).h(0,o))+")"
 else{j=A.b([],t.s)
 for(s=l.length,r=0;r<l.length;l.length===s||(0,A.v)(l),++r){q=l[r]
-j.push(A.d(q.h(0,"name"))+" ("+A.b58(q.h(0,o))+"): "+A.kt(A.mG(q.h(0,o)).a)+" a month")}l=B.b.a4(j,"\n")}p=new A.Pi("Premium",k,l,B.b.n(A.b(["single","family","yearly","staff"],t.s),n),B.cP,B.ZQ,null)
+j.push(A.d(q.h(0,"name"))+" ("+A.b58(q.h(0,o))+"): "+A.kt(A.mG(q.h(0,o)).a)+" a month")}l=B.b.a4(j,"\n")}p=new A.Pi("Premium",k,l,B.b.n(A.b(["single","family","yearly","staff"],t.s),n),B.cP,B.ZR,null)
 if(b.b<560)return A.bb(A.b([m,B.a3,p],t.p),B.q,B.k,B.m)
 return new A.Xg(A.bc(A.b([A.bS(m,1),B.f4,A.bS(p,1)],t.p),B.bl,B.k,B.m,0),null)},
 $S:810}
@@ -129877,7 +129877,7 @@ n=A.aO(r,!0,!1)
 q=q.r
 q=n.b.test(q)?B.f7:B.d0
 n=Math.max(15,this.b*0.052)
-return A.x(p,s,s,s,J.c($.SU().a,"cursive")?A.bp(s,s,B.u1,s,s,s,s,s,"PlaywriteIN",B.ZT,s,n*0.82,s,s,s,s,1.7,!0,s,s,s,s,s,s,s,s):A.bp(s,s,B.u1,s,s,s,s,s,"Kalam",B.A,s,n,s,s,s,s,1.25,!0,s,s,s,s,s,s,s,s),q,o,s)},
+return A.x(p,s,s,s,J.c($.SU().a,"cursive")?A.bp(s,s,B.u1,s,s,s,s,s,"PlaywriteIN",B.ZU,s,n*0.82,s,s,s,s,1.7,!0,s,s,s,s,s,s,s,s):A.bp(s,s,B.u1,s,s,s,s,s,"Kalam",B.A,s,n,s,s,s,s,1.25,!0,s,s,s,s,s,s,s,s),q,o,s)},
 $S:817}
 A.LT.prototype={
 ac(){var s=t.N
@@ -129969,7 +129969,7 @@ o.Q=n+(o.at-n)*0.35
 n=o.as
 o.as=n+(o.ax-n)*0.35
 if(o.a.x){if(s>=o.z){n=o.e
-p=B.ZX[n.yf(9)]
+p=B.ZY[n.yf(9)]
 if(p===o.ay)p=p==="a"?"e":"a"
 o.ay=p
 o.dx=!o.dx&&p!=="m"&&p!=="rest"
@@ -131260,7 +131260,7 @@ r=a.lS(s)
 q=a.Mt(0)
 p=c?this.asf(a.XA(q)):a.Eq(q)
 o=new A.cg($.a6().r,B.W,null,null,A.b([],t.v))
-o.sCM(B.a_9[e])
+o.sCM(B.a_a[e])
 b.y.push(o)
 b.ch=o
 A:for(n=0,m=0;n<s;++n)switch(r[n]){case 0:l=p[m]
@@ -138383,8 +138383,8 @@ B.q=new A.uM(2,"center")
 B.a6i=new A.m5(80,null)
 B.dp=new A.w(!0,null,null,null,null,null,null,B.ad,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aie=new A.a2("Reading the pages\u2026",null,B.dp,null,null,null,null,null,null,null)
-B.ZJ=s([B.a6i,B.aie],t.p)
-B.QV=new A.zi(B.a7,B.k,B.m,B.q,null,B.cu,null,0,B.ZJ,null)
+B.ZK=s([B.a6i,B.aie],t.p)
+B.QV=new A.zi(B.a7,B.k,B.m,B.q,null,B.cu,null,0,B.ZK,null)
 B.nu=new A.zm(0,"none")
 B.ut=new A.zm(1,"waiting")
 B.uu=new A.zm(2,"active")
@@ -138745,8 +138745,8 @@ B.ip=new A.GW(2,"disabled")
 B.Tx=new A.VC(null)
 B.a_p=s([0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.2126,0.7152,0.0722,0,0],t.n)
 B.Ty=new A.r3(null,null,B.a_p,B.nd)
-B.a_d=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
-B.Tz=new A.r3(null,null,B.a_d,B.nd)
+B.a_e=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
+B.Tz=new A.r3(null,null,B.a_e,B.nd)
 B.v7=new A.cD(0,"incrementable")
 B.o1=new A.cD(1,"scrollable")
 B.o2=new A.cD(10,"link")
@@ -139237,9 +139237,9 @@ B.XW=s([B.am2,B.am3,B.IK],A.ak("A<tr>"))
 B.wo=s([13,10],t.t)
 B.Y5=s([192,193,194],t.t)
 B.a_J=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.a_e=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.a_f=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.a0Z=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.Y6=s([B.a_J,B.a_e,B.a0Z],t.zg)
+B.Y6=s([B.a_J,B.a_f,B.a0Z],t.zg)
 B.Y7=s([1,2,3,0],t.t)
 B.wp=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.wq=s([218,216],t.n)
@@ -139270,10 +139270,10 @@ B.rk=new A.Qa(0,"named")
 B.Ja=new A.Qa(1,"anonymous")
 B.YT=s([B.rk,B.Ja],A.ak("A<Qa>"))
 B.l2=s(["January","February","March","April","May","June","July","August","September","October","November","December"],t.s)
-B.a_h=s([0.41233895,0.35762064,0.18051042],t.n)
+B.a_i=s([0.41233895,0.35762064,0.18051042],t.n)
 B.Zw=s([0.2126,0.7152,0.0722],t.n)
 B.a0M=s([0.01932141,0.11916382,0.95034478],t.n)
-B.YV=s([B.a_h,B.Zw,B.a0M],t.zg)
+B.YV=s([B.a_i,B.Zw,B.a0M],t.zg)
 B.ws=s([0,4,12,1,5,13,3,7,15],t.t)
 B.YZ=s([65533],t.t)
 B.Z3=s(["English","Hindi","Maths","Science","Social Studies"],t.s)
@@ -139298,18 +139298,18 @@ B.jo=new A.pS(3,"justify")
 B.a9=new A.pS(4,"start")
 B.m_=new A.pS(5,"end")
 B.Zf=s([B.d0,B.f7,B.bx,B.jo,B.a9,B.m_],A.ak("A<pS>"))
-B.ZR=s([2,1.13276676],t.n)
+B.ZS=s([2,1.13276676],t.n)
 B.Ym=s([2.18349805,1.20311921],t.n)
 B.a0g=s([2.33888662,1.28698796],t.n)
 B.a0i=s([2.48660575,1.36351941],t.n)
 B.Zn=s([2.62226596,1.44717976],t.n)
-B.ZD=s([2.7514899,1.53385819],t.n)
+B.ZE=s([2.7514899,1.53385819],t.n)
 B.a_z=s([3.36298265,1.98288283],t.n)
-B.ZZ=s([4.08649929,2.23811846],t.n)
+B.a__=s([4.08649929,2.23811846],t.n)
 B.a_m=s([4.85481134,2.47563463],t.n)
 B.Zv=s([5.62945551,2.72948597],t.n)
-B.ZS=s([6.43023796,2.98020421],t.n)
-B.wu=s([B.ZR,B.Ym,B.a0g,B.a0i,B.Zn,B.ZD,B.a_z,B.ZZ,B.a_m,B.Zv,B.ZS],t.zg)
+B.ZT=s([6.43023796,2.98020421],t.n)
+B.wu=s([B.ZS,B.Ym,B.a0g,B.a0i,B.Zn,B.ZE,B.a_z,B.a__,B.a_m,B.Zv,B.ZT],t.zg)
 B.JN=new A.dL(0,"clear")
 B.JO=new A.dL(1,"src")
 B.K2=new A.dL(2,"dst")
@@ -139369,14 +139369,15 @@ B.acC=new A.f9("assamese","\u0985\u09b8\u09ae\u09c0\u09af\u09bc\u09be Assamese \
 B.acE=new A.f9("urdu","\u0627\u0631\u062f\u0648 Urdu","ur-IN","ur_IN","\u0622\u062f\u0627\u0628! \u0622\u0624\u060c \u0645\u0644 \u06a9\u0631 \u06c1\u0648\u0645 \u0648\u0631\u06a9 \u06a9\u0631\u062a\u06d2 \u06c1\u06cc\u06ba\u06d4")
 B.wx=s([B.acA,B.acw,B.acx,B.HS,B.acr,B.acy,B.acz,B.act,B.acu,B.acv,B.acD,B.acB,B.acs,B.acq,B.acC,B.acE],A.ak("A<f9>"))
 B.wy=s(["Nursery","LKG","UKG","1","2","3","4","5","6","7","8","9","10","11","12"],t.s)
+B.ZA=s(["Talk: tap Talk and speak, the teacher answers in a clear voice, then listens again","150 talking minutes a month, up to 15 a day (Nursery to UKG: 10)","15 minutes of live calls a month, a taste of Premium",u.M,"3 photos a day: school diary, homework or notebook checks","Smartphones, tablets and laptops"],t.s)
 B.wz=s(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],t.s)
-B.ZB=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
-B.ZE=s(["English","Maths","EVS","Hindi"],t.s)
+B.ZC=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
+B.ZF=s(["English","Maths","EVS","Hindi"],t.s)
 B.cn=new A.nW(0,"label")
 B.bZ=new A.nW(1,"avatar")
 B.ds=new A.nW(2,"deleteIcon")
-B.ZF=s([B.cn,B.bZ,B.ds],A.ak("A<nW>"))
-B.ZG=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.ZG=s([B.cn,B.bZ,B.ds],A.ak("A<nW>"))
+B.ZH=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.p0=s(["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"],t.s)
 B.e4=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.Ze=s([96,250],t.t)
@@ -139389,19 +139390,19 @@ B.Y0=s([150,300],t.t)
 B.Y_=s([136,330],t.t)
 B.Yb=s([214,330],t.t)
 B.Zb=s([84,288],t.t)
-B.ZM=s([B.Ze,B.XZ,B.XY,B.Y2,B.Y9,B.Y4,B.Y0,B.Y_,B.Yb,B.Zb],t.Zb)
+B.ZN=s([B.Ze,B.XZ,B.XY,B.Y2,B.Y9,B.Y4,B.Y0,B.Y_,B.Yb,B.Zb],t.Zb)
 B.JC=new A.jF("",6,"userDeleted")
 B.wA=s([B.fo,B.fn,B.eq,B.fp,B.hI,B.rE,B.JC,B.rD],A.ak("A<jF>"))
-B.ZO=s(["Not started","Taught","Needs practice","Revised"],t.s)
-B.ZQ=s(["Live calls: talk naturally, like a video call, and interrupt any time","The warmest teacher voice","150 to 450 talking minutes a month by class, 10 to 30 a day",u.M,"Unlimited photos: diary, homework and notebook checks","Phone, web and the Smart TV app"],t.s)
-B.ZT=s(["Kalam","Mukta"],t.s)
+B.ZP=s(["Not started","Taught","Needs practice","Revised"],t.s)
+B.ZR=s(["Live calls: talk naturally, like a video call, and interrupt any time","The warmest teacher voice","150 to 450 talking minutes a month by class, 10 to 30 a day",u.M,"Unlimited photos: diary, homework and notebook checks","Phone, web and the Smart TV app"],t.s)
+B.ZU=s(["Kalam","Mukta"],t.s)
 B.ajm=new A.a2("JEE (Engineering)",null,null,null,null,null,null,null,null,null)
 B.S0=new A.fl("jee",B.ajm,B.bo,null,t.b7)
 B.ai1=new A.a2("NEET (Medical)",null,null,null,null,null,null,null,null,null)
 B.S4=new A.fl("neet",B.ai1,B.bo,null,t.b7)
 B.ajp=new A.a2("CUET",null,null,null,null,null,null,null,null,null)
 B.S_=new A.fl("cuet",B.ajp,B.bo,null,t.b7)
-B.ZV=s([B.S0,B.S4,B.S_],t.FG)
+B.ZW=s([B.S0,B.S4,B.S_],t.FG)
 B.bH=new A.hH(0,"icon")
 B.c_=new A.hH(1,"input")
 B.b3=new A.hH(2,"label")
@@ -139413,7 +139414,7 @@ B.bS=new A.hH(7,"suffixIcon")
 B.d1=new A.hH(8,"helperError")
 B.d2=new A.hH(9,"counter")
 B.ej=new A.hH(10,"container")
-B.ZW=s([B.bH,B.c_,B.b3,B.c9,B.ca,B.cb,B.aY,B.bS,B.d1,B.d2,B.ej],A.ak("A<hH>"))
+B.ZX=s([B.bH,B.c_,B.b3,B.c9,B.ca,B.cb,B.aY,B.bS,B.d1,B.d2,B.ej],A.ak("A<hH>"))
 B.qP=new A.xd(1,"repeated")
 B.Iw=new A.xd(2,"mirror")
 B.m9=new A.xd(3,"decal")
@@ -139421,7 +139422,7 @@ B.wB=s([B.ee,B.qP,B.Iw,B.m9],A.ak("A<xd>"))
 B.a10=new A.rx("en",null,"US")
 B.p1=s([B.a10],t.ss)
 B.wC=s([0,41,61,101,131,181,251,301,360],t.n)
-B.ZX=s(["a","e","o","m","a","e","rest","a","o"],t.s)
+B.ZY=s(["a","e","o","m","a","e","rest","a","o"],t.s)
 B.amI=new A.qb(0,0)
 B.amN=new A.qb(1,0.05)
 B.amL=new A.qb(3,0.08)
@@ -139436,23 +139437,22 @@ B.aiH=new A.a2("Phone voice",null,null,null,null,null,null,null,null,null)
 B.LC=new A.i8("phone",null,B.aiH,t.Zx)
 B.aiC=new A.a2("Teacher",null,null,null,null,null,null,null,null,null)
 B.LD=new A.i8("natural",null,B.aiC,t.Zx)
-B.a_0=s([B.LG,B.LC,B.LD],A.ak("A<i8<h>>"))
-B.a_7=s(["I don't understand","Give me a hint","Check my answer","Explain with an example","Show me how to solve it","Quiz me on this"],t.s)
+B.a_1=s([B.LG,B.LC,B.LD],A.ak("A<i8<h>>"))
+B.a_8=s(["I don't understand","Give me a hint","Check my answer","Explain with an example","Show me how to solve it","Quiz me on this"],t.s)
 B.wE=s([0,21,51,121,151,191,271,321,360],t.n)
 B.W=new A.Jg(0,"nonZero")
 B.Cu=new A.Jg(1,"evenOdd")
-B.a_9=s([B.W,B.Cu],A.ak("A<Jg>"))
+B.a_a=s([B.W,B.Cu],A.ak("A<Jg>"))
 B.lD=new A.t2(0,0,"partial")
 B.a8J=new A.t2(1,1,"intermediate")
 B.lE=new A.t2(2,2,"finalResult")
-B.a_b=s([B.lD,B.a8J,B.lE],A.ak("A<t2>"))
-B.a_c=s(["Q1","Q2","Q3","Q4"],t.s)
+B.a_c=s([B.lD,B.a8J,B.lE],A.ak("A<t2>"))
+B.a_d=s(["Q1","Q2","Q3","Q4"],t.s)
 B.Kq=new A.TM(2,"outer")
 B.u6=new A.K(0.09803921568627451,0,0,0,B.h)
 B.j=new A.p(0,0)
 B.Lc=new A.bY(0.2,B.Kq,B.u6,B.j,11)
-B.a_g=s([B.Lc],t.V)
-B.a_j=s(["Talk: tap Talk and speak, the teacher answers in a clear voice, then listens again","150 talking minutes a month, up to 15 a day","15 minutes of live calls a month, a taste of Premium",u.M,"3 photos a day: school diary, homework or notebook checks","Smartphones, tablets and laptops"],t.s)
+B.a_h=s([B.Lc],t.V)
 B.HM=new A.LF(0,"left")
 B.HN=new A.LF(1,"right")
 B.a_l=s([B.HM,B.HN],A.ak("A<LF>"))
@@ -139738,7 +139738,7 @@ B.KZ=new A.bY(-1,B.a5,B.d6,B.dK,5)
 B.Ck=new A.p(0,6)
 B.Ln=new A.bY(0,B.a5,B.d7,B.Ck,10)
 B.Lv=new A.bY(0,B.a5,B.cQ,B.dj,18)
-B.ZC=s([B.KZ,B.Ln,B.Lv],t.V)
+B.ZD=s([B.KZ,B.Ln,B.Lv],t.V)
 B.px=new A.p(0,5)
 B.L3=new A.bY(-3,B.a5,B.d6,B.px,5)
 B.h6=new A.p(0,8)
@@ -139755,19 +139755,19 @@ B.Li=new A.bY(-4,B.a5,B.d6,B.a5r,8)
 B.a5n=new A.p(0,12)
 B.Ld=new A.bY(2,B.a5,B.d7,B.a5n,17)
 B.Lt=new A.bY(4,B.a5,B.cQ,B.px,22)
-B.ZP=s([B.Li,B.Ld,B.Lt],t.V)
+B.ZQ=s([B.Li,B.Ld,B.Lt],t.V)
 B.Ls=new A.bY(-5,B.a5,B.d6,B.h6,10)
 B.Ci=new A.p(0,16)
 B.Lk=new A.bY(2,B.a5,B.d7,B.Ci,24)
 B.Ly=new A.bY(5,B.a5,B.cQ,B.Ck,30)
-B.ZN=s([B.Ls,B.Lk,B.Ly],t.V)
+B.ZO=s([B.Ls,B.Lk,B.Ly],t.V)
 B.a5m=new A.p(0,11)
 B.L5=new A.bY(-7,B.a5,B.d6,B.a5m,15)
 B.a5p=new A.p(0,24)
 B.Lr=new A.bY(3,B.a5,B.d7,B.a5p,38)
 B.Lj=new A.bY(8,B.a5,B.cQ,B.Cl,46)
-B.a_f=s([B.L5,B.Lr,B.Lj],t.V)
-B.a2z=new A.db([0,B.wI,1,B.a0u,2,B.Zg,3,B.a0l,4,B.Yl,6,B.ZC,8,B.YH,9,B.YY,12,B.ZP,16,B.ZN,24,B.a_f],A.ak("db<u,P<bY>>"))
+B.a_g=s([B.L5,B.Lr,B.Lj],t.V)
+B.a2z=new A.db([0,B.wI,1,B.a0u,2,B.Zg,3,B.a0l,4,B.Yl,6,B.ZD,8,B.YH,9,B.YY,12,B.ZQ,16,B.ZO,24,B.a_g],A.ak("db<u,P<bY>>"))
 B.dg=new A.q(4294968065)
 B.qa=new A.aJ(B.dg,!1,!1,!0,!1,B.y)
 B.cU=new A.q(4294968066)
@@ -139795,25 +139795,25 @@ B.jc=new A.aJ(B.l5,!1,!1,!1,!1,B.y)
 B.BL=new A.db([B.qa,B.G,B.q7,B.G,B.q8,B.G,B.q9,B.G,B.H7,B.G,B.H4,B.G,B.H5,B.G,B.H6,B.G,B.hm,B.G,B.ji,B.G,B.jj,B.G,B.hl,B.G,B.H8,B.G,B.H9,B.G,B.Hc,B.G,B.Hd,B.G,B.lS,B.G,B.jc,B.G],t.Fp)
 B.a59={"Andhra Pradesh":0,Bihar:1,Delhi:2,Gujarat:3,Haryana:4,"Himachal Pradesh":5,Jharkhand:6,Karnataka:7,Kerala:8,"Madhya Pradesh":9,Maharashtra:10,Odisha:11,Punjab:12,Rajasthan:13,"Tamil Nadu":14,Telangana:15,"Uttar Pradesh":16,Uttarakhand:17,"West Bengal":18}
 B.XV=s(["Visakhapatnam","Vijayawada","Guntur","Tirupati"],t.s)
-B.a_a=s(["Patna","Gaya","Muzaffarpur","Bhagalpur"],t.s)
-B.a__=s(["New Delhi","Dwarka","Rohini","Saket"],t.s)
+B.a_b=s(["Patna","Gaya","Muzaffarpur","Bhagalpur"],t.s)
+B.a_0=s(["New Delhi","Dwarka","Rohini","Saket"],t.s)
 B.Zk=s(["Ahmedabad","Surat","Vadodara","Rajkot"],t.s)
-B.ZH=s(["Gurugram","Faridabad","Panipat","Karnal"],t.s)
+B.ZI=s(["Gurugram","Faridabad","Panipat","Karnal"],t.s)
 B.a_k=s(["Shimla","Dharamshala","Solan","Mandi"],t.s)
-B.a_i=s(["Ranchi","Jamshedpur","Dhanbad","Bokaro"],t.s)
+B.a_j=s(["Ranchi","Jamshedpur","Dhanbad","Bokaro"],t.s)
 B.Z0=s(["Bengaluru","Mysuru","Hubballi","Mangaluru"],t.s)
-B.ZA=s(["Thiruvananthapuram","Kochi","Kozhikode","Thrissur"],t.s)
+B.ZB=s(["Thiruvananthapuram","Kochi","Kozhikode","Thrissur"],t.s)
 B.Zr=s(["Bhopal","Indore","Jabalpur","Gwalior"],t.s)
 B.a0Q=s(["Mumbai","Pune","Nagpur","Nashik","Thane"],t.s)
 B.Zs=s(["Bhubaneswar","Cuttack","Rourkela","Puri"],t.s)
 B.a_I=s(["Ludhiana","Amritsar","Jalandhar","Patiala","Mohali"],t.s)
-B.a_8=s(["Jaipur","Jodhpur","Kota","Udaipur","Ajmer"],t.s)
+B.a_9=s(["Jaipur","Jodhpur","Kota","Udaipur","Ajmer"],t.s)
 B.Z2=s(["Chennai","Coimbatore","Madurai","Tiruchirappalli"],t.s)
-B.ZK=s(["Hyderabad","Warangal","Nizamabad"],t.s)
+B.ZL=s(["Hyderabad","Warangal","Nizamabad"],t.s)
 B.a0Y=s(["Lucknow","Kanpur","Noida","Ghaziabad","Agra","Varanasi","Prayagraj","Meerut","Dehradun"],t.s)
 B.Zz=s(["Dehradun","Haridwar","Haldwani","Roorkee"],t.s)
-B.ZU=s(["Kolkata","Howrah","Siliguri","Durgapur"],t.s)
-B.le=new A.aq(B.a59,[B.XV,B.a_a,B.a__,B.Zk,B.ZH,B.a_k,B.a_i,B.Z0,B.ZA,B.Zr,B.a0Q,B.Zs,B.a_I,B.a_8,B.Z2,B.ZK,B.a0Y,B.Zz,B.ZU],t.AH)
+B.ZV=s(["Kolkata","Howrah","Siliguri","Durgapur"],t.s)
+B.le=new A.aq(B.a59,[B.XV,B.a_b,B.a_0,B.Zk,B.ZI,B.a_k,B.a_j,B.Z0,B.ZB,B.Zr,B.a0Q,B.Zs,B.a_I,B.a_9,B.Z2,B.ZL,B.a0Y,B.Zz,B.ZV],t.AH)
 B.a2E=new A.db(["ez","application/andrew-inset","aw","application/applixware","atom","application/atom+xml","atomcat","application/atomcat+xml","atomsvc","application/atomsvc+xml","ccxml","application/ccxml+xml","cdmia","application/cdmi-capability","cdmic","application/cdmi-container","cdmid","application/cdmi-domain","cdmio","application/cdmi-object","cdmiq","application/cdmi-queue","cu","application/cu-seeme","davmount","application/davmount+xml","dcm","application/dicom","dbk","application/docbook+xml","dssc","application/dssc+der","xdssc","application/dssc+xml","ecma","application/ecmascript","emma","application/emma+xml","epub","application/epub+zip","exi","application/exi","pfr","application/font-tdpfr","gml","application/gml+xml","gpx","application/gpx+xml","gxf","application/gxf","stk","application/hyperstudio","ink","application/inkml+xml","inkml","application/inkml+xml","ipfix","application/ipfix","jar","application/java-archive","ser","application/java-serialized-object","class","application/java-vm","json","application/json","jsonml","application/jsonml+json","lostxml","application/lost+xml","hqx","application/mac-binhex40","cpt","application/mac-compactpro","mads","application/mads+xml","webmanifest","application/manifest+json","mrc","application/marc","mrcx","application/marcxml+xml","nb","application/mathematica","ma","application/mathematica","mb","application/mathematica","mathml","application/mathml+xml","mbox","application/mbox","mscml","application/mediaservercontrol+xml","metalink","application/metalink+xml","meta4","application/metalink4+xml","mets","application/mets+xml","mods","application/mods+xml","mp21","application/mp21","m21","application/mp21","mp4s","application/mp4","doc","application/msword","dot","application/msword","mxf","application/mxf","bin","application/octet-stream","bpk","application/octet-stream","deploy","application/octet-stream","dist","application/octet-stream","distz","application/octet-stream","dms","application/octet-stream","dump","application/octet-stream","elc","application/octet-stream","lrf","application/octet-stream","mar","application/octet-stream","pkg","application/octet-stream","so","application/octet-stream","oda","application/oda","opf","application/oebps-package+xml","ogx","application/ogg","omdoc","application/omdoc+xml","onetoc","application/onenote","onepkg","application/onenote","onetmp","application/onenote","onetoc2","application/onenote","oxps","application/oxps","xer","application/patch-ops-error+xml","pdf","application/pdf","pgp","application/pgp-encrypted","asc","application/pgp-signature","sig","application/pgp-signature","prf","application/pics-rules","p10","application/pkcs10","p7m","application/pkcs7-mime","p7c","application/pkcs7-mime","p7s","application/pkcs7-signature","p8","application/pkcs8","ac","application/pkix-attr-cert","cer","application/pkix-cert","crl","application/pkix-crl","pkipath","application/pkix-pkipath","pki","application/pkixcmp","pls","application/pls+xml","ps","application/postscript","ai","application/postscript","eps","application/postscript","cww","application/prs.cww","pskcxml","application/pskc+xml","rdf","application/rdf+xml","rif","application/reginfo+xml","rnc","application/relax-ng-compact-syntax","rl","application/resource-lists+xml","rld","application/resource-lists-diff+xml","rs","application/rls-services+xml","gbr","application/rpki-ghostbusters","mft","application/rpki-manifest","roa","application/rpki-roa","rsd","application/rsd+xml","rss","application/rss+xml","rtf","application/rtf","sbml","application/sbml+xml","scq","application/scvp-cv-request","scs","application/scvp-cv-response","spq","application/scvp-vp-request","spp","application/scvp-vp-response","sdp","application/sdp","setpay","application/set-payment-initiation","setreg","application/set-registration-initiation","shf","application/shf+xml","smil","application/smil+xml","smi","application/smil+xml","rq","application/sparql-query","srx","application/sparql-results+xml","gram","application/srgs","grxml","application/srgs+xml","sru","application/sru+xml","ssdl","application/ssdl+xml","ssml","application/ssml+xml","tei","application/tei+xml","teicorpus","application/tei+xml","tfi","application/thraud+xml","tsd","application/timestamped-data","toml","application/toml","plb","application/vnd.3gpp.pic-bw-large","psb","application/vnd.3gpp.pic-bw-small","pvb","application/vnd.3gpp.pic-bw-var","tcap","application/vnd.3gpp2.tcap","pwn","application/vnd.3m.post-it-notes","aso","application/vnd.accpac.simply.aso","imp","application/vnd.accpac.simply.imp","acu","application/vnd.acucobol","atc","application/vnd.acucorp","acutc","application/vnd.acucorp","air","application/vnd.adobe.air-application-installer-package+zip","fcdt","application/vnd.adobe.formscentral.fcdt","fxp","application/vnd.adobe.fxp","fxpl","application/vnd.adobe.fxp","xdp","application/vnd.adobe.xdp+xml","xfdf","application/vnd.adobe.xfdf","ahead","application/vnd.ahead.space","azf","application/vnd.airzip.filesecure.azf","azs","application/vnd.airzip.filesecure.azs","azw","application/vnd.amazon.ebook","acc","application/vnd.americandynamics.acc","ami","application/vnd.amiga.ami","apk","application/vnd.android.package-archive","cii","application/vnd.anser-web-certificate-issue-initiation","fti","application/vnd.anser-web-funds-transfer-initiation","atx","application/vnd.antix.game-component","mpkg","application/vnd.apple.installer+xml","m3u8","application/vnd.apple.mpegurl","swi","application/vnd.aristanetworks.swi","iota","application/vnd.astraea-software.iota","aep","application/vnd.audiograph","mpm","application/vnd.blueice.multipass","bmi","application/vnd.bmi","rep","application/vnd.businessobjects","cdxml","application/vnd.chemdraw+xml","mmd","application/vnd.chipnuts.karaoke-mmd","cdy","application/vnd.cinderella","cla","application/vnd.claymore","rp9","application/vnd.cloanto.rp9","c4g","application/vnd.clonk.c4group","c4d","application/vnd.clonk.c4group","c4f","application/vnd.clonk.c4group","c4p","application/vnd.clonk.c4group","c4u","application/vnd.clonk.c4group","c11amc","application/vnd.cluetrust.cartomobile-config","c11amz","application/vnd.cluetrust.cartomobile-config-pkg","csp","application/vnd.commonspace","cdbcmsg","application/vnd.contact.cmsg","cmc","application/vnd.cosmocaller","clkx","application/vnd.crick.clicker","clkk","application/vnd.crick.clicker.keyboard","clkp","application/vnd.crick.clicker.palette","clkt","application/vnd.crick.clicker.template","clkw","application/vnd.crick.clicker.wordbank","wbs","application/vnd.criticaltools.wbs+xml","pml","application/vnd.ctc-posml","ppd","application/vnd.cups-ppd","car","application/vnd.curl.car","pcurl","application/vnd.curl.pcurl","rdz","application/vnd.data-vision.rdz","uvf","application/vnd.dece.data","uvd","application/vnd.dece.data","uvvd","application/vnd.dece.data","uvvf","application/vnd.dece.data","uvt","application/vnd.dece.ttml+xml","uvvt","application/vnd.dece.ttml+xml","uvx","application/vnd.dece.unspecified","uvvx","application/vnd.dece.unspecified","uvz","application/vnd.dece.zip","uvvz","application/vnd.dece.zip","fe_launch","application/vnd.denovo.fcselayout-link","dna","application/vnd.dna","mlp","application/vnd.dolby.mlp","dpg","application/vnd.dpgraph","dfac","application/vnd.dreamfactory","kpxx","application/vnd.ds-keypoint","ait","application/vnd.dvb.ait","svc","application/vnd.dvb.service","geo","application/vnd.dynageo","mag","application/vnd.ecowin.chart","nml","application/vnd.enliven","esf","application/vnd.epson.esf","msf","application/vnd.epson.msf","qam","application/vnd.epson.quickanime","slt","application/vnd.epson.salt","ssf","application/vnd.epson.ssf","es3","application/vnd.eszigno3+xml","et3","application/vnd.eszigno3+xml","ez2","application/vnd.ezpix-album","ez3","application/vnd.ezpix-package","fdf","application/vnd.fdf","mseed","application/vnd.fdsn.mseed","seed","application/vnd.fdsn.seed","dataless","application/vnd.fdsn.seed","gph","application/vnd.flographit","ftc","application/vnd.fluxtime.clip","fm","application/vnd.framemaker","book","application/vnd.framemaker","frame","application/vnd.framemaker","maker","application/vnd.framemaker","fnc","application/vnd.frogans.fnc","ltf","application/vnd.frogans.ltf","fsc","application/vnd.fsc.weblaunch","oas","application/vnd.fujitsu.oasys","oa2","application/vnd.fujitsu.oasys2","oa3","application/vnd.fujitsu.oasys3","fg5","application/vnd.fujitsu.oasysgp","bh2","application/vnd.fujitsu.oasysprs","ddd","application/vnd.fujixerox.ddd","xdw","application/vnd.fujixerox.docuworks","xbd","application/vnd.fujixerox.docuworks.binder","fzs","application/vnd.fuzzysheet","txd","application/vnd.genomatix.tuxedo","ggb","application/vnd.geogebra.file","ggs","application/vnd.geogebra.slides","ggt","application/vnd.geogebra.tool","gex","application/vnd.geometry-explorer","gre","application/vnd.geometry-explorer","gxt","application/vnd.geonext","g2w","application/vnd.geoplan","g3w","application/vnd.geospace","gmx","application/vnd.gmx","kml","application/vnd.google-earth.kml+xml","kmz","application/vnd.google-earth.kmz","gqf","application/vnd.grafeq","gqs","application/vnd.grafeq","gac","application/vnd.groove-account","ghf","application/vnd.groove-help","gim","application/vnd.groove-identity-message","grv","application/vnd.groove-injector","gtm","application/vnd.groove-tool-message","tpl","application/vnd.groove-tool-template","vcg","application/vnd.groove-vcard","hal","application/vnd.hal+xml","zmm","application/vnd.handheld-entertainment+xml","hbci","application/vnd.hbci","les","application/vnd.hhe.lesson-player","hpgl","application/vnd.hp-hpgl","hpid","application/vnd.hp-hpid","hps","application/vnd.hp-hps","jlt","application/vnd.hp-jlyt","pcl","application/vnd.hp-pcl","pclxl","application/vnd.hp-pclxl","sfd-hdstx","application/vnd.hydrostatix.sof-data","mpy","application/vnd.ibm.minipay","afp","application/vnd.ibm.modcap","list3820","application/vnd.ibm.modcap","listafp","application/vnd.ibm.modcap","irm","application/vnd.ibm.rights-management","sc","application/vnd.ibm.secure-container","icc","application/vnd.iccprofile","icm","application/vnd.iccprofile","igl","application/vnd.igloader","ivp","application/vnd.immervision-ivp","ivu","application/vnd.immervision-ivu","igm","application/vnd.insors.igm","xpw","application/vnd.intercon.formnet","xpx","application/vnd.intercon.formnet","i2g","application/vnd.intergeo","qbo","application/vnd.intu.qbo","qfx","application/vnd.intu.qfx","rcprofile","application/vnd.ipunplugged.rcprofile","irp","application/vnd.irepository.package+xml","xpr","application/vnd.is-xpr","fcs","application/vnd.isac.fcs","jam","application/vnd.jam","rms","application/vnd.jcp.javame.midlet-rms","jisp","application/vnd.jisp","joda","application/vnd.joost.joda-archive","ktz","application/vnd.kahootz","ktr","application/vnd.kahootz","karbon","application/vnd.kde.karbon","chrt","application/vnd.kde.kchart","kfo","application/vnd.kde.kformula","flw","application/vnd.kde.kivio","kon","application/vnd.kde.kontour","kpr","application/vnd.kde.kpresenter","kpt","application/vnd.kde.kpresenter","ksp","application/vnd.kde.kspread","kwd","application/vnd.kde.kword","kwt","application/vnd.kde.kword","htke","application/vnd.kenameaapp","kia","application/vnd.kidspiration","kne","application/vnd.kinar","knp","application/vnd.kinar","skp","application/vnd.koan","skd","application/vnd.koan","skm","application/vnd.koan","skt","application/vnd.koan","sse","application/vnd.kodak-descriptor","lasxml","application/vnd.las.las+xml","lbd","application/vnd.llamagraphics.life-balance.desktop","lbe","application/vnd.llamagraphics.life-balance.exchange+xml","123","application/vnd.lotus-1-2-3","apr","application/vnd.lotus-approach","pre","application/vnd.lotus-freelance","nsf","application/vnd.lotus-notes","org","application/vnd.lotus-organizer","scm","application/vnd.lotus-screencam","lwp","application/vnd.lotus-wordpro","portpkg","application/vnd.macports.portpkg","mcd","application/vnd.mcd","mc1","application/vnd.medcalcdata","cdkey","application/vnd.mediastation.cdkey","mwf","application/vnd.mfer","mfm","application/vnd.mfmp","flo","application/vnd.micrografx.flo","igx","application/vnd.micrografx.igx","mif","application/vnd.mif","daf","application/vnd.mobius.daf","dis","application/vnd.mobius.dis","mbk","application/vnd.mobius.mbk","mqy","application/vnd.mobius.mqy","msl","application/vnd.mobius.msl","plc","application/vnd.mobius.plc","txf","application/vnd.mobius.txf","mpn","application/vnd.mophun.application","mpc","application/vnd.mophun.certificate","xul","application/vnd.mozilla.xul+xml","cil","application/vnd.ms-artgalry","cab","application/vnd.ms-cab-compressed","xls","application/vnd.ms-excel","xla","application/vnd.ms-excel","xlc","application/vnd.ms-excel","xlm","application/vnd.ms-excel","xlt","application/vnd.ms-excel","xlw","application/vnd.ms-excel","xlam","application/vnd.ms-excel.addin.macroenabled.12","xlsb","application/vnd.ms-excel.sheet.binary.macroenabled.12","xlsm","application/vnd.ms-excel.sheet.macroenabled.12","xltm","application/vnd.ms-excel.template.macroenabled.12","eot","application/vnd.ms-fontobject","chm","application/vnd.ms-htmlhelp","ims","application/vnd.ms-ims","lrm","application/vnd.ms-lrm","thmx","application/vnd.ms-officetheme","cat","application/vnd.ms-pki.seccat","stl","application/vnd.ms-pki.stl","ppt","application/vnd.ms-powerpoint","pot","application/vnd.ms-powerpoint","pps","application/vnd.ms-powerpoint","ppam","application/vnd.ms-powerpoint.addin.macroenabled.12","pptm","application/vnd.ms-powerpoint.presentation.macroenabled.12","sldm","application/vnd.ms-powerpoint.slide.macroenabled.12","ppsm","application/vnd.ms-powerpoint.slideshow.macroenabled.12","potm","application/vnd.ms-powerpoint.template.macroenabled.12","mpp","application/vnd.ms-project","mpt","application/vnd.ms-project","docm","application/vnd.ms-word.document.macroenabled.12","dotm","application/vnd.ms-word.template.macroenabled.12","wps","application/vnd.ms-works","wcm","application/vnd.ms-works","wdb","application/vnd.ms-works","wks","application/vnd.ms-works","wpl","application/vnd.ms-wpl","xps","application/vnd.ms-xpsdocument","mseq","application/vnd.mseq","mus","application/vnd.musician","msty","application/vnd.muvee.style","taglet","application/vnd.mynfc","nlu","application/vnd.neurolanguage.nlu","ntf","application/vnd.nitf","nitf","application/vnd.nitf","nnd","application/vnd.noblenet-directory","nns","application/vnd.noblenet-sealer","nnw","application/vnd.noblenet-web","ngdat","application/vnd.nokia.n-gage.data","n-gage","application/vnd.nokia.n-gage.symbian.install","rpst","application/vnd.nokia.radio-preset","rpss","application/vnd.nokia.radio-presets","edm","application/vnd.novadigm.edm","edx","application/vnd.novadigm.edx","ext","application/vnd.novadigm.ext","odc","application/vnd.oasis.opendocument.chart","otc","application/vnd.oasis.opendocument.chart-template","odb","application/vnd.oasis.opendocument.database","odf","application/vnd.oasis.opendocument.formula","odft","application/vnd.oasis.opendocument.formula-template","odg","application/vnd.oasis.opendocument.graphics","otg","application/vnd.oasis.opendocument.graphics-template","odi","application/vnd.oasis.opendocument.image","oti","application/vnd.oasis.opendocument.image-template","odp","application/vnd.oasis.opendocument.presentation","otp","application/vnd.oasis.opendocument.presentation-template","ods","application/vnd.oasis.opendocument.spreadsheet","ots","application/vnd.oasis.opendocument.spreadsheet-template","odt","application/vnd.oasis.opendocument.text","odm","application/vnd.oasis.opendocument.text-master","ott","application/vnd.oasis.opendocument.text-template","oth","application/vnd.oasis.opendocument.text-web","xo","application/vnd.olpc-sugar","dd2","application/vnd.oma.dd2+xml","oxt","application/vnd.openofficeorg.extension","pptx","application/vnd.openxmlformats-officedocument.presentationml.presentation","sldx","application/vnd.openxmlformats-officedocument.presentationml.slide","ppsx","application/vnd.openxmlformats-officedocument.presentationml.slideshow","potx","application/vnd.openxmlformats-officedocument.presentationml.template","xlsx","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","xltx","application/vnd.openxmlformats-officedocument.spreadsheetml.template","docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document","dotx","application/vnd.openxmlformats-officedocument.wordprocessingml.template","mgp","application/vnd.osgeo.mapguide.package","dp","application/vnd.osgi.dp","esa","application/vnd.osgi.subsystem","pdb","application/vnd.palm","oprc","application/vnd.palm","pqa","application/vnd.palm","paw","application/vnd.pawaafile","str","application/vnd.pg.format","ei6","application/vnd.pg.osasli","efif","application/vnd.picsel","wg","application/vnd.pmi.widget","plf","application/vnd.pocketlearn","pbd","application/vnd.powerbuilder6","box","application/vnd.previewsystems.box","mgz","application/vnd.proteus.magazine","qps","application/vnd.publishare-delta-tree","ptid","application/vnd.pvi.ptid1","qxd","application/vnd.quark.quarkxpress","qwd","application/vnd.quark.quarkxpress","qwt","application/vnd.quark.quarkxpress","qxb","application/vnd.quark.quarkxpress","qxl","application/vnd.quark.quarkxpress","qxt","application/vnd.quark.quarkxpress","bed","application/vnd.realvnc.bed","mxl","application/vnd.recordare.musicxml","musicxml","application/vnd.recordare.musicxml+xml","cryptonote","application/vnd.rig.cryptonote","cod","application/vnd.rim.cod","rm","application/vnd.rn-realmedia","rmvb","application/vnd.rn-realmedia-vbr","link66","application/vnd.route66.link66+xml","st","application/vnd.sailingtracker.track","see","application/vnd.seemail","sema","application/vnd.sema","semd","application/vnd.semd","semf","application/vnd.semf","ifm","application/vnd.shana.informed.formdata","itp","application/vnd.shana.informed.formtemplate","iif","application/vnd.shana.informed.interchange","ipk","application/vnd.shana.informed.package","twd","application/vnd.simtech-mindmapper","twds","application/vnd.simtech-mindmapper","mmf","application/vnd.smaf","teacher","application/vnd.smart.teacher","sdkm","application/vnd.solent.sdkm+xml","sdkd","application/vnd.solent.sdkm+xml","dxp","application/vnd.spotfire.dxp","sfs","application/vnd.spotfire.sfs","sdc","application/vnd.stardivision.calc","sda","application/vnd.stardivision.draw","sdd","application/vnd.stardivision.impress","smf","application/vnd.stardivision.math","sdw","application/vnd.stardivision.writer","vor","application/vnd.stardivision.writer","sgl","application/vnd.stardivision.writer-global","smzip","application/vnd.stepmania.package","sm","application/vnd.stepmania.stepchart","sxc","application/vnd.sun.xml.calc","stc","application/vnd.sun.xml.calc.template","sxd","application/vnd.sun.xml.draw","std","application/vnd.sun.xml.draw.template","sxi","application/vnd.sun.xml.impress","sti","application/vnd.sun.xml.impress.template","sxm","application/vnd.sun.xml.math","sxw","application/vnd.sun.xml.writer","sxg","application/vnd.sun.xml.writer.global","stw","application/vnd.sun.xml.writer.template","sus","application/vnd.sus-calendar","susp","application/vnd.sus-calendar","svd","application/vnd.svd","sis","application/vnd.symbian.install","sisx","application/vnd.symbian.install","xsm","application/vnd.syncml+xml","bdm","application/vnd.syncml.dm+wbxml","xdm","application/vnd.syncml.dm+xml","tao","application/vnd.tao.intent-module-archive","pcap","application/vnd.tcpdump.pcap","cap","application/vnd.tcpdump.pcap","dmp","application/vnd.tcpdump.pcap","tmo","application/vnd.tmobile-livetv","tpt","application/vnd.trid.tpt","mxs","application/vnd.triscape.mxs","tra","application/vnd.trueapp","ufd","application/vnd.ufdl","ufdl","application/vnd.ufdl","utz","application/vnd.uiq.theme","umj","application/vnd.umajin","unityweb","application/vnd.unity","uoml","application/vnd.uoml+xml","vcx","application/vnd.vcx","vsd","application/vnd.visio","vss","application/vnd.visio","vst","application/vnd.visio","vsw","application/vnd.visio","vis","application/vnd.visionary","vsf","application/vnd.vsf","wbxml","application/vnd.wap.wbxml","wmlc","application/vnd.wap.wmlc","wmlsc","application/vnd.wap.wmlscriptc","wtb","application/vnd.webturbo","nbp","application/vnd.wolfram.player","wpd","application/vnd.wordperfect","wqd","application/vnd.wqd","stf","application/vnd.wt.stf","xar","application/vnd.xara","xfdl","application/vnd.xfdl","hvd","application/vnd.yamaha.hv-dic","hvs","application/vnd.yamaha.hv-script","hvp","application/vnd.yamaha.hv-voice","osf","application/vnd.yamaha.openscoreformat","osfpvg","application/vnd.yamaha.openscoreformat.osfpvg+xml","saf","application/vnd.yamaha.smaf-audio","spf","application/vnd.yamaha.smaf-phrase","cmp","application/vnd.yellowriver-custom-menu","zir","application/vnd.zul","zirz","application/vnd.zul","zaz","application/vnd.zzazz.deck+xml","vxml","application/voicexml+xml","wasm","application/wasm","wgt","application/widget","hlp","application/winhlp","wsdl","application/wsdl+xml","wspolicy","application/wspolicy+xml","7z","application/x-7z-compressed","abw","application/x-abiword","ace","application/x-ace-compressed","dmg","application/x-apple-diskimage","aab","application/x-authorware-bin","u32","application/x-authorware-bin","vox","application/x-authorware-bin","x32","application/x-authorware-bin","aam","application/x-authorware-map","aas","application/x-authorware-seg","bcpio","application/x-bcpio","torrent","application/x-bittorrent","blb","application/x-blorb","blorb","application/x-blorb","bz","application/x-bzip","bz2","application/x-bzip2","boz","application/x-bzip2","cbr","application/x-cbr","cb7","application/x-cbr","cba","application/x-cbr","cbt","application/x-cbr","cbz","application/x-cbr","vcd","application/x-cdlink","cfs","application/x-cfs-compressed","chat","application/x-chat","pgn","application/x-chess-pgn","nsc","application/x-conference","cpio","application/x-cpio","csh","application/x-csh","deb","application/x-debian-package","udeb","application/x-debian-package","dgc","application/x-dgc-compressed","dir","application/x-director","cct","application/x-director","cst","application/x-director","cxt","application/x-director","dcr","application/x-director","dxr","application/x-director","fgd","application/x-director","swa","application/x-director","w3d","application/x-director","wad","application/x-doom","ncx","application/x-dtbncx+xml","dtb","application/x-dtbook+xml","res","application/x-dtbresource+xml","dvi","application/x-dvi","evy","application/x-envoy","eva","application/x-eva","bdf","application/x-font-bdf","gsf","application/x-font-ghostscript","psf","application/x-font-linux-psf","pcf","application/x-font-pcf","snf","application/x-font-snf","pfa","application/x-font-type1","afm","application/x-font-type1","pfb","application/x-font-type1","pfm","application/x-font-type1","arc","application/x-freearc","spl","application/x-futuresplash","gca","application/x-gca-compressed","ulx","application/x-glulx","gnumeric","application/x-gnumeric","gramps","application/x-gramps-xml","gtar","application/x-gtar","hdf","application/x-hdf","install","application/x-install-instructions","iso","application/x-iso9660-image","jnlp","application/x-java-jnlp-file","latex","application/x-latex","lzh","application/x-lzh-compressed","lha","application/x-lzh-compressed","mie","application/x-mie","prc","application/x-mobipocket-ebook","mobi","application/x-mobipocket-ebook","application","application/x-ms-application","lnk","application/x-ms-shortcut","wmd","application/x-ms-wmd","wmz","application/x-ms-wmz","xbap","application/x-ms-xbap","mdb","application/x-msaccess","obd","application/x-msbinder","crd","application/x-mscardfile","clp","application/x-msclip","exe","application/x-msdownload","bat","application/x-msdownload","com","application/x-msdownload","dll","application/x-msdownload","msi","application/x-msdownload","mvb","application/x-msmediaview","m13","application/x-msmediaview","m14","application/x-msmediaview","wmf","application/x-msmetafile","emf","application/x-msmetafile","emz","application/x-msmetafile","mny","application/x-msmoney","pub","application/x-mspublisher","scd","application/x-msschedule","trm","application/x-msterminal","wri","application/x-mswrite","nc","application/x-netcdf","cdf","application/x-netcdf","nzb","application/x-nzb","p12","application/x-pkcs12","pfx","application/x-pkcs12","p7b","application/x-pkcs7-certificates","spc","application/x-pkcs7-certificates","p7r","application/x-pkcs7-certreqresp","rar","application/x-rar-compressed","ris","application/x-research-info-systems","sh","application/x-sh","shar","application/x-shar","swf","application/x-shockwave-flash","xap","application/x-silverlight-app","sql","application/x-sql","sit","application/x-stuffit","sitx","application/x-stuffitx","srt","application/x-subrip","sv4cpio","application/x-sv4cpio","sv4crc","application/x-sv4crc","t3","application/x-t3vm-image","gam","application/x-tads","tar","application/x-tar","tcl","application/x-tcl","tex","application/x-tex","tfm","application/x-tex-tfm","texinfo","application/x-texinfo","texi","application/x-texinfo","obj","application/x-tgif","ustar","application/x-ustar","src","application/x-wais-source","der","application/x-x509-ca-cert","crt","application/x-x509-ca-cert","fig","application/x-xfig","xlf","application/x-xliff+xml","xpi","application/x-xpinstall","xz","application/x-xz","z1","application/x-zmachine","z2","application/x-zmachine","z3","application/x-zmachine","z4","application/x-zmachine","z5","application/x-zmachine","z6","application/x-zmachine","z7","application/x-zmachine","z8","application/x-zmachine","xaml","application/xaml+xml","xdf","application/xcap-diff+xml","xenc","application/xenc+xml","xhtml","application/xhtml+xml","xht","application/xhtml+xml","xml","application/xml","xsl","application/xml","dtd","application/xml-dtd","xop","application/xop+xml","xpl","application/xproc+xml","xslt","application/xslt+xml","xspf","application/xspf+xml","mxml","application/xv+xml","xhvml","application/xv+xml","xvm","application/xv+xml","xvml","application/xv+xml","yang","application/yang","yin","application/yin+xml","zip","application/zip","aac","audio/aac","adp","audio/adpcm","au","audio/basic","snd","audio/basic","mid","audio/midi","kar","audio/midi","midi","audio/midi","rmi","audio/midi","m4a","audio/mp4","mp4a","audio/mp4","mp3","audio/mpeg","m2a","audio/mpeg","m3a","audio/mpeg","mp2","audio/mpeg","mp2a","audio/mpeg","mpga","audio/mpeg","ogg","audio/ogg","oga","audio/ogg","opus","audio/ogg","spx","audio/ogg","s3m","audio/s3m","sil","audio/silk","uva","audio/vnd.dece.audio","uvva","audio/vnd.dece.audio","eol","audio/vnd.digital-winds","dra","audio/vnd.dra","dts","audio/vnd.dts","dtshd","audio/vnd.dts.hd","lvp","audio/vnd.lucent.voice","pya","audio/vnd.ms-playready.media.pya","ecelp4800","audio/vnd.nuera.ecelp4800","ecelp7470","audio/vnd.nuera.ecelp7470","ecelp9600","audio/vnd.nuera.ecelp9600","rip","audio/vnd.rip","weba","audio/webm","aif","audio/x-aiff","aifc","audio/x-aiff","aiff","audio/x-aiff","caf","audio/x-caf","flac","audio/x-flac","mka","audio/x-matroska","m3u","audio/x-mpegurl","wax","audio/x-ms-wax","wma","audio/x-ms-wma","ram","audio/x-pn-realaudio","ra","audio/x-pn-realaudio","rmp","audio/x-pn-realaudio-plugin","wav","audio/x-wav","xm","audio/xm","cdx","chemical/x-cdx","cif","chemical/x-cif","cmdf","chemical/x-cmdf","cml","chemical/x-cml","csml","chemical/x-csml","xyz","chemical/x-xyz","ttc","font/collection","otf","font/otf","ttf","font/ttf","woff","font/woff","woff2","font/woff2","avif","image/avif","bmp","image/bmp","cgm","image/cgm","g3","image/g3fax","gif","image/gif","heic","image/heic","heif","image/heif","ief","image/ief","jpg","image/jpeg","jpe","image/jpeg","jpeg","image/jpeg","jxl","image/jxl","ktx","image/ktx","png","image/png","btif","image/prs.btif","sgi","image/sgi","svg","image/svg+xml","svgz","image/svg+xml","tiff","image/tiff","tif","image/tiff","psd","image/vnd.adobe.photoshop","uvi","image/vnd.dece.graphic","uvg","image/vnd.dece.graphic","uvvg","image/vnd.dece.graphic","uvvi","image/vnd.dece.graphic","djvu","image/vnd.djvu","djv","image/vnd.djvu","sub","image/vnd.dvb.subtitle","dwg","image/vnd.dwg","dxf","image/vnd.dxf","fbs","image/vnd.fastbidsheet","fpx","image/vnd.fpx","fst","image/vnd.fst","mmr","image/vnd.fujixerox.edmics-mmr","rlc","image/vnd.fujixerox.edmics-rlc","mdi","image/vnd.ms-modi","wdp","image/vnd.ms-photo","npx","image/vnd.net-fpx","wbmp","image/vnd.wap.wbmp","xif","image/vnd.xiff","webp","image/webp","3ds","image/x-3ds","ras","image/x-cmu-raster","cmx","image/x-cmx","fh","image/x-freehand","fh4","image/x-freehand","fh5","image/x-freehand","fh7","image/x-freehand","fhc","image/x-freehand","ico","image/x-icon","sid","image/x-mrsid-image","pcx","image/x-pcx","pic","image/x-pict","pct","image/x-pict","pnm","image/x-portable-anymap","pbm","image/x-portable-bitmap","pgm","image/x-portable-graymap","ppm","image/x-portable-pixmap","rgb","image/x-rgb","tga","image/x-tga","xbm","image/x-xbitmap","xpm","image/x-xpixmap","xwd","image/x-xwindowdump","eml","message/rfc822","mime","message/rfc822","gltf","model/gltf+json","glb","model/gltf-binary","igs","model/iges","iges","model/iges","msh","model/mesh","mesh","model/mesh","silo","model/mesh","dae","model/vnd.collada+xml","dwf","model/vnd.dwf","gdl","model/vnd.gdl","gtw","model/vnd.gtw","vtu","model/vnd.vtu","vrml","model/vrml","wrl","model/vrml","x3db","model/x3d+binary","x3dbz","model/x3d+binary","x3dv","model/x3d+vrml","x3dvz","model/x3d+vrml","x3d","model/x3d+xml","x3dz","model/x3d+xml","appcache","text/cache-manifest","ics","text/calendar","ifb","text/calendar","css","text/css","csv","text/csv","html","text/html","htm","text/html","js","text/javascript","mjs","text/javascript","md","text/markdown","markdown","text/markdown","n3","text/n3","txt","text/plain","conf","text/plain","def","text/plain","in","text/plain","list","text/plain","log","text/plain","text","text/plain","dsc","text/prs.lines.tag","rtx","text/richtext","sgml","text/sgml","sgm","text/sgml","tsv","text/tab-separated-values","t","text/troff","man","text/troff","me","text/troff","ms","text/troff","roff","text/troff","tr","text/troff","ttl","text/turtle","uri","text/uri-list","uris","text/uri-list","urls","text/uri-list","vcard","text/vcard","curl","text/vnd.curl","dcurl","text/vnd.curl.dcurl","mcurl","text/vnd.curl.mcurl","scurl","text/vnd.curl.scurl","fly","text/vnd.fly","flx","text/vnd.fmi.flexstor","gv","text/vnd.graphviz","3dml","text/vnd.in3d.3dml","spot","text/vnd.in3d.spot","jad","text/vnd.sun.j2me.app-descriptor","wml","text/vnd.wap.wml","wmls","text/vnd.wap.wmlscript","asm","text/x-asm","s","text/x-asm","c","text/x-c","cc","text/x-c","cpp","text/x-c","cxx","text/x-c","dic","text/x-c","h","text/x-c","hh","text/x-c","dart","text/x-dart","f","text/x-fortran","f77","text/x-fortran","f90","text/x-fortran","for","text/x-fortran","java","text/x-java-source","nfo","text/x-nfo","opml","text/x-opml","pas","text/x-pascal","p","text/x-pascal","etx","text/x-setext","sfv","text/x-sfv","uu","text/x-uuencode","vcs","text/x-vcalendar","vcf","text/x-vcard","3gp","video/3gpp","3g2","video/3gpp2","h261","video/h261","h263","video/h263","h264","video/h264","jpgv","video/jpeg","jpm","video/jpm","jpgm","video/jpm","mj2","video/mj2","mjp2","video/mj2","ts","video/mp2t","m2t","video/mp2t","m2ts","video/mp2t","mts","video/mp2t","mp4","video/mp4","mp4v","video/mp4","mpg4","video/mp4","mpg","video/mpeg","m1v","video/mpeg","m2v","video/mpeg","mpe","video/mpeg","mpeg","video/mpeg","ogv","video/ogg","mov","video/quicktime","qt","video/quicktime","uvh","video/vnd.dece.hd","uvvh","video/vnd.dece.hd","uvm","video/vnd.dece.mobile","uvvm","video/vnd.dece.mobile","uvp","video/vnd.dece.pd","uvvp","video/vnd.dece.pd","uvs","video/vnd.dece.sd","uvvs","video/vnd.dece.sd","uvv","video/vnd.dece.video","uvvv","video/vnd.dece.video","dvb","video/vnd.dvb.file","fvt","video/vnd.fvt","mxu","video/vnd.mpegurl","m4u","video/vnd.mpegurl","pyv","video/vnd.ms-playready.media.pyv","uvu","video/vnd.uvvu.mp4","uvvu","video/vnd.uvvu.mp4","viv","video/vnd.vivo","webm","video/webm","f4v","video/x-f4v","fli","video/x-fli","flv","video/x-flv","m4v","video/x-m4v","mkv","video/x-matroska","mk3d","video/x-matroska","mks","video/x-matroska","mng","video/x-mng","asf","video/x-ms-asf","asx","video/x-ms-asf","vob","video/x-ms-vob","wm","video/x-ms-wm","wmv","video/x-ms-wmv","wmx","video/x-ms-wmx","wvx","video/x-ms-wvx","avi","video/x-msvideo","movie","video/x-sgi-movie","smv","video/x-smv","ice","x-conference/x-cooltalk"],A.ak("db<h,h>"))
 B.a1l=new A.q(33)
 B.a1m=new A.q(34)
@@ -140618,7 +140618,7 @@ B.a_u=s([8589934850,8589934850,8589934851,null],t.Z)
 B.BT=new A.db(["*",B.YA,"+",B.YB,"-",B.YC,".",B.YD,"/",B.YE,"0",B.YF,"1",B.YG,"2",B.YJ,"3",B.YL,"4",B.YM,"5",B.YN,"6",B.YO,"7",B.YP,"8",B.YQ,"9",B.YS,"Alt",B.a_r,"AltGraph",B.Yp,"ArrowDown",B.Yq,"ArrowLeft",B.Yr,"ArrowRight",B.Ys,"ArrowUp",B.Yt,"Clear",B.Yy,"Control",B.a_s,"Delete",B.Yo,"End",B.Yu,"Enter",B.Yn,"Home",B.Yv,"Insert",B.Yz,"Meta",B.a_t,"PageDown",B.Yw,"PageUp",B.Yx,"Shift",B.a_u],A.ak("db<h,P<u?>>"))
 B.YR=s([B.wX,null,null,B.BD],t.L)
 B.a0d=s([B.Bp,null,null,B.BE],t.L)
-B.ZL=s([B.Bq,null,null,B.BF],t.L)
+B.ZM=s([B.Bq,null,null,B.BF],t.L)
 B.a_x=s([B.Br,null,null,B.eP],t.L)
 B.XU=s([B.Bs,null,null,B.BG],t.L)
 B.a0y=s([B.Bt,null,null,B.pg],t.L)
@@ -140633,22 +140633,22 @@ B.a0e=s([B.BB,null,null,B.eT],t.L)
 B.a0h=s([B.BC,null,null,B.iQ],t.L)
 B.Z7=s([B.iL,B.iL,B.la,null],t.L)
 B.a0z=s([B.l6,null,B.l6,null],t.L)
-B.a_1=s([B.dg,null,null,B.eQ],t.L)
-B.a_2=s([B.cU,null,null,B.eR],t.L)
-B.a_3=s([B.cV,null,null,B.eS],t.L)
+B.a_2=s([B.dg,null,null,B.eQ],t.L)
+B.a_3=s([B.cU,null,null,B.eR],t.L)
+B.a_4=s([B.cV,null,null,B.eS],t.L)
 B.a0G=s([B.dh,null,null,B.eT],t.L)
 B.a0n=s([B.pa,null,null,B.ph],t.L)
 B.Z8=s([B.iK,B.iK,B.l9,null],t.L)
 B.a_N=s([B.bY,null,null,B.eP],t.L)
-B.a_4=s([B.eM,null,null,B.iN],t.L)
+B.a_5=s([B.eM,null,null,B.iN],t.L)
 B.YW=s([B.l5,null,null,B.pf],t.L)
-B.a_5=s([B.eN,null,null,B.iP],t.L)
+B.a_6=s([B.eN,null,null,B.iP],t.L)
 B.a0o=s([B.iJ,null,null,B.pg],t.L)
 B.Z9=s([B.iM,B.iM,B.lb,null],t.L)
-B.a_6=s([B.iH,null,null,B.iO],t.L)
+B.a_7=s([B.iH,null,null,B.iO],t.L)
 B.a_U=s([B.iI,null,null,B.iQ],t.L)
 B.Za=s([B.e6,B.e6,B.eO,null],t.L)
-B.a3v=new A.db(["*",B.YR,"+",B.a0d,"-",B.ZL,".",B.a_x,"/",B.XU,"0",B.a0y,"1",B.a0r,"2",B.Z1,"3",B.a0J,"4",B.a0p,"5",B.YX,"6",B.Yj,"7",B.Zj,"8",B.a0e,"9",B.a0h,"Alt",B.Z7,"AltGraph",B.a0z,"ArrowDown",B.a_1,"ArrowLeft",B.a_2,"ArrowRight",B.a_3,"ArrowUp",B.a0G,"Clear",B.a0n,"Control",B.Z8,"Delete",B.a_N,"End",B.a_4,"Enter",B.YW,"Home",B.a_5,"Insert",B.a0o,"Meta",B.Z9,"PageDown",B.a_6,"PageUp",B.a_U,"Shift",B.Za],A.ak("db<h,P<q?>>"))
+B.a3v=new A.db(["*",B.YR,"+",B.a0d,"-",B.ZM,".",B.a_x,"/",B.XU,"0",B.a0y,"1",B.a0r,"2",B.Z1,"3",B.a0J,"4",B.a0p,"5",B.YX,"6",B.Yj,"7",B.Zj,"8",B.a0e,"9",B.a0h,"Alt",B.Z7,"AltGraph",B.a0z,"ArrowDown",B.a_2,"ArrowLeft",B.a_3,"ArrowRight",B.a_4,"ArrowUp",B.a0G,"Clear",B.a0n,"Control",B.Z8,"Delete",B.a_N,"End",B.a_5,"Enter",B.YW,"Home",B.a_6,"Insert",B.a0o,"Meta",B.Z9,"PageDown",B.a_7,"PageUp",B.a_U,"Shift",B.Za],A.ak("db<h,P<q?>>"))
 B.a4x={laugh:0,proud:1,excited:2,surprised:3,thinking:4,firm:5}
 B.a3x=new A.aq(B.a4x,["Ollie is laughing","Ollie is proud of you","Ollie is excited","Ollie is surprised","Ollie is thinking","Ollie says: pay attention!"],t.l)
 B.a4F={multiply:0,screen:1,overlay:2,darken:3,lighten:4,"color-dodge":5,"color-burn":6,"hard-light":7,"soft-light":8,difference:9,exclusion:10,hue:11,saturation:12,color:13,luminosity:14}
@@ -141299,8 +141299,8 @@ B.hi=new A.ka(null,null)
 B.Vr=new A.bf(B.vJ,16,null,null,null)
 B.aby=new A.d5(4,null,null,null)
 B.ajH=new A.a2("Live call",null,B.dp,null,null,null,null,null,null,null)
-B.ZY=s([B.Vr,B.aby,B.ajH],t.p)
-B.a8L=new A.Bw(B.aN,B.k,B.a8,B.q,null,B.cu,null,0,B.ZY,null)
+B.ZZ=s([B.Vr,B.aby,B.ajH],t.p)
+B.a8L=new A.Bw(B.aN,B.k,B.a8,B.q,null,B.cu,null,0,B.ZZ,null)
 B.a8N=new A.Kw(1333)
 B.pR=new A.Kw(2222)
 B.a8O=new A.a_A(null,null)
@@ -142363,8 +142363,8 @@ B.UY=new A.aX(62910,"MaterialIcons",!1)
 B.anY=new A.Ed(B.UY,"No ads, ever",null)
 B.UW=new A.aX(62268,"MaterialIcons",!1)
 B.anX=new A.Ed(B.UW,"CBSE, ICSE & state boards",null)
-B.ZI=s([B.anW,B.anY,B.anX],t.p)
-B.IM=new A.xp(B.IL,10,10,B.aQ,B.ZI,null)
+B.ZJ=s([B.anW,B.anY,B.anX],t.p)
+B.IM=new A.xp(B.IL,10,10,B.aQ,B.ZJ,null)
 B.amg=new A.eH("'",0,"SINGLE_QUOTE")
 B.amh=new A.q6(1,"CDATA")
 B.ami=new A.q6(11,"PROCESSING")
@@ -143230,7 +143230,7 @@ s($,"bHL","bbZ",()=>new A.N())
 r($,"bul","bbY",()=>{var q=new A.auh()
 q.or($.bbZ())
 return q})
-s($,"bN2","bq_",()=>new A.ai6("en_US",B.Zo,B.a0R,B.wL,B.wL,B.l2,B.l2,B.l1,B.l1,B.wv,B.wv,B.wz,B.wz,B.p5,B.p5,B.a_c,B.a0H,B.Zi))
+s($,"bN2","bq_",()=>new A.ai6("en_US",B.Zo,B.a0R,B.wL,B.wL,B.l2,B.l2,B.l1,B.l1,B.wv,B.wv,B.wz,B.wz,B.p5,B.p5,B.a_d,B.a0H,B.Zi))
 r($,"bL1","b77",()=>A.bic("initializeDateFormatting(<locale>)",$.bq_()))
 r($,"bMY","bcN",()=>A.bic("initializeDateFormatting(<locale>)",B.a3c))
 s($,"bMM","bpX",()=>48)
