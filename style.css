@@ -315,3 +315,6 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .soon { margin-top: 22px; background: #FFF4C2; border: 2px solid #F59E0B; border-radius: 18px; padding: 16px 18px; }
 .soon p { margin: 8px 0 0; color: var(--ink); line-height: 1.5; }
 .soonbadge { display: inline-block; background: #F59E0B; color: #1a1200; font-weight: 800; font-size: 13px; border-radius: 20px; padding: 3px 12px; }
+
+.pains .n4 { background: #E3F4EC; } .pains .n5 { background: #E4ECFB; } .pains .n6 { background: #FCE4EC; }
+.pains .n4 .ic { background: var(--grass); } .pains .n5 .ic { background: var(--navy); } .pains .n6 .ic { background: #D6336C; }
