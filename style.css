@@ -368,3 +368,30 @@ footer .copy { margin-top: 28px; font-size: 14px; }
   .vsgrid li .no { flex-direction: column; gap: 4px; }
   .vsgrid li .no::before { align-self: flex-start; }
 }
+
+/* Trial, Lite and Premium comparison */
+.cmpwrap { margin: 34px auto 10px; max-width: 980px; background: #fff; border-radius: 24px; padding: 22px 22px 12px; box-shadow: 0 14px 34px rgba(30,41,90,.12); overflow-x: auto; }
+.cmph { margin: 0 0 14px; font-size: 22px; color: var(--navy); text-align: center; }
+.cmp { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 16px; min-width: 560px; }
+.cmp th, .cmp td { padding: 11px 12px; text-align: center; border-bottom: 1px dashed #E3E6EC; }
+.cmp tbody th { text-align: left; font-weight: 800; color: var(--ink); }
+.cmp thead th { color: #fff; font-size: 16px; font-weight: 900; border-bottom: 0; }
+.cmp thead th:first-child { background: transparent; }
+.cmp thead .c-t { background: #2563EB; border-radius: 14px 0 0 0; }
+.cmp thead .c-l { background: #0E7490; }
+.cmp thead .c-p { background: #059669; border-radius: 0 14px 0 0; }
+.cmp td:last-child { background: #E6F6EF; font-weight: 800; color: #04573F; }
+.cmp tbody tr:last-child td:last-child { border-radius: 0 0 14px 0; }
+.cmp .ck, .cmp .cx { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font-weight: 900; font-size: 16px; }
+.cmp .ck { background: #D1FAE5; color: #047857; }
+.cmp .cx { background: #FFE4D6; color: #C2410C; }
+.cmp tbody tr:nth-child(odd) th, .cmp tbody tr:nth-child(odd) td:not(:last-child) { background: #FAFBFD; }
+@media (max-width: 640px) { .cmpwrap { padding: 16px 10px 8px; } .cmp { font-size: 14px; } .cmp th, .cmp td { padding: 9px 6px; } }
+@media (max-width: 640px) {
+  .cmp { min-width: 0; font-size: 12.5px; table-layout: fixed; }
+  .cmp thead th { font-size: 12.5px; padding: 8px 2px; }
+  .cmp th, .cmp td { padding: 8px 3px; }
+  .cmp thead th:first-child, .cmp tbody th { width: 34%; }
+  .cmp .ck, .cmp .cx { width: 24px; height: 24px; font-size: 13px; }
+  .cmph { font-size: 19px; }
+}
