@@ -437,3 +437,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .vshead .yes .duo { display: inline-flex; }
 .vshead .yes .duo img { width: 44px; height: 44px; border-radius: 50%; background: #FFE9A8; object-fit: cover; object-position: 50% 8%; border: 2px solid #fff; }
 .vshead .yes .duo img + img { margin-left: -12px; background: #D6ECFF; }
+
+.plan .livebox { margin: 14px 0 10px; background: linear-gradient(135deg,#EDE7FF,#F6F2FF); border: 2px solid #B9A6F5; border-radius: 16px; padding: 12px 14px; }
+.plan .livebox b { color: #4C2FC0; font-size: 16.5px; }
+.plan .livebox p { margin: 6px 0 0; font-size: 15px; color: #374151; line-height: 1.5; }
