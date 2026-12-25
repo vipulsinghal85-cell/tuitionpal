@@ -119797,7 +119797,7 @@ r=A.F("Books differ by board, publisher and year, so the teacher uses your child
 q=h.e
 p=A.dV(B.ip,B.I2,q?g:new A.aJF(h),g)
 o=t.p
-p=A.b([s,B.bh,r,B.e8,h.Q8(B.oz,B.at,"Photo of the contents page","Works for every board and book. Open the book at the contents page and take a clear photo.",A.b([p,A.p_(B.oE,B.ahA,q?g:new A.aJG(h),g)],o))],o)
+p=A.b([s,B.bh,r,B.e8,h.Q8(B.oz,B.at,"Photo of the contents page","Works for every board and book. Open the book at the contents page and take a clear photo.",A.b([p,A.p_(B.oE,B.ahz,q?g:new A.aJG(h),g)],o))],o)
 s=h.d
 if(s.length!==0){r=A.b([],o)
 for(n=0;n<s.length;++n){q=new A.aT(10,10)
@@ -120374,10 +120374,10 @@ r=A.b([s,A.F(r,g,g,g,B.hj,g,g,g),B.a1],q)
 if(e>0){s=A.e4(B.a9,g,g,g,g,g,g,g)
 r.push(new A.as(B.nH,A.c4(A.dV(B.Ve,A.F("Start homework time",g,g,g,A.c3(22,B.p).bM(B.j),g,g,g),new A.aMW(h),s),64,g),g))}if(A.bcP(h.Q)!=null){s=A.bcP(h.Q)
 s.toString
-r.push(new A.zN(s,g,g))}r.push(A.bk(A.b([A.bY(A.c4(A.dV(B.vI,B.ahi,new A.aMX(h),g),56,g),1),B.bA,A.c4(A.p_(B.oD,B.ahY,h.gaot(),g),56,g)],q),B.r,B.k,B.n,0))
+r.push(new A.zN(s,g,g))}r.push(A.bk(A.b([A.bY(A.c4(A.dV(B.vI,B.ahi,new A.aMX(h),g),56,g),1),B.bA,A.c4(A.p_(B.oD,B.ahX,h.gaot(),g),56,g)],q),B.r,B.k,B.n,0))
 r.push(B.e7)
 if(J.iq(h.e)){s=A.db(20)
-r.push(A.d0(g,A.bt(A.b([A.d2(B.oA,$.hv,g,40),B.ao,A.F("No homework added yet",g,g,g,A.c3(20,B.p),g,g,g),B.bh,B.ahS,B.a1,A.ald(B.vH,B.aiO,new A.aMY(h))],q),B.r,B.k,B.n),B.u,g,g,new A.cg(B.j,g,g,s,g,g,B.a8),g,g,g,B.aB,g,g,g))}for(s=J.aH(h.e),p=t.g,o=t.j;s.t();){n=s.gL()
+r.push(A.d0(g,A.bt(A.b([A.d2(B.oA,$.hv,g,40),B.ao,A.F("No homework added yet",g,g,g,A.c3(20,B.p),g,g,g),B.bh,B.ahR,B.a1,A.ald(B.vH,B.aiO,new A.aMY(h))],q),B.r,B.k,B.n),B.u,g,g,new A.cg(B.j,g,g,s,g,g,B.a8),g,g,g,B.aB,g,g,g))}for(s=J.aH(h.e),p=t.g,o=t.j;s.t();){n=s.gL()
 m=J.c(n.h(0,"done"),!0)
 l=A.b([],q)
 k=n.h(0,"subject")
@@ -120462,7 +120462,7 @@ for(a5=J.aH(c.r);a5.t();){n=a5.gL()
 m=J.c(n.h(0,"done"),!0)
 l.push(c.a_v(A.F(n.h(0,"title"),b,b,b,B.adb,b,b,b),m,new A.aNr(c,n)))}l.push(A.eA(A.b([A.f0(A.F(J.iq(c.r)?"Make today's plan":"Add suggested tasks",b,b,b,b,b,b,b),new A.aNs(c),b),A.oZ(B.agX,c.gaoA(),b)],o),B.aO,8,8))
 l.push(B.Hf)
-l.push(A.bk(A.b([A.bY(A.F("Chapters",b,b,b,A.c3(26,B.p),b,b,b),1),A.p_(B.oF,B.ahO,c.gaol(),b)],o),B.r,B.k,B.n,0))
+l.push(A.bk(A.b([A.bY(A.F("Chapters",b,b,b,A.c3(26,B.p),b,b,b),1),A.p_(B.oF,B.ahN,c.gaol(),b)],o),B.r,B.k,B.n,0))
 if(J.iq(c.f))l.push(B.aiW)
 for(a5=A.cf(q,q.r,q.$ti.c),n=a5.$ti.c;a5.t();){m=a5.d
 if(m==null)m=n.a(m)
@@ -120549,7 +120549,7 @@ p=$.kK
 return A.b6T(!1,A.pm(k,n,s,new A.XO(r,A.b([q,A.b6H(A.d2(B.oA,p,n,n),"Homework",A.d2(B.vt,p,n,n)),A.b6H(A.d2(B.Ug,A.bz(l),n,n),"Study",A.d2(B.Uh,A.bz(l),n,n))],t.p),new A.aML(o),64,n),n),new A.aMM(o),t.K)}}
 A.aN6.prototype={
 $1(a){var s=null
-return A.lr(A.b([A.dg(B.ahh,s,s,new A.aN3(a),s,s),A.j3(s,A.dV(B.Ut,B.ai1,new A.aN4(a),s),B.O,!1,s,s,s,s,s,s,s,new A.aN5(a),s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!1,B.c_)],t.p),s,B.ahK,B.ahL)},
+return A.lr(A.b([A.dg(B.ahh,s,s,new A.aN3(a),s,s),A.j3(s,A.dV(B.Ut,B.ai0,new A.aN4(a),s),B.O,!1,s,s,s,s,s,s,s,new A.aN5(a),s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!1,B.c_)],t.p),s,B.ahJ,B.ahK)},
 $S:43}
 A.aN3.prototype={
 $0(){A.bR(this.a,!1).cD(!1)
@@ -120916,7 +120916,7 @@ return s.as=!s.as},
 $S:0}
 A.aMG.prototype={
 $1(a){var s=null,r=A.f8(s,B.ab,!1,s,!0,B.o,s,A.ft(),this.a,s,s,s,s,s,2,B.W0,B.O,!0,s,!0,s,!1,s,B.aD,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aH,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.a3,s,B.bu,s,s,s,s)
-return A.lr(A.b([A.dg(B.hm,s,s,new A.aME(a),s,s),A.f0(B.I3,new A.aMF(a),s)],t.p),s,r,B.ahZ)},
+return A.lr(A.b([A.dg(B.hm,s,s,new A.aME(a),s,s),A.f0(B.I3,new A.aMF(a),s)],t.p),s,r,B.ahY)},
 $S:43}
 A.aME.prototype={
 $0(){A.bR(this.a,!1).cD(!1)
@@ -121364,8 +121364,8 @@ r=A.F("If your email has a 6-digit code instead, type it here:",k,k,k,A.bo(k,k,B
 q=A.f8(k,B.ab,!1,k,!0,B.o,k,A.ft(),l.e,k,k,k,k,k,2,B.VR,B.O,!0,k,!0,k,!1,k,B.aD,k,k,k,k,B.qy,k,6,k,1,k,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,B.aH,k,k,k,k,k,k,k,k,k,k,k,k,!0,B.a3,k,B.bu,k,k,k,k)
 p=l.r
 o=A.f0(B.agR,p?k:l.gaJS(),k)
-n=A.dg(B.ahw,k,k,p?k:l.ga3l(),k,k)
-B.b.E(d,A.b([new A.dm(s,B.d4,B.aB,k),r,B.bb,q,o,n,A.dg(B.aiU,k,k,p?k:new A.aSJ(l),k,k)],e))}else d.push(A.c4(A.f0(B.ai0,l.r?k:l.ga3l(),k),52,k))
+n=A.dg(B.ahv,k,k,p?k:l.ga3l(),k,k)
+B.b.E(d,A.b([new A.dm(s,B.d4,B.aB,k),r,B.bb,q,o,n,A.dg(B.aiU,k,k,p?k:new A.aSJ(l),k,k)],e))}else d.push(A.c4(A.f0(B.ai_,l.r?k:l.ga3l(),k),52,k))
 d.push(B.e7)
 d.push(A.t7(B.Ur,B.ah7,l.r?k:l.gauM(),k))
 d.push(A.F("Guest mode keeps your child's work in this browser only.",k,k,k,A.bo(k,k,B.ae,k,k,k,k,k,j,B.C,k,12.5,k,k,B.a0,k,1.35,!0,k,k,k,k,k,k,k,k),B.c3,k,k))
@@ -123321,7 +123321,7 @@ p.push(B.ba)
 if(b2.length===0&&!a4.as&&a4.am==null&&a4.rx===B.P&&r.length===0&&a4.a.e==null){j=A.b([],q)
 i=a4.cN
 if(i.length!==0&&a4.at==null&&a4.a8.length===0){h=A.db(14)
-B.b.E(j,A.b([A.d0(a5,A.F("You have homework to finish: "+A.d(B.b.gP(i).h(0,"task"))+". Shall we do that first?",a5,a5,a5,B.adl,a5,a5,a5),B.u,a5,a5,new A.cg(B.j,a5,a5,h,a5,a5,B.a8),a5,a5,a5,B.fG,a5,a5,1/0),B.ao,A.dV(B.Us,B.ahN,new A.auT(a4),A.e4(B.a9,a5,a5,B.q8,a5,a5,a5,a5)),B.a1],q))}j.push(B.ahm)
+B.b.E(j,A.b([A.d0(a5,A.F("You have homework to finish: "+A.d(B.b.gP(i).h(0,"task"))+". Shall we do that first?",a5,a5,a5,B.adl,a5,a5,a5),B.u,a5,a5,new A.cg(B.j,a5,a5,h,a5,a5,B.a8),a5,a5,a5,B.fG,a5,a5,1/0),B.ao,A.dV(B.Us,B.ahM,new A.auT(a4),A.e4(B.a9,a5,a5,B.q8,a5,a5,a5,a5)),B.a1],q))}j.push(B.ahm)
 i=a4.a8
 if(i.length!==0){h=A.db(14)
 h=A.b([B.ao,A.d0(a5,A.F(i,a5,a5,a5,B.I0,a5,a5,a5),B.u,a5,a5,new A.cg(B.j,a5,a5,h,a5,a5,B.a8),a5,a5,a5,B.fG,a5,a5,1/0)],q)
@@ -123329,7 +123329,7 @@ if(a4.c5.length!==0){i=A.b([],q)
 for(g=a4.c5,f=g.length,a0=0;a0<g.length;g.length===f||(0,A.v)(g),++a0){a1=g[a0]
 e=A.e4($.hv,a5,a5,B.aab,a5,a5,a5,a5)
 i.push(A.f0(A.F(a1,a5,a5,a5,B.aeo,a5,a5,a5),new A.auU(a4,a1),e))}B.b.E(h,A.b([B.ao,A.eA(i,B.aO,8,8)],q))}B.b.E(j,h)}j.push(B.ao)
-i=A.bY(A.dV(B.UW,B.ahX,new A.auV(a4),A.e4(a4.at==="hw"?$.kK:$.hv,a5,a5,B.q8,a5,a5,a5,a5)),1)
+i=A.bY(A.dV(B.UW,B.ahW,new A.auV(a4),A.e4(a4.at==="hw"?$.kK:$.hv,a5,a5,B.q8,a5,a5,a5,a5)),1)
 j.push(A.bk(A.b([i,B.e6,A.bY(A.dV(B.UY,B.aid,new A.auW(a4),A.e4(a4.at==="study"?$.kK:$.hv,a5,a5,B.q8,a5,a5,a5,a5)),1)],q),B.r,B.k,B.n,0))
 j.push(B.ao)
 i=a4.at
@@ -123379,9 +123379,9 @@ j.push(A.eA(i,B.aO,8,8))
 p.push(new A.dm(A.bt(j,B.L,B.k,B.n),B.ct,B.aB,a5))}j=a4.aa
 if(j.length!==0)p.push(new A.as(B.ie,A.F(j,a5,a5,a5,B.jg,a5,a5,a5),a5))
 if(r.length!==0&&a4.gFi()&&a4.am==null)p.push(a4.atc())
-if(r.length!==0&&a4.gFi()&&!a4.as&&a4.am==null)p.push(new A.as(B.dX,A.c4(A.dV(B.V3,B.ahB,a4.ga14(),A.e4(B.a9,a5,a5,a5,a5,a5,a5,a5)),52,1/0),a5))
+if(r.length!==0&&a4.gFi()&&!a4.as&&a4.am==null)p.push(new A.as(B.dX,A.c4(A.dV(B.V3,B.ahA,a4.ga14(),A.e4(B.a9,a5,a5,a5,a5,a5,a5,a5)),52,1/0),a5))
 if(b2.length>1&&!a4.as&&a4.am==null){j=A.b([A.dg(A.F(r.length!==0?"Stop for today, tell my parent":"I'm done, tell my parent",a5,a5,a5,a5,a5,a5,a5),a5,a5,a4.ga14(),a5,a5)],q)
-if(b3!=null&&b3.length!==0)j.push(A.dg(B.ahR,a5,a5,new A.auN(a4,b3),a5,a5))
+if(b3!=null&&b3.length!==0)j.push(A.dg(B.ahQ,a5,a5,new A.auN(a4,b3),a5,a5))
 j.push(A.dg(B.I7,a5,a5,a4.gaeI(),a5,a5))
 p.push(A.eA(j,B.aO,0,4))}j=b2.length
 if(j!==0){j=A.F("Show conversation ("+j+" messages)",a5,a5,a5,A.bo(a5,a5,$.hv,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,B.ak,a5,a5,!0,a5,a5,a5,a5,a5,a5,a5,a5),a5,a5,a5)
@@ -123408,7 +123408,7 @@ if(a4.rx!==B.P){r=A.e4(B.cs,a5,a5,a5,a5,a5,a5,a5)
 h=a4.rx
 if(h===B.e_)h=B.aaF
 else{g=new A.a63(h===B.bS?0:a4.aW,a5)
-h=g}r=A.dV(h,B.ahC,a4.gasU(),r)}else if(a4.x1){r=A.e4(B.cs,a5,a5,a5,a5,a5,a5,a5)
+h=g}r=A.dV(h,B.ahB,a4.gasU(),r)}else if(a4.x1){r=A.e4(B.cs,a5,a5,a5,a5,a5,a5,a5)
 r=A.dV(A.d2(a4.z?B.TK:B.TR,a5,a5,26),B.T7,a4.gasT(),r)}else{r=A.e4(B.a9,a5,a5,a5,a5,a5,a5,a5)
 if(a4.as)h=a5
 else{h=a4.ry
@@ -123749,7 +123749,7 @@ o=A.b([],g)
 for(n=B.b.gab(B.wf),m=new A.jk(n,new A.avi(q));m.t();){l=n.gL()
 o.push(A.qA(h,A.F(l.b,h,h,h,h,h,h,h),new A.avj(s,l,b,a),s.a_.a===l.a,h))}B.b.E(f,A.b([new A.as(B.uL,p,h),A.eA(o,B.aO,4,8)],g))}f.push(new A.as(B.ie,A.F("The teacher always talks at your child's class level and notices their mood.",h,h,h,A.bo(h,h,B.ae,h,h,h,h,h,"NunitoSans",B.C,h,13,h,h,B.a0,h,1.35,!0,h,h,h,h,h,h,h,h),h,h,h),h))
 f.push(B.a1)
-f.push(B.ahD)
+f.push(B.ahC)
 p=A.b([],g)
 for(r=0;r<2;++r){o={}
 n=B.a_U[r]
@@ -123758,7 +123758,7 @@ k=o.a=n.a
 m=k==="cursive"?B.aeN:h
 p.push(A.qA(h,A.F(n.b,h,h,h,m,h,h,h),new A.avk(o,b),J.c($.Sr().a,k),h))}f.push(A.eA(p,B.aO,4,8))
 f.push(B.a1)
-f.push(B.ahy)
+f.push(B.ahx)
 p=A.b([],g)
 for(o=B.a1U.gfU(),o=o.gab(o);o.t();){n=o.gL()
 p.push(A.qA(h,A.F(n.b,h,h,h,h,h,h,h),new A.avl(s,n,b,a),s.S===n.a,h))}f.push(A.eA(p,B.aO,0,8))
@@ -124291,10 +124291,10 @@ $2(a,b){var s,r,q=null,p="NunitoSans",o=this.a,n=new A.awJ(o,b),m=new A.awK()
 if(!o.ax)s="off"
 else s=o.aV?"natural":"phone"
 r=t.N
-m=A.b([new A.as(B.S8,A.F("Teacher settings",q,q,q,A.c3(22,B.p),q,q,q),q),new A.as(B.Sb,A.F("Language, Ma'am or Sir, and blackboard writing: use the language button next to Settings.",q,q,q,A.bo(q,q,B.ae,q,q,q,q,q,p,B.C,q,13,q,q,B.a0,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),m.$1("Typed answers"),new A.as(B.S7,A.F("When your child types, should the teacher also read her answer aloud?",q,q,q,A.bo(q,q,B.ae,q,q,q,q,q,p,B.C,q,13.5,q,q,B.a0,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),new A.as(B.ki,A.b7a(new A.awD(o,n),B.Z3,A.cK([s],r),!1,r),q),m.$1("Homework"),A.aGj(new A.awE(o,n),B.ais,B.ai8,o.xr),A.aGj(new A.awF(o,n),B.ahn,B.aiP,o.v),m.$1("Younger children"),A.aGj(new A.awG(o,n),B.ai_,B.aiz,o.gPF())],t.p)
+m=A.b([new A.as(B.S8,A.F("Teacher settings",q,q,q,A.c3(22,B.p),q,q,q),q),new A.as(B.Sb,A.F("Language, Ma'am or Sir, and blackboard writing: use the language button next to Settings.",q,q,q,A.bo(q,q,B.ae,q,q,q,q,q,p,B.C,q,13,q,q,B.a0,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),m.$1("Typed answers"),new A.as(B.S7,A.F("When your child types, should the teacher also read her answer aloud?",q,q,q,A.bo(q,q,B.ae,q,q,q,q,q,p,B.C,q,13.5,q,q,B.a0,q,1.35,!0,q,q,q,q,q,q,q,q),q,q,q),q),new A.as(B.ki,A.b7a(new A.awD(o,n),B.Z3,A.cK([s],r),!1,r),q),m.$1("Homework"),A.aGj(new A.awE(o,n),B.ais,B.ai8,o.xr),A.aGj(new A.awF(o,n),B.ahn,B.aiP,o.v),m.$1("Younger children"),A.aGj(new A.awG(o,n),B.ahZ,B.aiz,o.gPF())],t.p)
 if(o.y){r=o.ry
 r=!(r==="lite"||r==="trial")}else r=!1
-if(r)m.push(A.aGj(new A.awH(o,n),B.ahz,B.aiB,o.ay))
+if(r)m.push(A.aGj(new A.awH(o,n),B.ahy,B.aiB,o.ay))
 return A.k3(!0,new A.as(B.SI,A.bt(m,B.L,B.k,B.al),q),!1,B.a7,!0)},
 $S:292}
 A.awJ.prototype={
@@ -124530,7 +124530,7 @@ h.push(new A.fk(q,A.F(q,n,B.b4,n,n,n,n,n),B.bn,n,s))}i=A.zp(B.VV,i,!0,h,n,new A.
 h=A.bbm(n,B.oK,new A.aTC(o),B.aik,o.w)
 s=t.p
 p=A.bk(A.b([B.UF,B.e6,B.SW,A.dg(B.aiI,n,n,new A.aTD(a),n,n)],s),B.r,B.k,B.n,0)
-return A.pm(n,n,A.k3(!0,A.j8(A.b([B.tm,m,B.ahv,B.aaH,l,B.a1,k,B.a1,j,B.a1,i,B.ao,h,B.ao,new A.dm(p,B.fz,B.Sk,n),B.a1,A.f0(B.ahF,o.x?n:o.gaCN(),n)],s),n,B.aH,n,B.a5,!1),!1,B.a7,!0),n,n)}}
+return A.pm(n,n,A.k3(!0,A.j8(A.b([B.tm,m,B.ahu,B.aaH,l,B.a1,k,B.a1,j,B.a1,i,B.ao,h,B.ao,new A.dm(p,B.fz,B.Sk,n),B.a1,A.f0(B.ahE,o.x?n:o.gaCN(),n)],s),n,B.aH,n,B.a5,!1),!1,B.a7,!0),n,n)}}
 A.aTx.prototype={
 $0(){return this.a.x=!0},
 $S:0}
@@ -124813,7 +124813,7 @@ m.toString
 q.push(new A.zN(m,j.h(0,a),b))}}for(p=c.d,o=p.length,k=0;k<p.length;p.length===o||(0,A.v)(p),++k){j=p[k]
 if(J.c(j.h(0,"blocked"),!0)){n=A.d(j.h(0,a))
 m=B.p.j(0,B.p)?B.at:B.p
-q.push(new A.dm(A.bt(A.b([A.F("My HomeTeacher is paused for "+n,b,b,b,new A.w(!0,m,b,a0,B.C,b,18,B.aI,b,-0.3,b,b,1.15,b,b,b,b,b,b,b,b,b,b,b,b,b),b,b,b),B.bb,B.ahp,B.ba,A.dV(B.UA,A.F("Lift the pause for "+A.d(j.h(0,a)),b,b,b,b,b,b,b),new A.aUz(c,j,a4),b)],a2),B.L,B.k,B.n),B.d4,B.aB,b))}}for(p=c.d,o=p.length,n=c.r,k=0;k<p.length;p.length===o||(0,A.v)(p),++k){j=p[k]
+q.push(new A.dm(A.bt(A.b([A.F("My HomeTeacher is paused for "+n,b,b,b,new A.w(!0,m,b,a0,B.C,b,18,B.aI,b,-0.3,b,b,1.15,b,b,b,b,b,b,b,b,b,b,b,b,b),b,b,b),B.bb,B.aho,B.ba,A.dV(B.UA,A.F("Lift the pause for "+A.d(j.h(0,a)),b,b,b,b,b,b,b),new A.aUz(c,j,a4),b)],a2),B.L,B.k,B.n),B.d4,B.aB,b))}}for(p=c.d,o=p.length,n=c.r,k=0;k<p.length;p.length===o||(0,A.v)(p),++k){j=p[k]
 if(n.h(0,j.h(0,a1))!=null){m=n.h(0,j.h(0,a1))
 m.toString
 q.push(c.aHS(j,m))}}for(p=c.d,o=p.length,n=t.ha,m=t.PN,l=t.ei,k=0;k<p.length;p.length===o||(0,A.v)(p),++k){j=p[k]
@@ -124831,7 +124831,7 @@ e=A.fc(j.h(0,"daily_minutes"))
 f=A.ahZ(f,e==null?b:B.e.cv(e))
 e=A.ahP(A.Z(j.h(0,a1)),1)
 d=A.e4(B.a9,b,b,b,B.uK,b,b,b)
-q.push(A.j3(b,new A.dm(A.bk(A.b([new A.fl(1,B.bl,A.bt(A.b([i,new A.dA(new A.aUA(c,j),b),g,new A.j2(h,new A.aUB(),b,l),new A.j2(f,new A.aUC(c,j),b,n),new A.j2(e,new A.aUD(),b,m),B.ba,new A.de(1/0,b,A.dV(B.UJ,A.F("Start "+A.d(j.h(0,a))+"'s lesson",b,B.b4,b,b,b,b,b),new A.aUp(c,j),d),b),B.bh,A.eA(A.b([A.t7(B.Vc,B.ail,new A.aUq(c,j),b),A.t7(B.V0,B.agP,new A.aUr(c,j),b),A.t7(B.V9,B.ahE,new A.aUs(c,j),b)],a2),B.aO,0,4)],a2),B.L,B.k,B.n),b)],a2),B.r,B.k,B.n,0),B.j,B.aB,b),B.O,!1,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,new A.aUt(c,j),b,b,b,b,b,b,!1,B.c_))}q.push(B.ao)
+q.push(A.j3(b,new A.dm(A.bk(A.b([new A.fl(1,B.bl,A.bt(A.b([i,new A.dA(new A.aUA(c,j),b),g,new A.j2(h,new A.aUB(),b,l),new A.j2(f,new A.aUC(c,j),b,n),new A.j2(e,new A.aUD(),b,m),B.ba,new A.de(1/0,b,A.dV(B.UJ,A.F("Start "+A.d(j.h(0,a))+"'s lesson",b,B.b4,b,b,b,b,b),new A.aUp(c,j),d),b),B.bh,A.eA(A.b([A.t7(B.Vc,B.ail,new A.aUq(c,j),b),A.t7(B.V0,B.agP,new A.aUr(c,j),b),A.t7(B.V9,B.ahD,new A.aUs(c,j),b)],a2),B.aO,0,4)],a2),B.L,B.k,B.n),b)],a2),B.r,B.k,B.n,0),B.j,B.aB,b),B.O,!1,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,b,new A.aUt(c,j),b,b,b,b,b,b,!1,B.c_))}q.push(B.ao)
 q.push(A.F("A reminder pops up at 7 pm if homework due by tomorrow is not ticked off.",b,b,b,B.cE,b,b,b))
 q.push(B.e8)
 q.push(A.bcH(new A.aUu(),A.b36(),t.N))
@@ -125131,7 +125131,7 @@ $0(){return this.a.zU(this.b)},
 $S:0}
 A.aUu.prototype={
 $2(a,b){var s=null,r=b.b
-return A.F(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1493":"",s,s,s,B.I1,B.c3,s,s)},
+return A.F(r!=null&&r.length!==0?"My HomeTeacher version "+A.d(r)+" \xb7 web 1494":"",s,s,s,B.I1,B.c3,s,s)},
 $S:784}
 A.rF.prototype={
 ad(){var s=t.XE,r=A.b([],s),q=A.b([],t.Y),p=A.b3T("hinglish"),o=A.b([],t.s),n=A.b6x(),m=A.baZ()
@@ -125534,7 +125534,7 @@ if(p===3)p="Ready\u2026"
 else if(p===2)p="Steady\u2026"
 else{p=m.a.d
 o="Go! Start "+(p==="speak"||p==="assembly"||p==="present"?"speaking":"reading")
-p=o}B.b.E(s,A.b([new A.dm(A.bt(A.b([q,A.F(p,l,l,l,A.c3(22,B.p),l,l,l)],i),B.r,B.k,B.n),r,B.aB,l),A.dg(B.ahJ,l,l,m.gapV(),l,l)],i))}if(m.as===B.cl&&m.fy===0){r=m.a.d
+p=o}B.b.E(s,A.b([new A.dm(A.bt(A.b([q,A.F(p,l,l,l,A.c3(22,B.p),l,l,l)],i),B.r,B.k,B.n),r,B.aB,l),A.dg(B.ahI,l,l,m.gapV(),l,l)],i))}if(m.as===B.cl&&m.fy===0){r=m.a.d
 q=A.b([A.dV(B.V8,A.F(r==="speak"||r==="assembly"||r==="present"?"Start speaking":"Start reading",l,l,l,B.HT,l,l,l),m.garp(),A.e4(B.a9,l,l,B.H8,l,l,l,l)),B.bb],i)
 r=m.a.d
 if(r!=="present"){if(r==="speak")r="A different topic"
@@ -125567,7 +125567,7 @@ for(r=0;r<k.length;r=o){q=new A.aT(10,10)
 p=A.vh(k[r],B.fm,96,120)
 o=r+1
 s.push(new A.as(B.nI,new A.e_(B.bv,m,B.bt,B.o,A.b([new A.oe(new A.cM(q,q,q,q),B.be,p,m),new A.k_(4,4,m,m,m,m,A.b5A(B.at,A.F(""+o,m,m,m,new A.w(!0,B.j,m,l,B.C,m,12,B.a0,m,m,m,m,1.35,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m),12),m),new A.k_(m,0,0,m,m,m,A.kF(m,m,m,B.Vb,m,m,new A.aWz(n,r),m,m,m,m,B.fa),m)],i),m),m))}j.push(A.c4(A.j8(s,m,m,m,B.aM,!1),96,m))}j.push(B.ao)
-j.push(A.bk(A.b([A.bY(A.p_(B.ip,B.I2,new A.aWA(n),m),1),B.bA,A.bY(A.p_(B.vK,B.ahG,new A.aWB(n),m),1)],i),B.r,B.k,B.n,0))
+j.push(A.bk(A.b([A.bY(A.p_(B.ip,B.I2,new A.aWA(n),m),1),B.bA,A.bY(A.p_(B.vK,B.ahF,new A.aWB(n),m),1)],i),B.r,B.k,B.n,0))
 j.push(B.a1)
 k=k.length
 i=k===0
@@ -126214,7 +126214,7 @@ J.bK(n.bo(A.d(o.h(0,"kid")),new A.aYo()),o)}l=B.b.ph(s,0,new A.aYp())
 a=A.ym(c,!0,c,c,c,B.I6,c)
 r=t.p
 q=A.b([],r)
-if(d.a.c.length>1){n=A.b([A.qA(c,B.ai4,new A.aYq(d),d.d==null,c)],r)
+if(d.a.c.length>1){n=A.b([A.qA(c,B.ai3,new A.aYq(d),d.d==null,c)],r)
 for(k=d.a.c,j=k.length,p=0;p<k.length;k.length===j||(0,A.v)(k),++p){i=k[p]
 h=A.F(A.d(i.h(0,"name")),c,c,c,c,c,c,c)
 g=d.d
@@ -126235,7 +126235,7 @@ n=B.p.j(0,B.p)?B.at:B.p
 n=A.b([new A.as(B.S_,A.F(e,c,c,c,new A.w(!0,n,c,b,B.C,c,24,B.aI,c,-0.3,c,c,1.15,c,c,c,c,c,c,c,c,c,c,c,c,c),c,c,c),c)],r)
 for(k=a0.h(0,e),k=new A.eQ(k,k.r,k.e);k.t();){j=k.d
 h=B.p.j(0,B.p)?B.at:B.p
-h=A.b([A.bk(A.b([new A.fl(1,B.bl,A.F(j,c,c,c,new A.w(!0,h,c,b,B.C,c,22,B.aI,c,-0.3,c,c,1.15,c,c,c,c,c,c,c,c,c,c,c,c,c),c,c,c),c),A.t7(B.US,B.ahQ,new A.aYt(d,j,e,a0),c)],r),B.r,B.k,B.n,0)],r)
+h=A.b([A.bk(A.b([new A.fl(1,B.bl,A.F(j,c,c,c,new A.w(!0,h,c,b,B.C,c,22,B.aI,c,-0.3,c,c,1.15,c,c,c,c,c,c,c,c,c,c,c,c,c),c,c,c),c),A.t7(B.US,B.ahP,new A.aYt(d,j,e,a0),c)],r),B.r,B.k,B.n,0)],r)
 j=a0.h(0,e).h(0,j)
 j.toString
 j=J.aH(j)
@@ -126456,7 +126456,7 @@ if(!h.f){r=c.length
 q=r>=6
 p=q?g:new A.aZJ(h)
 p=A.c4(A.ald(B.vI,A.F(r===0?"Take photo":"Add another page",g,g,g,B.jh,g,g,g),p),56,g)
-e=A.b([p,A.t7(B.oE,B.ahI,q?g:new A.aZK(h),g),B.ao],e)
+e=A.b([p,A.t7(B.oE,B.ahH,q?g:new A.aZK(h),g),B.ao],e)
 if(c.length!==0){r=A.e4(B.a9,g,g,g,g,g,g,g)
 c=c.length
 q=c===1?"":"s"
@@ -126579,7 +126579,7 @@ l.push(new A.as(B.nI,new A.oe(new A.cM(p,p,p,p),B.be,A.vh(s[q],B.fm,o,80),o),o))
 s=s.length
 r=s===1?"":"s"
 r=A.bt(A.b([l,B.ao,A.F(""+s+" page"+r+" ready. More pages for this homework?",o,o,o,B.dK,o,o,o)],m),B.r,B.k,B.al)
-return A.lr(A.b([A.dg(B.ahU,o,o,new A.b3d(a),o,o),A.f0(B.ahP,new A.b3e(a),o)],m),o,r,n)},
+return A.lr(A.b([A.dg(B.ahT,o,o,new A.b3d(a),o,o),A.f0(B.ahO,new A.b3e(a),o)],m),o,r,n)},
 $S:43}
 A.b3d.prototype={
 $0(){A.bR(this.a,!1).cD(!0)
@@ -127707,10 +127707,10 @@ k=A.bk(A.b([m,B.eX,A.bY(A.F("Team account: "+k,n,n,n,A.c3(19,B.p),n,n,n),1)],s),
 m=t.y
 r=A.cK([j],m)
 return new A.dm(A.bt(A.b([k,B.bh,B.ah4,B.ba,A.b7a(new A.ayq(o),B.ZM,r,!0,m)],s),B.L,B.k,B.n),B.fz,B.Ss,n)}if(l){m=o.d
-if(m==null)q="Start with a 7-day trial week for \u20b959: homework help, chapters and tests, talking with the everyday voice, and a 5-minute live call."
+if(m==null)q="Start with a 7-day trial week for \u20b999: homework help, chapters and tests, talking with the everyday voice, and a 5-minute live call."
 else{if(m>0){s=m===1?"day":"days"
 s=A.d(m)+" "+s+" left: homework help, chapters and tests, talking with the everyday voice, and a 5-minute live call."
-m=s}else m="Start with a 7-day trial week for \u20b959, or choose Lite or Premium. Payments open soon."
+m=s}else m="Start with a 7-day trial week for \u20b999, or choose Lite or Premium. Payments open soon."
 q=m}}else q=j?"Talk, type and homework help, with 15 minutes of live calls a month.":"Live calls with Ma'am and Sir, unlimited photo checks and the TV app."
 if(l){m=o.d
 m=(m==null?1:m)<=0}else m=!1
@@ -127725,7 +127725,7 @@ r=t.p
 k=A.b([A.F(k,n,n,n,A.c3(19,B.p),n,n,n),A.F(q,n,n,n,B.cE,n,n,n),new A.dQ(B.dO,n,n,A.dg(B.agO,n,n,new A.ayr(o,a),n,A.t8(n,n,n,n,n,n,n,n,n,n,n,n,B.a7,n,n,n,n,n,n,B.fa)),n)],r)
 if(l){p=o.d
 p=(p==null?1:p)<=0}else p=!1
-if(p)k.push(new A.as(B.uL,A.dV(B.vJ,B.aho,new A.ays(o,a),A.e4(B.a9,n,n,n,n,n,n,n)),n))
+if(p)k.push(new A.as(B.uL,A.dV(B.vJ,B.ai6,new A.ays(o,a),A.e4(B.a9,n,n,n,n,n,n,n)),n))
 if(l)k.push(new A.dQ(B.dO,n,n,A.dg(B.ah0,n,n,new A.ayt(o,a),n,A.t8(n,n,n,n,n,n,n,n,n,n,n,n,B.a7,n,n,n,n,n,n,B.fa)),n))
 return new A.dm(A.bk(A.b([new A.as(B.nJ,s,n),B.eX,A.bY(A.bt(k,B.L,B.k,B.n),1)],r),B.L,B.k,B.n,0),m,B.Sr,n)},
 Bm(a){return this.aHY(a)},
@@ -127760,7 +127760,7 @@ $0(){return this.a.Bm(this.b)},
 $S:0}
 A.ayp.prototype={
 $1(a){var s=null,r=this.a,q=A.f8(s,B.ab,!0,s,!0,B.o,s,A.ft(),r,s,s,s,s,s,2,B.Wa,B.O,!0,s,!0,s,!1,s,B.aD,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new A.aym(a),s,!1,s,s,!1,s,!0,s,B.aH,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.a3,s,B.abO,s,s,s,s)
-return A.lr(A.b([A.dg(B.hm,s,s,new A.ayn(a),s,s),A.f0(B.ahM,new A.ayo(a,r),s)],t.p),s,q,B.ai9)},
+return A.lr(A.b([A.dg(B.hm,s,s,new A.ayn(a),s,s),A.f0(B.ahL,new A.ayo(a,r),s)],t.p),s,q,B.ai9)},
 $S:43}
 A.aym.prototype={
 $1(a){A.bR(this.a,!1).cD(a)
@@ -127779,7 +127779,7 @@ A.b4H.prototype={
 $1(a){var s=null,r=this.a,q=A.b([A.F("Choose how your child learns",s,s,s,A.c3(24,B.p),s,s,s),B.bh,B.ahj,B.bb,B.aip,B.e7,A.rb(new A.b4F(r)),B.e7,B.amb,B.e7],t.p)
 if(r!=="staff")q.push(new A.ML(r,this.b,s))
 q.push(B.ba)
-q.push(A.oZ(B.ahH,new A.b4G(a),s))
+q.push(A.oZ(B.ahG,new A.b4G(a),s))
 return A.k3(!0,A.wH(A.eX(new A.ec(B.Kj,A.bt(q,B.bG,B.k,B.n),s),s,s),B.Sp,!1),!1,B.a7,!0)},
 $S:798}
 A.b4F.prototype={
@@ -127825,7 +127825,7 @@ A.ML.prototype={
 ad(){return new A.a2I()}}
 A.a2I.prototype={
 K(a){var s,r,q,p,o=this,n=null,m=o.d?B.WY:B.a_Z,l=new A.aLN(o,a),k=t.p,j=A.b([A.F("Pay securely",n,n,n,A.c3(20,B.p),n,n,n),B.bb],k)
-if(A.b9g(o.a.c)==="Trial week")j.push(new A.as(B.nG,A.dV(B.vJ,B.ai6,new A.aLP(l),A.e4(B.a9,n,n,B.eW,n,n,n,n)),n))
+if(A.b9g(o.a.c)==="Trial week")j.push(new A.as(B.nG,A.dV(B.vJ,B.ai5,new A.aLP(l),A.e4(B.a9,n,n,B.eW,n,n,n,n)),n))
 s=t.y
 j.push(A.b7a(new A.aLQ(o),B.a_J,A.cK([o.d],s),!0,s))
 j.push(B.ao)
@@ -136644,8 +136644,8 @@ B.Rb=new A.lF(3,"restore")
 B.i8=new A.jG(null,B.Rb,null,null,null,null)
 B.Rj=new A.V1(null)
 B.Rk=new A.Go(null,null,null,null,null,null,null,null,null)
-B.ahu=new A.a9("Board exams",null,null,null,null,null,null,null,null,null)
-B.Rl=new A.fk("boards",B.ahu,B.bn,null,t.b7)
+B.aht=new A.a9("Board exams",null,null,null,null,null,null,null,null,null)
+B.Rl=new A.fk("boards",B.aht,B.bn,null,t.b7)
 B.Rs=new A.Gq(null,null,null,null)
 B.bf=new A.aS(1e5)
 B.d7=new A.aS(1e6)
@@ -136857,8 +136857,8 @@ B.bl=new A.Vx(0,"tight")
 B.uZ=new A.fl(1,B.bl,B.nE,null)
 B.au=new A.i6(700)
 B.agh=new A.w(!0,null,null,null,null,null,null,B.au,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahW=new A.a9("Start with a 7-day trial week for \u20b959: homework help, chapters, tests and talking with Ma'am and Sir, plus a 5-minute live call. Then choose Lite (\u20b9499 a month) or Premium (from \u20b9899).",null,B.agh,null,null,null,null,null,null,null)
-B.SW=new A.fl(1,B.bl,B.ahW,null)
+B.ahV=new A.a9("Start with a 7-day trial week for \u20b999: homework help, chapters, tests and talking with Ma'am and Sir, plus a 5-minute live call. Then choose Lite (\u20b9499 a month) or Premium (from \u20b9899).",null,B.agh,null,null,null,null,null,null,null)
+B.SW=new A.fl(1,B.bl,B.ahV,null)
 B.SX=new A.zB(null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.oj=new A.Vo(0,"auto")
 B.SY=new A.Vo(1,"locked")
@@ -137227,8 +137227,8 @@ B.dz=new A.vo(3,"all")
 B.dK=new A.w(!0,null,null,null,null,null,null,B.au,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ah3=new A.a9("No sessions yet in this time. After each talk with the teacher (on the phone or the TV), short notes appear here.",null,B.dK,null,null,null,null,null,null,null)
 B.WE=new A.dm(B.ah3,B.j,B.aB,null)
-B.ahr=new A.a9("I could not read the page. Take a closer photo in good light.",null,B.hl,null,null,null,null,null,null,null)
-B.WF=new A.dm(B.ahr,B.j,B.aB,null)
+B.ahq=new A.a9("I could not read the page. Take a closer photo in good light.",null,B.hl,null,null,null,null,null,null,null)
+B.WF=new A.dm(B.ahq,B.j,B.aB,null)
 B.av=new A.HI(0,"ariaLabel")
 B.kM=new A.HI(1,"domText")
 B.it=new A.HI(2,"sizedSpan")
@@ -137444,12 +137444,12 @@ B.J5=new A.jz("",6,"userDeleted")
 B.wi=s([B.fi,B.fh,B.ej,B.fj,B.hE,B.rr,B.J5,B.rq],A.am("z<jz>"))
 B.YS=s(["Not started","Taught","Needs practice","Revised"],t.s)
 B.YW=s(["Kalam","Mukta"],t.s)
-B.ai2=new A.a9("JEE (Engineering)",null,null,null,null,null,null,null,null,null)
-B.Rn=new A.fk("jee",B.ai2,B.bn,null,t.b7)
+B.ai1=new A.a9("JEE (Engineering)",null,null,null,null,null,null,null,null,null)
+B.Rn=new A.fk("jee",B.ai1,B.bn,null,t.b7)
 B.ah_=new A.a9("NEET (Medical)",null,null,null,null,null,null,null,null,null)
 B.Rr=new A.fk("neet",B.ah_,B.bn,null,t.b7)
-B.ai5=new A.a9("CUET",null,null,null,null,null,null,null,null,null)
-B.Rm=new A.fk("cuet",B.ai5,B.bn,null,t.b7)
+B.ai4=new A.a9("CUET",null,null,null,null,null,null,null,null,null)
+B.Rm=new A.fk("cuet",B.ai4,B.bn,null,t.b7)
 B.YY=s([B.Rn,B.Rr,B.Rm],t.FG)
 B.bE=new A.hG(0,"icon")
 B.bW=new A.hG(1,"input")
@@ -137481,10 +137481,10 @@ B.wl=s([B.ale,B.alj,B.alh,B.ali,B.alg,B.alf],A.am("z<pX>"))
 B.C=s(["Mukta"],t.s)
 B.aiK=new A.a9("No",null,null,null,null,null,null,null,null,null)
 B.L7=new A.i3("off",null,B.aiK,t.Zx)
-B.ahx=new A.a9("Phone voice",null,null,null,null,null,null,null,null,null)
-B.L3=new A.i3("phone",null,B.ahx,t.Zx)
-B.aht=new A.a9("Teacher",null,null,null,null,null,null,null,null,null)
-B.L4=new A.i3("natural",null,B.aht,t.Zx)
+B.ahw=new A.a9("Phone voice",null,null,null,null,null,null,null,null,null)
+B.L3=new A.i3("phone",null,B.ahw,t.Zx)
+B.ahs=new A.a9("Teacher",null,null,null,null,null,null,null,null,null)
+B.L4=new A.i3("natural",null,B.ahs,t.Zx)
 B.Z3=s([B.L7,B.L3,B.L4],A.am("z<i3<h>>"))
 B.Za=s(["I don't understand","Give me a hint","Check my answer","Explain with an example","Show me how to solve it","Quiz me on this"],t.s)
 B.wm=s([0,21,51,121,151,191,271,321,360],t.n)
@@ -137642,8 +137642,8 @@ B.pf=new A.jS(7,"functionModifier")
 B.BJ=new A.jS(8,"symbolModifier")
 B.ww=s([B.fW,B.fX,B.fY,B.fZ,B.pc,B.pd,B.pe,B.pf,B.BJ],A.am("z<jS>"))
 B.a_I=s(["1st quarter","2nd quarter","3rd quarter","4th quarter"],t.s)
-B.ahs=new A.a9("Monthly",null,null,null,null,null,null,null,null,null)
-B.L6=new A.i3(!1,null,B.ahs,t.Mt)
+B.ahr=new A.a9("Monthly",null,null,null,null,null,null,null,null,null)
+B.L6=new A.i3(!1,null,B.ahr,t.Mt)
 B.ah1=new A.a9("Yearly: 1 month free",null,null,null,null,null,null,null,null,null)
 B.L8=new A.i3(!0,null,B.ah1,t.Mt)
 B.a_J=s([B.L6,B.L8],t.st)
@@ -139165,20 +139165,20 @@ B.UG=new A.bw(B.fR,18,B.a9,null,null)
 B.a5k=new A.as(B.nJ,B.UG,null)
 B.S4=new A.aa(0,60,0,0)
 B.a5l=new A.as(B.S4,B.tm,null)
-B.ai3=new A.a9("Could not connect. Check your internet.",null,null,null,null,null,null,null,null,null)
-B.a5m=new A.as(B.ih,B.ai3,null)
+B.ai2=new A.a9("Could not connect. Check your internet.",null,null,null,null,null,null,null,null,null)
+B.a5m=new A.as(B.ih,B.ai2,null)
 B.Sy=new A.aa(24,8,24,0)
 B.cE=new A.w(!0,B.ae,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahT=new A.a9("When the time is used up, the teacher says goodbye for the day. It resets at midnight.",null,B.cE,null,null,null,null,null,null,null)
-B.a5n=new A.as(B.Sy,B.ahT,null)
+B.ahS=new A.a9("When the time is used up, the teacher says goodbye for the day. It resets at midnight.",null,B.cE,null,null,null,null,null,null,null)
+B.a5n=new A.as(B.Sy,B.ahS,null)
 B.a5o=new A.as(B.uQ,B.jE,null)
 B.Sd=new A.aa(14,0,14,0)
 B.Ue=new A.b2(63670,"MaterialIcons",!1)
 B.V7=new A.bw(B.Ue,null,B.j,null,null)
 B.eY=new A.de(6,null,null,null)
 B.agn=new A.w(!0,B.j,null,null,null,null,16,B.ak,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ahq=new A.a9("Menu",null,B.agn,null,null,null,null,null,null,null)
-B.Y9=s([B.V7,B.eY,B.ahq],t.p)
+B.ahp=new A.a9("Menu",null,B.agn,null,null,null,null,null,null,null)
+B.Y9=s([B.V7,B.eY,B.ahp],t.p)
 B.a7T=new A.B7(B.aM,B.k,B.al,B.r,null,B.cG,null,0,B.Y9,null)
 B.a5p=new A.as(B.Sd,B.a7T,null)
 B.a5q=new A.IL(null)
@@ -139232,8 +139232,8 @@ B.WT=new A.rf(B.vG,B.I6,null,null,null,null,null,null,null,null,!0,null,null,!1,
 B.a6i=new A.rA("reports",B.WT,null,t.wI)
 B.Ul=new A.b2(984737,"MaterialIcons",!1)
 B.UC=new A.bw(B.Ul,null,null,null,null)
-B.ahV=new A.a9("Plans",null,null,null,null,null,null,null,null,null)
-B.WU=new A.rf(B.UC,B.ahV,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.ahU=new A.a9("Plans",null,null,null,null,null,null,null,null,null)
+B.WU=new A.rf(B.UC,B.ahU,null,null,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.a6j=new A.rA("plans",B.WU,null,t.wI)
 B.TQ=new A.b2(58291,"MaterialIcons",!1)
 B.UR=new A.bw(B.TQ,null,null,null,null)
@@ -140088,43 +140088,43 @@ B.ahl=new A.a9("Use this",null,null,null,null,null,null,null,null,null)
 B.ahm=new A.a9("Do you want to do homework, or study something else?",null,B.hj,null,null,null,null,null,null,null)
 B.ahn=new A.a9("For notebook checks, your child holds the page up to the camera. Off: take a photo.",null,null,null,null,null,null,null,null,null)
 B.I3=new A.a9("Add",null,null,null,null,null,null,null,null,null)
-B.aho=new A.a9("Start 7 days for \u20b959",null,null,null,null,null,null,null,null,null)
-B.ahp=new A.a9("Your child used abusive language more than once. You were sent a message about each one. Talk to your child first, then you can lift the pause.",null,null,null,null,null,null,null,null,null)
+B.aho=new A.a9("Your child used abusive language more than once. You were sent a message about each one. Talk to your child first, then you can lift the pause.",null,null,null,null,null,null,null,null,null)
 B.hm=new A.a9("Cancel",null,null,null,null,null,null,null,null,null)
-B.ahv=new A.a9("A home teacher for your child, every evening.",null,B.hj,B.c3,null,null,null,null,null,null)
-B.ahw=new A.a9("Send the email again",null,null,null,null,null,null,null,null,null)
-B.ahy=new A.a9("Teacher",null,B.dk,null,null,null,null,null,null,null)
-B.ahz=new A.a9("After using the mic in the typing box once, the teacher listens again by herself after each answer.",null,null,null,null,null,null,null,null,null)
-B.ahA=new A.a9("Choose photo",null,null,null,null,null,null,null,null,null)
-B.ahB=new A.a9("Finish homework time",null,B.jh,null,null,null,null,null,null,null)
-B.ahC=new A.a9("End call",null,B.HU,null,null,null,null,null,null,null)
-B.ahD=new A.a9("Blackboard writing",null,B.dk,null,null,null,null,null,null,null)
-B.ahE=new A.a9("Edit",null,null,null,null,null,null,null,null,null)
-B.ahF=new A.a9("Let's go",null,null,null,null,null,null,null,null,null)
-B.ahG=new A.a9("Choose photos",null,null,null,null,null,null,null,null,null)
-B.ahH=new A.a9("Close",null,null,null,null,null,null,null,null,null)
-B.ahI=new A.a9("Choose from gallery",null,null,null,null,null,null,null,null,null)
-B.ahJ=new A.a9("Wait, not yet",null,null,null,null,null,null,null,null,null)
-B.ahK=new A.a9("For grown-ups: press and hold the button below.",null,null,null,null,null,null,null,null,null)
+B.ahu=new A.a9("A home teacher for your child, every evening.",null,B.hj,B.c3,null,null,null,null,null,null)
+B.ahv=new A.a9("Send the email again",null,null,null,null,null,null,null,null,null)
+B.ahx=new A.a9("Teacher",null,B.dk,null,null,null,null,null,null,null)
+B.ahy=new A.a9("After using the mic in the typing box once, the teacher listens again by herself after each answer.",null,null,null,null,null,null,null,null,null)
+B.ahz=new A.a9("Choose photo",null,null,null,null,null,null,null,null,null)
+B.ahA=new A.a9("Finish homework time",null,B.jh,null,null,null,null,null,null,null)
+B.ahB=new A.a9("End call",null,B.HU,null,null,null,null,null,null,null)
+B.ahC=new A.a9("Blackboard writing",null,B.dk,null,null,null,null,null,null,null)
+B.ahD=new A.a9("Edit",null,null,null,null,null,null,null,null,null)
+B.ahE=new A.a9("Let's go",null,null,null,null,null,null,null,null,null)
+B.ahF=new A.a9("Choose photos",null,null,null,null,null,null,null,null,null)
+B.ahG=new A.a9("Close",null,null,null,null,null,null,null,null,null)
+B.ahH=new A.a9("Choose from gallery",null,null,null,null,null,null,null,null,null)
+B.ahI=new A.a9("Wait, not yet",null,null,null,null,null,null,null,null,null)
+B.ahJ=new A.a9("For grown-ups: press and hold the button below.",null,null,null,null,null,null,null,null,null)
 B.I4=new A.a9("Add chapters",null,null,null,null,null,null,null,null,null)
-B.ahL=new A.a9("Back to the parent screen?",null,null,null,null,null,null,null,null,null)
-B.ahM=new A.a9("Unlock",null,null,null,null,null,null,null,null,null)
-B.ahN=new A.a9("Yes, do my homework first",null,B.qA,null,null,null,null,null,null,null)
-B.ahO=new A.a9("Add a book",null,null,null,null,null,null,null,null,null)
+B.ahK=new A.a9("Back to the parent screen?",null,null,null,null,null,null,null,null,null)
+B.ahL=new A.a9("Unlock",null,null,null,null,null,null,null,null,null)
+B.ahM=new A.a9("Yes, do my homework first",null,B.qA,null,null,null,null,null,null,null)
+B.ahN=new A.a9("Add a book",null,null,null,null,null,null,null,null,null)
 B.I5=new A.a9("Skip",null,null,null,null,null,null,null,null,null)
-B.ahP=new A.a9("Check now",null,null,null,null,null,null,null,null,null)
-B.ahQ=new A.a9("WhatsApp",null,null,null,null,null,null,null,null,null)
-B.ahR=new A.a9("Ask my tutor",null,null,null,null,null,null,null,null,null)
-B.ahS=new A.a9("Snap the school diary or tap Type. Nothing today? Study with the teacher.",null,B.f4,B.c3,null,null,null,null,null,null)
-B.ahU=new A.a9("Add another page",null,null,null,null,null,null,null,null,null)
-B.ahX=new A.a9("My homework",null,B.qA,null,null,null,null,null,null,null)
-B.ahY=new A.a9("Type",null,null,null,null,null,null,null,null,null)
-B.ahZ=new A.a9("Add a task",null,null,null,null,null,null,null,null,null)
-B.ai_=new A.a9("Large Yes, No and I don't know buttons, for children who are still learning to read.",null,null,null,null,null,null,null,null,null)
-B.ai0=new A.a9("Email me a sign-in link",null,null,null,null,null,null,null,null,null)
-B.ai1=new A.a9("Hold for parents",null,null,null,null,null,null,null,null,null)
-B.ai4=new A.a9("All children",null,null,null,null,null,null,null,null,null)
-B.ai6=new A.a9("Start with a 7-day trial week \xb7 \u20b959",null,null,null,null,null,null,null,null,null)
+B.ahO=new A.a9("Check now",null,null,null,null,null,null,null,null,null)
+B.ahP=new A.a9("WhatsApp",null,null,null,null,null,null,null,null,null)
+B.ahQ=new A.a9("Ask my tutor",null,null,null,null,null,null,null,null,null)
+B.ahR=new A.a9("Snap the school diary or tap Type. Nothing today? Study with the teacher.",null,B.f4,B.c3,null,null,null,null,null,null)
+B.ahT=new A.a9("Add another page",null,null,null,null,null,null,null,null,null)
+B.ahW=new A.a9("My homework",null,B.qA,null,null,null,null,null,null,null)
+B.ahX=new A.a9("Type",null,null,null,null,null,null,null,null,null)
+B.ahY=new A.a9("Add a task",null,null,null,null,null,null,null,null,null)
+B.ahZ=new A.a9("Large Yes, No and I don't know buttons, for children who are still learning to read.",null,null,null,null,null,null,null,null,null)
+B.ai_=new A.a9("Email me a sign-in link",null,null,null,null,null,null,null,null,null)
+B.ai0=new A.a9("Hold for parents",null,null,null,null,null,null,null,null,null)
+B.ai3=new A.a9("All children",null,null,null,null,null,null,null,null,null)
+B.ai5=new A.a9("Start with a 7-day trial week \xb7 \u20b999",null,null,null,null,null,null,null,null,null)
+B.ai6=new A.a9("Start 7 days for \u20b999",null,null,null,null,null,null,null,null,null)
 B.ai7=new A.a9("No sessions yet. Talk to the teacher to start one.",null,B.cE,null,null,null,null,null,null,null)
 B.ai8=new A.a9("Start homework time as a call",null,null,null,null,null,null,null,null,null)
 B.ai9=new A.a9("Tester code",null,null,null,null,null,null,null,null,null)
@@ -140143,7 +140143,7 @@ B.aej=new A.w(!0,B.p,null,null,null,null,13.5,B.au,null,null,null,null,null,null
 B.aim=new A.a9("Family plan: all your children, any classes, on one plan. 600 voice minutes a month shared, and each child keeps their own daily limit. Best for two children from Class 6 up, or any three children.",null,B.aej,null,null,null,null,null,null,null)
 B.ain=new A.a9("Pay for a year and get one month free, on Lite and Premium.",null,B.qC,null,null,null,null,null,null,null)
 B.aio=new A.a9("Send to parent",null,null,null,null,null,null,null,null,null)
-B.aip=new A.a9("Every family starts with a 7-day trial week for \u20b959. We charge only for the voice teacher.",null,B.hl,null,null,null,null,null,null,null)
+B.aip=new A.a9("Every family starts with a 7-day trial week for \u20b999. We charge only for the voice teacher.",null,B.hl,null,null,null,null,null,null,null)
 B.ais=new A.a9("Homework time begins with the teacher talking. Off: it starts in the chat.",null,null,null,null,null,null,null,null,null)
 B.ait=new A.a9("Finish paying",null,null,null,null,null,null,null,null,null)
 B.aiu=new A.a9("The teacher uses the class and board to explain at the right level.",null,B.f4,null,null,null,null,null,null,null)
