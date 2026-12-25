@@ -399,7 +399,7 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 /* New this month */
 .whatsnew { padding: 54px 0 46px; background: linear-gradient(180deg, #FFF8E6 0%, #FFFFFF 100%); }
 .whatsnew h2 { margin: 4px 0 26px; }
-.newgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.newgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .newgrid li { background: #fff; border-radius: 22px; padding: 22px 22px 20px; box-shadow: 0 12px 28px rgba(30,41,90,.10); border: 2px solid transparent; }
 .newgrid li i { font-style: normal; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; font-size: 28px; margin-bottom: 12px; }
 .newgrid h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); line-height: 1.25; }
@@ -412,3 +412,8 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .newgrid .n6 i { background: #D4F5E4; }
 @media (max-width: 900px) { .newgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .newgrid { grid-template-columns: 1fr; } .whatsnew { padding: 40px 0 34px; } }
+
+.ticks .sub { list-style: none; margin: 6px 0 2px; padding: 0 0 0 4px; }
+.ticks .sub li { position: relative; padding-left: 18px; margin: 4px 0; font-size: .97em; }
+.ticks .sub li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--sun); }
+.newtag { display: inline-block; background: #FFE9A8; color: #7A4A00; font-size: 12px; font-weight: 900; border-radius: 999px; padding: 1px 8px; vertical-align: 2px; }
