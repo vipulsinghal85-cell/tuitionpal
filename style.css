@@ -634,3 +634,8 @@ details.cmpwrap[open] > summary::after { content: none; }
 .totop.show { opacity: 1; pointer-events: auto; transform: none; }
 .totop svg { width: 26px; height: 26px; fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .totop:hover { background: #FBB33A; }
+.totop { position: fixed; right: 18px; bottom: 22px; z-index: 30; width: 50px; height: 50px; border-radius: 50%; background: var(--navy); display: grid; place-items: center; box-shadow: 0 8px 20px rgba(20,32,72,.3); opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.totop.show { opacity: 1; transform: none; pointer-events: auto; }
+.totop svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.totop:hover { background: #24449E; }
+@media (prefers-reduced-motion: reduce) { .totop { transition: none; } }
