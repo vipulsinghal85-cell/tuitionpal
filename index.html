@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#1E3A8A">
 <link rel="icon" href="favicon.png?v=2">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=29">
+<link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
 
@@ -70,7 +70,7 @@
   <div class="wrap center">
     <h2>Homework time shouldn't mean tears</h2>
     <p class="lead">Most parents know the evening routine: a tired child, a full school diary and a chapter nobody at home remembers how to explain.</p>
-    <div class="notes">
+    <div class="notes swipe">
       <div class="n1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.5V14M12 17v.01"/></svg></span><h3>Stuck on one question</h3><p>The child gets stuck, and the whole evening goes with it.</p></div>
       <div class="n2"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>Parents are tired too</h3><p>After a long day, there's little time or patience left to teach maths or Sanskrit.</p></div>
       <div class="n3"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 9h16M8 3v4M16 3v4M9 13l6 4M15 13l-6 4"/></svg></span><h3>Tuition isn't always there</h3><p>Tutors cost a lot and take leave for holidays, festivals and weekends. Exams don't.</p></div>
@@ -87,11 +87,12 @@
       <h2>One evening with Ma'am or Sir</h2>
       <p class="lead">Your child picks Ma'am or Sir, taps Talk and speaks, as if a teacher were sitting beside them.</p>
     </div>
-    <ol class="steps">
-      <li><img src="img/pose_wave.webp?v=3" alt="Ma'am waving hello"><h3>Say hello</h3><p>Ma'am greets your child by name: "How was your day? Anything to share?" Then she asks what's due tomorrow.</p></li>
-      <li><img src="img/sir_think.webp?v=1" alt="Sir thinking"><h3>Show the diary</h3><p>A photo of the school diary becomes a homework list.</p></li>
-      <li><img src="img/pose_explain.webp?v=3" alt="Ma'am explaining"><h3>Learn step by step</h3><p>She explains, gives hints and lets the child try. She never just hands over answers.</p></li>
-      <li><img src="img/sir_praise.webp?v=1" alt="Sir cheering"><h3>Quiz and cheer</h3><p>A quick quiz checks what your child has learned. You get a short report.</p></li>
+    <ol class="steps swipe">
+      <li><img src="img/pose_wave.webp?v=3" alt="Ma'am waving hello"><span class="time">7:00 pm</span><h3>Say hello</h3><p>Ma'am greets your child by name: "How was your day? Anything to share?" Then she asks what's due tomorrow.</p></li>
+      <li><img src="img/sir_think.webp?v=1" alt="Sir thinking"><span class="time">7:05 pm</span><h3>Show the diary</h3><p>A photo of the school diary becomes a homework list.</p></li>
+      <li><img src="img/pose_explain.webp?v=3" alt="Ma'am explaining"><span class="time">7:10 pm</span><h3>Learn step by step</h3><p>She explains, gives hints and lets the child try. She never just hands over answers.</p></li>
+      <li><img src="img/sir_praise.webp?v=1" alt="Sir cheering"><span class="time">7:40 pm</span><h3>Quiz and cheer</h3><p>A quick quiz checks what your child has learned.</p></li>
+      <li class="rep"><div class="minirep" aria-hidden="true"><b>Kabir's day</b><span>Studied 35 min</span><span>Maths 5.2 ✓</span><span>Quiz 4 of 4</span><span class="pend">English: pending</span></div><span class="time">9:00 pm</span><h3>Your report</h3><p>On your phone: what was studied, the quiz score, and what is still pending.</p></li>
     </ol>
   </div>
 </section>
@@ -175,7 +176,11 @@
 <section>
   <div class="wrap">
     <div class="row">
-      <div class="pic"><div class="phone"><img src="img/n_home.webp?v=2" alt="The child's home screen with Ma'am"></div></div>
+      <div class="pic"><figure class="cals" aria-label="An example month: a home tutor gives 12 classes and takes 5 days of leave in exam week; Ma'am and Sir are there all 30 evenings">
+        <div class="cal t"><h4>Home tutor</h4><div class="grid"><i class="">1</i><i class="on">2</i><i class="">3</i><i class="on">4</i><i class="">5</i><i class="on">6</i><i class="">7</i><i class="">8</i><i class="on">9</i><i class="">10</i><i class="off">11</i><i class="">12</i><i class="off">13</i><i class="">14</i><i class="">15</i><i class="off">16</i><i class="">17</i><i class="off">18</i><i class="">19</i><i class="off">20</i><i class="">21</i><i class="">22</i><i class="on">23</i><i class="">24</i><i class="on">25</i><i class="">26</i><i class="on">27</i><i class="">28</i><i class="">29</i><i class="">30</i></div><p><span class="k on"></span>7 classes</p><p><span class="k off"></span>5 days of leave</p></div>
+        <div class="cal u"><h4>Ma'am and Sir</h4><div class="grid"><i class="on">1</i><i class="on">2</i><i class="on">3</i><i class="on">4</i><i class="on">5</i><i class="on">6</i><i class="on">7</i><i class="on">8</i><i class="on">9</i><i class="on">10</i><i class="on">11</i><i class="on">12</i><i class="on">13</i><i class="on">14</i><i class="on">15</i><i class="on">16</i><i class="on">17</i><i class="on">18</i><i class="on">19</i><i class="on">20</i><i class="on">21</i><i class="on">22</i><i class="on">23</i><i class="on">24</i><i class="on">25</i><i class="on">26</i><i class="on">27</i><i class="on">28</i><i class="on">29</i><i class="on">30</i></div><p><span class="k on"></span>All 30 evenings</p></div>
+        <figcaption>An example month, with festival leave right before the unit test.</figcaption>
+      </figure></div>
       <div>
         <p class="kicker">Always there</p>
         <h2>Compared with home tuition</h2>
@@ -200,11 +205,16 @@
     <p class="kicker">"Can't I just use any AI chat platform?"</p>
     <h2>You could use any AI chat platform. We built a teacher.</h2>
     <p class="lead">Chat apps are powerful, and many now have good study modes. But the study mode is optional, they are made for teens and adults, and they don't tell you what your child learned. My HomeTeacher is a teacher by default, built for children, with you in charge.</p>
-    <div class="proof"><div class="pf"><b>−17%</b><p>AI that handed out answers lowered exam scores by 17% in a real classroom trial. A hints-first version removed that harm. Ma'am and Sir teach hints-first.</p><small><a href="https://www.pnas.org/doi/10.1073/pnas.2422633122">Bastani et al., PNAS, 2025</a></small></div><div class="pf"><b>Adult in the loop</b><p>In Indian schools, learning gains came from an adult keeping an eye on the work, not from the software alone. Our lesson report puts you in that seat.</p><small><a href="https://www.nber.org/system/files/working_papers/w34683/w34683.pdf">NBER working paper w34683, 2026</a></small></div><div class="pf"><b>13+ or 18+</b><p>Popular chat apps are meant for teens or adults. My HomeTeacher is made for children from Nursery to Class 12, with a parent's consent first.</p><small>Chat apps' own terms of use, 2026</small></div><div class="pf"><b>No ads. No tracking.</b><p>India's DPDP rules ban tracking and targeted ads aimed at children from May 2027. We never had them.</p><small>DPDP Act, Section 9</small></div></div>
-    <div class="vsgrid" role="table" aria-label="Any other AI chat platform, compared with My HomeTeacher">
-      <div class="vshead" role="row"><span></span><span class="no"><i aria-hidden="true">💬</i> Any other AI chat platform</span><span class="yes"><span class="duo"><img src="img/hero_maam.webp?v=3" alt="" width="44" height="44"><img src="img/hero_sir.webp?v=3" alt="" width="44" height="44"></span> My HomeTeacher</span></div>
-      <ul><li><b><i class="vic" aria-hidden="true">🧑‍🏫</i>How it explains</b><span class="no">Good study modes exist, but your child switches them on and off</span><span class="yes">Always teaches: one small step, an everyday example (like roti for fractions), a question to check, and the chalkboard, at your child's level and in their language</span></li><li><b><i class="vic" aria-hidden="true">🎯</i>The right level</b><span class="no">Pitches each answer at whatever level it guesses, unless you keep reminding it of the class</span><span class="yes">Always at your child's class level, from your board's syllabus: no jumping ahead to topics from higher classes</span></li><li><b><i class="vic" aria-hidden="true">💡</i>Getting answers</b><span class="no">Answers anything, any time, if your child asks</span><span class="yes">Hints first. It won't write the essay or hand over the answer</span></li><li><b><i class="vic" aria-hidden="true">🔒</i>The rules</b><span class="no">Study mode is a switch your child controls</span><span class="yes">You set the rules once. We enforce them on our server, and a child lock keeps them on</span></li><li><b><i class="vic" aria-hidden="true">📋</i>Knowing what happened</b><span class="no">At most a safety alert or a list of topics</span><span class="yes">A short report after every lesson: what was taught, quiz scores and minutes</span></li><li><b><i class="vic" aria-hidden="true">👧</i>Who it's for</b><span class="no">Popular chat apps ask for age 13 or even 18</span><span class="yes">Nursery to Class 12, with a parent's consent first</span></li><li><b><i class="vic" aria-hidden="true">📒</i>Homework</b><span class="no">Photo help, one question at a time; you keep track of the rest</span><span class="yes">Snap the school diary: a dated homework list with a 7 pm reminder</span></li><li><b><i class="vic" aria-hidden="true">📚</i>The syllabus</b><span class="no">No board syllabus or school book built in</span><span class="yes">Your board's chapters with NCERT text, or your child's own book from its contents page</span></li><li><b><i class="vic" aria-hidden="true">⏰</i>Study time</b><span class="no">On/off switches and quiet hours</span><span class="yes">Unlimited typed help plus voice minutes, inside the daily study time you choose</span></li><li><b><i class="vic" aria-hidden="true">🛡️</i>Safety</b><span class="no">Made for everyone, with teen settings added later</span><span class="yes">Made for children: safety alerts to your phone, no ads, live calls not recorded</span></li><li><b><i class="vic" aria-hidden="true">🎙️</i>What it feels like</b><span class="no">A text box or a voice assistant</span><span class="yes">An AI Ma'am or Sir with a face and an Indian voice, writing on the board, in 14 languages, on phones, tablets, laptops and Smart TVs</span></li><li><b><i class="vic" aria-hidden="true">🙌</i>Your effort</b><span class="no">You set it up, check it and keep fixing it</span><span class="yes">Works from day one: choose the board and class, snap the diary, done</span></li></ul>
+    
+    <div class="aiswitch" data-mode="us">
+      <div class="sw" role="group" aria-label="Show the comparison for">
+        <button type="button" data-m="them" aria-pressed="false"><i aria-hidden="true">💬</i> Any AI chat platform</button>
+        <button type="button" data-m="us" aria-pressed="true"><span class="duo"><img src="img/hero_maam.webp?v=3" alt="" width="30" height="30"><img src="img/hero_sir.webp?v=3" alt="" width="30" height="30"></span> My HomeTeacher</button>
+      </div>
+      <p class="swhint">Tap to switch and compare</p>
+      <ul class="aitiles"><li><i aria-hidden="true">🧑‍🏫</i><b>How it explains</b><span class="t">Study modes exist, but your child turns them on and off</span><span class="u">Always teaches: small steps, everyday examples, the chalkboard</span></li><li><i aria-hidden="true">🎯</i><b>The right level</b><span class="t">Guesses the level unless you keep reminding it</span><span class="u">Always your child's class and board syllabus</span></li><li><i aria-hidden="true">💡</i><b>Getting answers</b><span class="t">Answers anything, any time, if asked</span><span class="u">Hints first. Won't do the homework for them</span></li><li><i aria-hidden="true">🔒</i><b>The rules</b><span class="t">Study mode is a switch your child controls</span><span class="u">You set the rules once; a child lock keeps them on</span></li><li><i aria-hidden="true">📋</i><b>What happened?</b><span class="t">At most a safety alert or a topic list</span><span class="u">A short report after every lesson</span></li><li><i aria-hidden="true">👧</i><b>Who it's for</b><span class="t">Popular chat apps ask for age 13 or 18</span><span class="u">Nursery to Class 12, with a parent's consent</span></li><li><i aria-hidden="true">📒</i><b>Homework</b><span class="t">One photo, one question at a time</span><span class="u">Diary photo → homework list, 7 pm reminder</span></li><li><i aria-hidden="true">📚</i><b>The syllabus</b><span class="t">No board syllabus or school book built in</span><span class="u">Your board's chapters and your child's own books</span></li><li><i aria-hidden="true">⏰</i><b>Study time</b><span class="t">On/off switches and quiet hours</span><span class="u">A daily study limit that you choose</span></li><li><i aria-hidden="true">🛡️</i><b>Safety</b><span class="t">Made for everyone, teen settings added later</span><span class="u">Made for children: alerts, no ads, calls not recorded</span></li><li><i aria-hidden="true">🎙️</i><b>How it feels</b><span class="t">A text box or a voice assistant</span><span class="u">A teacher with a face and an Indian voice, 14 languages</span></li><li><i aria-hidden="true">🙌</i><b>Your effort</b><span class="t">You set it up and keep fixing it</span><span class="u">Pick the board and class, snap the diary, done</span></li></ul>
     </div>
+    <div class="proof swipe"><div class="pf"><b>−17%</b><p>AI that handed out answers lowered exam scores by 17% in a real classroom trial. A hints-first version removed that harm. Ma'am and Sir teach hints-first.</p><small><a href="https://www.pnas.org/doi/10.1073/pnas.2422633122">Bastani et al., PNAS, 2025</a></small></div><div class="pf"><b>Adult in the loop</b><p>In Indian schools, learning gains came from an adult keeping an eye on the work, not from the software alone. Our lesson report puts you in that seat.</p><small><a href="https://www.nber.org/system/files/working_papers/w34683/w34683.pdf">NBER working paper w34683, 2026</a></small></div><div class="pf"><b>13+ or 18+</b><p>Popular chat apps are meant for teens or adults. My HomeTeacher is made for children from Nursery to Class 12, with a parent's consent first.</p><small>Chat apps' own terms of use, 2026</small></div><div class="pf"><b>No ads. No tracking.</b><p>India's DPDP rules ban tracking and targeted ads aimed at children from May 2027. We never had them.</p><small>DPDP Act, Section 9</small></div></div>
     <p class="punch">World-class AI, shaped into a teacher for Indian school children, with you in charge.</p>
     <p class="allin">Nursery to Class 12 · the school diary becomes a homework list · a study limit with a child lock · a report after every lesson · a tutor on your Smart TV. <strong>All in one app.</strong></p>
   </div>
@@ -226,7 +236,7 @@
           <div class="rrow"><span>Fractions quiz</span><b class="dots"><i></i><i></i><i></i><i></i></b></div>
           <p class="rsay">“Kabir understood adding fractions with the roti example. Tomorrow: mixed fractions.”<small>Ma'am</small></p>
         </figure>
-        <div class="ptiles">
+        <div class="ptiles swipe">
           <div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-6"/></svg></span><div><h3>Reports every day</h3><p>What was studied, quiz scores and minutes used, for each child.</p></div></div>
           <div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/></svg></span><div><h3>Study-time limits</h3><p>Set a daily limit. The teacher tells your child when time is up.</p></div></div>
           <div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3zm0 6v4m0 3v.01"/></svg></span><div><h3>Safety alerts</h3><p>If a child sounds upset or unsafe, the lesson stops and you are told. No rude or abusive words: the teacher warns kindly and you get a note each time. After three, lessons pause until you restart them.</p></div></div>
@@ -244,13 +254,13 @@
     <div class="center">
       <h2>Simple prices, all including GST</h2>
       <p class="lead">Every child starts with a 7-day trial week for ₹99, which costs less than a single tuition class.</p>
-      <ul class="planperks">
+      <ul class="planperks swipe">
         <li class="pk1"><i aria-hidden="true">🎟️</i><b>No trial days lost</b><span>Buy a plan during the trial week and it starts when the trial ends.</span></li>
         <li class="pk2"><i aria-hidden="true">👨‍👩‍👧</i><b>Two children? Save 10%</b><span>The Family plan, priced from each child's class.</span></li>
         <li class="pk3"><i aria-hidden="true">🔁</i><b>Upgrade any time</b><span>The unused days of your current plan come off the price.</span></li>
       </ul>
     </div>
-    <div class="plans">
+    <div class="plans swipe">
       <div class="plan">
         <h3>Lite</h3>
         <p class="best">Homework help on a budget</p>
@@ -298,8 +308,8 @@
         <a class="btn btn-main" href="app/">Choose Premium</a>
       </div>
     </div>
-    <div class="cmpwrap">
-      <h3 class="cmph">Trial, Lite or Premium: every detail</h3>
+    <details class="cmpwrap">
+      <summary class="cmph">Trial, Lite or Premium: see every detail</summary>
       <table class="cmp">
         <thead><tr><th></th><th class="c-t">Trial week</th><th class="c-l">Lite</th><th class="c-p">Premium</th></tr></thead>
         <tbody>
@@ -318,7 +328,7 @@
           <tr><th scope="row">Family plan: 10% off for two children</th><td><span class="cx" aria-label="No">✗</span></td><td><span class="cx" aria-label="No">✗</span></td><td><span class="ck" aria-label="Yes">✓</span></td></tr>
         </tbody>
       </table>
-    </div>
+    </details>
     <p class="fine center"><b>Each child has their own plan.</b> The Family plan covers two children at 10% off their two Premium prices; a third child can have their own Lite or Premium plan. <b>Need more talking time?</b> Lite and Premium families can add extra voice minutes any time: 30 minutes for ₹99 or 60 minutes for ₹199.<br>A year costs the same as 11 months. Plans are paid in advance and don't renew by themselves. Pay by UPI, card or net banking through Razorpay, or scan a QR code on the TV or a computer. See our <a href="refund/">refund policy</a>.</p>
   </div>
 </section>
@@ -370,5 +380,25 @@
     <p class="copy">© 2026 Vipul Singhal (My HomeTeacher). All rights reserved.</p>
   </div>
 </footer>
+<script>
+(function () {
+  var box = document.querySelector('.aiswitch'); if (!box) return;
+  var btns = box.querySelectorAll('.sw button'), touched = false;
+  function set(m) { box.setAttribute('data-mode', m); btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-m') === m ? 'true' : 'false'); }); }
+  btns.forEach(function (b) { b.addEventListener('click', function () { touched = true; set(b.getAttribute('data-m')); }); });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  set('them');
+  var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); setTimeout(function () { if (!touched) set('us'); }, 2200); } }, { threshold: 0.4 });
+  io.observe(box);
+})();
+(function () {
+  document.querySelectorAll('.swipe').forEach(function (el) {
+    var h = document.createElement('p'); h.className = 'swipehint'; h.setAttribute('aria-hidden', 'true');
+    h.textContent = el.classList.contains('plans') ? 'Lite, then Premium: swipe →' : 'Swipe for more →';
+    el.parentNode.insertBefore(h, el.classList.contains('plans') ? el : el.nextSibling);
+    el.addEventListener('scroll', function () { h.style.opacity = el.scrollLeft > 30 ? '0' : '1'; }, { passive: true });
+  });
+})();
+</script>
 </body>
 </html>
