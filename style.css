@@ -460,3 +460,4 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 @media (max-width: 480px) { .spk .phone { max-width: 230px; } .spk .fb { margin-top: -90px; width: 100%; padding: 20px; } .fb .bar { grid-template-columns: 100px 1fr 40px; } }
 .row.top { align-items: start; }
 .row.top > div:not(.pic) { padding-top: 20px; }
+.phone img { display: block; width: 100%; height: auto; }
