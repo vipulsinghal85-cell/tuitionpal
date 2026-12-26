@@ -601,3 +601,19 @@ details.cmpwrap { background: none; box-shadow: none; border: 0; padding: 0; }
 }
 .dtabs .short { display: none; }
 @media (max-width: 760px) { .dtabs .short { display: inline; } }
+.btn-lite { background: var(--navy); color: #fff; box-shadow: 0 4px 0 #142A66; }
+.btn-lite:hover { background: #24449E; }
+details.cmpwrap > summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; text-align: left; max-width: 620px; margin: 26px auto 0; padding: 14px 16px 14px 24px; border: 0; border-radius: 20px; background: linear-gradient(135deg, #6B4FD8, #1E3A8A); color: #fff; box-shadow: 0 10px 24px rgba(79,54,184,.28); }
+details.cmpwrap > summary::after { content: none; }
+details.cmpwrap > summary .st { display: flex; flex-direction: column; }
+details.cmpwrap > summary b { font-size: 19px; }
+details.cmpwrap > summary small { font-size: 14.5px; font-weight: 600; color: #DCD6FF; }
+details.cmpwrap > summary .chev { flex: 0 0 44px; height: 44px; border-radius: 50%; background: #fff; display: grid; place-items: center; transition: transform .25s; }
+details.cmpwrap > summary .chev svg { width: 24px; height: 24px; fill: none; stroke: #4F36B8; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+details.cmpwrap[open] > summary .chev { transform: rotate(180deg); }
+details.cmpwrap > summary:hover { filter: brightness(1.06); }
+.nextsteps { margin-top: 30px; }
+.nextsteps + details.cmpwrap > summary, .swipehint + details.cmpwrap > summary { margin-top: 18px; }
+#plans .fine { text-align: left; max-width: 760px; margin-left: auto; margin-right: auto; font-size: 15.5px; }
+details.cmpwrap[open] > summary::after { content: none; }
+.plan .btn { justify-content: center; }
