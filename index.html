@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#1E3A8A">
 <link rel="icon" href="favicon.png?v=2">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=39">
+<link rel="stylesheet" href="style.css?v=41">
 </head>
 <body>
 
@@ -116,7 +116,7 @@
     <ul class="trio">
       <li class="a"><i aria-hidden="true">📚</i><h3>Study companion</h3><p>Homework, school chapters, quizzes and tests, at your child's class level.</p></li>
       <li class="b"><i aria-hidden="true">🎤</i><h3>Confidence builder</h3><p>Reading, speaking, assembly, news and presentations, with scores.</p></li>
-      <li class="c"><i aria-hidden="true">👪</i><h3>Your learning partner</h3><p>A report after every lesson, study limits and safety alerts.</p></li>
+      <li class="c"><i aria-hidden="true">📊</i><h3>Your learning partner</h3><p>A report after every lesson, study limits and safety alerts.</p></li>
     </ul>
   </div>
 </section>
@@ -155,7 +155,7 @@
 <section class="band mint">
   <div class="wrap">
     <div class="row">
-      <div class="pic"><div class="phone"><img src="img/n_hw.webp?v=2" alt="Homework help screen in the app"></div></div>
+      <div class="pic"><div class="phone"><img src="img/n_hw.webp?v=3" alt="The Homework screen in the app: homework from school with what is overdue, due today and done" width="1236" height="2745"></div></div>
       <div>
         <p class="kicker">Homework and school chapters</p>
         <h2>Help with the exact homework from school</h2>
@@ -179,7 +179,7 @@
       <h2>Reading and speaking practice, every day</h2>
       <p class="lead">After a "Ready, Steady, Go!" countdown, your child reads or speaks, and Ma'am listens and gives feedback a child can act on.</p>
     </div>
-    <div class="row flip top">
+    <div class="row flip atop">
       <div class="pic spk">
         <div class="phone"><img src="img/n_speak.webp?v=2" alt="Speaking practice in the app: Ma'am's scores for clarity, fluency, grammar and confidence, with praise, a tip and a better way to say it" loading="lazy" width="1236" height="2745"></div>
         <div class="fb">
@@ -231,8 +231,8 @@
 <section>
   <div class="wrap">
     <div class="row">
-      <div class="pic calpic"><figure class="cals" aria-label="An example month: a home tutor gives 12 classes and takes 5 days of leave in exam week; My HomeTeacher is there all 30 evenings">
-        <div class="cal t"><h4>Home tutor</h4><div class="grid"><i class="">1</i><i class="on">2</i><i class="">3</i><i class="on">4</i><i class="">5</i><i class="on">6</i><i class="">7</i><i class="">8</i><i class="on">9</i><i class="">10</i><i class="off">11</i><i class="">12</i><i class="off">13</i><i class="">14</i><i class="">15</i><i class="off">16</i><i class="">17</i><i class="off">18</i><i class="">19</i><i class="off">20</i><i class="">21</i><i class="">22</i><i class="on">23</i><i class="">24</i><i class="on">25</i><i class="">26</i><i class="on">27</i><i class="">28</i><i class="">29</i><i class="">30</i></div><p><span class="k on"></span>7 classes</p><p><span class="k off"></span>5 days of leave</p></div>
+      <div class="pic calpic"><figure class="cals" aria-label="An example month: 7 of 12 tuition classes happen and 5 are lost to leave in exam week; My HomeTeacher is there all 30 evenings">
+        <div class="cal t"><h4>Tuition</h4><div class="grid"><i class="">1</i><i class="on">2</i><i class="">3</i><i class="on">4</i><i class="">5</i><i class="on">6</i><i class="">7</i><i class="">8</i><i class="on">9</i><i class="">10</i><i class="off">11</i><i class="">12</i><i class="off">13</i><i class="">14</i><i class="">15</i><i class="off">16</i><i class="">17</i><i class="off">18</i><i class="">19</i><i class="off">20</i><i class="">21</i><i class="">22</i><i class="on">23</i><i class="">24</i><i class="on">25</i><i class="">26</i><i class="on">27</i><i class="">28</i><i class="">29</i><i class="">30</i></div><p><span class="k on"></span>7 classes</p><p><span class="k off"></span>5 days of leave</p></div>
         <div class="cal u"><h4>My HomeTeacher</h4><div class="grid"><i class="on">1</i><i class="on">2</i><i class="on">3</i><i class="on">4</i><i class="on">5</i><i class="on">6</i><i class="on">7</i><i class="on">8</i><i class="on">9</i><i class="on">10</i><i class="on">11</i><i class="on">12</i><i class="on">13</i><i class="on">14</i><i class="on">15</i><i class="on">16</i><i class="on">17</i><i class="on">18</i><i class="on">19</i><i class="on">20</i><i class="on">21</i><i class="on">22</i><i class="on">23</i><i class="on">24</i><i class="on">25</i><i class="on">26</i><i class="on">27</i><i class="on">28</i><i class="on">29</i><i class="on">30</i></div><p><span class="k on"></span>All 30 evenings</p></div>
         <figcaption>An example month, with festival leave right before the unit test.</figcaption>
       </figure></div>
@@ -508,6 +508,15 @@
       else { clearInterval(timer); timer = null; }
     }, { threshold: 0.6 }).observe(el);
   });
+})();
+</script>
+<a href="#" class="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
+<script>
+(function () {
+  var b = document.querySelector('.totop');
+  function f() { b.classList.toggle('show', scrollY > 900); }
+  addEventListener('scroll', f, { passive: true }); f();
+  b.addEventListener('click', function (e) { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 })();
 </script>
 </body>
