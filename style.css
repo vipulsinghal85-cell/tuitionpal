@@ -450,3 +450,13 @@ footer .copy { margin-top: 28px; font-size: 14px; }
 .plan .trialin .btn { padding: 9px 16px; font-size: 15px; }
 .plan:not(.premium) .ticks { flex: none; }
 .plan:not(.premium) > .btn { margin-top: auto; }
+
+.sechead { max-width: 760px; margin: 0 0 40px; }
+.sechead .lead { margin-bottom: 0; }
+.spk { position: relative; display: flex; flex-direction: column; align-items: center; }
+.spk .phone { max-width: 270px; }
+.spk .fb { position: relative; margin-top: -120px; width: 92%; max-width: 420px; z-index: 1; }
+@media (max-width: 860px) { .sechead { margin-bottom: 28px; } }
+@media (max-width: 480px) { .spk .phone { max-width: 230px; } .spk .fb { margin-top: -90px; width: 100%; padding: 20px; } .fb .bar { grid-template-columns: 100px 1fr 40px; } }
+.row.top { align-items: start; }
+.row.top > div:not(.pic) { padding-top: 20px; }
