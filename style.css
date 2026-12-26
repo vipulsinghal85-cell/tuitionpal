@@ -617,3 +617,16 @@ details.cmpwrap > summary:hover { filter: brightness(1.06); }
 #plans .fine { text-align: left; max-width: 760px; margin-left: auto; margin-right: auto; font-size: 15.5px; }
 details.cmpwrap[open] > summary::after { content: none; }
 .plan .btn { justify-content: center; }
+
+/* ---------- Phone carousels ---------- */
+@media (max-width: 760px) {
+  .swipehint { text-align: center; display: flex; justify-content: center; gap: 7px; margin: 4px 0 0; }
+  #plans .swipehint { display: block; text-align: right; }
+  .swipehint button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: #C9D1E4; transition: width .3s, background .3s; cursor: pointer; }
+  .swipehint button.on { width: 22px; background: var(--sun); }
+  .swipe:not(.plans) > * { transition: transform .4s ease, opacity .4s ease; transform: scale(.94); opacity: .75; }
+  .swipe:not(.plans) > .cur { transform: none; opacity: 1; }
+  .swipe > .flash { animation: cardflash .9s ease-out; }
+  @keyframes cardflash { 0% { box-shadow: 0 0 0 0 rgba(245,158,11,.75); } 60% { box-shadow: 0 0 0 10px rgba(245,158,11,0); } 100% { box-shadow: 0 0 0 0 rgba(245,158,11,0); } }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .swipe:not(.plans) > * { transform: none; opacity: 1; transition: none; } }

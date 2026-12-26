@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#1E3A8A">
 <link rel="icon" href="favicon.png?v=2">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=38">
+<link rel="stylesheet" href="style.css?v=39">
 </head>
 <body>
 
@@ -479,11 +479,34 @@
   });
 })();
 (function () {
+  var mq = matchMedia('(max-width: 760px)'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.swipe').forEach(function (el) {
-    var h = document.createElement('p'); h.className = 'swipehint'; h.setAttribute('aria-hidden', 'true');
-    h.textContent = el.classList.contains('plans') ? 'Lite, then Premium: swipe →' : 'Swipe for more →';
-    el.parentNode.insertBefore(h, el.classList.contains('plans') ? el : el.nextSibling);
-    el.addEventListener('scroll', function () { h.style.opacity = el.scrollLeft > 30 ? '0' : '1'; }, { passive: true });
+    var isPlans = el.classList.contains('plans');
+    var items = [].slice.call(el.children);
+    var h = document.createElement('div'); h.className = 'swipehint'; h.setAttribute('aria-hidden', 'true');
+    if (isPlans) { h.textContent = 'Lite, then Premium: swipe →'; el.parentNode.insertBefore(h, el); }
+    else {
+      items.forEach(function (it, k) { var d = document.createElement('button'); d.type = 'button'; d.tabIndex = -1; d.addEventListener('click', function () { stop(); go(k); }); h.appendChild(d); });
+      el.parentNode.insertBefore(h, el.nextSibling);
+    }
+    var cur = -1, timer = null, stopped = false;
+    function mark(k) {
+      if (k === cur) return; cur = k;
+      items.forEach(function (it, n) { it.classList.toggle('cur', n === k); });
+      [].forEach.call(h.children, function (d, n) { d.classList.toggle('on', n === k); });
+      if (!calm && mq.matches) { var it = items[k]; it.classList.remove('flash'); void it.offsetWidth; it.classList.add('flash'); }
+    }
+    function go(k) { var it = items[k]; el.scrollTo({ left: it.offsetLeft - (el.clientWidth - it.clientWidth) / 2, behavior: calm ? 'auto' : 'smooth' }); }
+    function near() { var c = el.scrollLeft + el.clientWidth / 2, best = 0, bd = 1e9; items.forEach(function (it, n) { var d = Math.abs(it.offsetLeft + it.clientWidth / 2 - c); if (d < bd) { bd = d; best = n; } }); return best; }
+    el.addEventListener('scroll', function () { if (mq.matches) mark(near()); }, { passive: true });
+    function stop() { stopped = true; clearInterval(timer); timer = null; }
+    ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (ev) { el.addEventListener(ev, stop, { passive: true }); });
+    if (isPlans || calm || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (es) {
+      if (!mq.matches || stopped) return;
+      if (es[0].isIntersecting) { if (!timer) { if (cur < 0) mark(0); timer = setInterval(function () { go((near() + 1) % items.length); }, 2800); } }
+      else { clearInterval(timer); timer = null; }
+    }, { threshold: 0.6 }).observe(el);
   });
 })();
 </script>
