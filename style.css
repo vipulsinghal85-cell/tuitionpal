@@ -543,3 +543,4 @@ details.cmpwrap { background: none; box-shadow: none; border: 0; padding: 0; }
   .sw { flex-wrap: nowrap; padding: 4px; } .sw button { padding: 8px 10px; font-size: 13px; white-space: nowrap; gap: 5px; } .sw .duo { display: none; }
   .plans.swipe { align-items: flex-start; } .plans.swipe > .plan { flex-basis: 88%; }
 }
+@media (max-width: 860px) { .calpic { order: 2; } }
