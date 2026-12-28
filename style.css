@@ -996,3 +996,12 @@ details.cmpwrap[open] > summary::after { content: none; }
   .mt-ctrl button { font-size: 14px; padding: 6px 11px; }
 }
 @media (max-width: 440px) { .mt-ctrl[data-g="s"] .mt-lab, .mt-ctrl[data-g="b"] .mt-lab { width: 100%; } }
+
+/* Phones: Sir in full beside the app screen, his speech bubble above his head */
+@media (max-width: 640px) {
+  .t26 .spk26 { display: grid; grid-template-columns: 50% 50%; align-items: end; padding: 58px 0 0; max-width: 420px; margin: 0 auto; }
+  .t26 .spk26 .spk-sir { position: relative; left: auto; bottom: auto; width: 128%; max-width: none; margin-left: -14%; grid-column: 1; grid-row: 1; z-index: 2; }
+  .t26 .spk26 .spk-phone { grid-column: 2; grid-row: 1; width: 100%; max-width: none; z-index: 3; }
+  .t26 .spk26 .spk-bub { left: 2%; top: 0; width: 46%; z-index: 4; }
+  .t26 .spk26 .spk-bub span { font-size: 14px; }
+}
