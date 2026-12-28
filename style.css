@@ -764,3 +764,19 @@ details.cmpwrap[open] > summary::after { content: none; }
 .t26 .eve .lead { color: #CFE3D0; }
 .t26 .promise .lead { color: #D3DCF5; }
 .t26 .cta p { color: #D6E0F7; }
+
+/* Ma'am and Sir together in the hero */
+.h26-maam, .h26-sir { position: absolute; width: 58%; height: auto; translate: none; -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); filter: drop-shadow(0 26px 26px rgba(20,38,79,.18)); }
+.h26-maam { left: -2%; top: 12%; z-index: 3; }
+.h26-sir { right: -4%; top: 9%; z-index: 2; transform: scaleX(-1); }
+.o-paper { left: -8%; top: -2%; width: 19%; }
+.o-star { left: 45%; top: 0; width: 8%; }
+.o-h2o { right: -4%; top: -2%; }
+.o-hi { left: 44%; right: auto; top: 13%; }
+.o-scroll { left: 22%; right: auto; top: -5%; width: 15%; }
+.o-abc { left: -8%; top: 58%; width: 17%; }
+.o-books { right: -6%; top: 58%; width: 15%; }
+.o-pencil { display: none; }
+.o-blocks { left: -4%; top: 82%; width: 15%; }
+.h26-bubble { right: -2%; bottom: -2%; }
+@media (max-width: 900px) { .o-paper { left: -2%; } .o-abc { left: 0; } .o-h2o { right: 0; } .o-books { right: 0; } .o-blocks { left: 0; } }
