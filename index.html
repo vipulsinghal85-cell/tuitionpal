@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png?v=2">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=58">
+<link rel="stylesheet" href="style.css?v=61">
 </head>
 <body class="t26">
 
@@ -144,11 +144,24 @@
   <div class="gw" aria-hidden="true">NAMASTE</div>
   <img class="fx fx-l1" src="img/fx/read-star-blue.webp?v=1" alt="" aria-hidden="true">
   <img class="fx fx-r2" src="img/fx/read-books-stack.webp?v=1" alt="" aria-hidden="true">
-  <div class="wrap center">
-    <h2>Meet Ma'am and Sir</h2>
-    <p class="lead">Ma'am and Sir always teach at your child's class level, from your school board's syllabus. A Class 1 child learns Class 1 maths, not calculus. They never shout, never lose patience, and explain again until it clicks. Each teacher suits the class and subject: playful for little ones, ready for experiments in science, and sharper and exam-focused for older students.</p>
-    <img class="lineup" src="img/lineup.webp?v=3" alt="Ma'am and Sir in different looks for different classes and subjects">
-    <p class="langhead">They speak and understand all these languages, so your child can learn in their own language:</p>
+  <div class="wrap">
+    <div class="mt-grid">
+      <div class="mt-copy">
+        <h2>Meet Ma'am and Sir</h2>
+        <p class="lead">Ma'am and Sir always teach at your child's class level, from your school board's syllabus. A Class 1 child learns Class 1 maths, not calculus. They never shout, never lose patience, and explain again until it clicks. Each teacher suits the class and subject: playful for little ones, ready for experiments in science, and sharper and exam-focused for older students.</p>
+        <div class="mt-ctrl" data-g="t" role="group" aria-label="Teacher"><span class="mt-lab">Teacher</span><button type="button" data-v="maam" aria-pressed="true">Ma'am</button><button type="button" data-v="sir" aria-pressed="false">Sir</button></div>
+        <div class="mt-ctrl" data-g="b" role="group" aria-label="Your child's class"><span class="mt-lab">Class</span><button type="button" data-v="b1" aria-pressed="false">Nursery to 5</button><button type="button" data-v="b2" aria-pressed="true">6 to 8</button><button type="button" data-v="b3" aria-pressed="false">9 to 12</button></div>
+        <div class="mt-ctrl" data-g="s" role="group" aria-label="Subject"><span class="mt-lab">Subject</span><button type="button" data-v="general" aria-pressed="false">Everyday</button><button type="button" data-v="english" aria-pressed="false">English</button><button type="button" data-v="maths" aria-pressed="false">Maths</button><button type="button" data-v="science" aria-pressed="true">Science</button><button type="button" data-v="social" aria-pressed="false">Social Studies</button><button type="button" data-v="lang" aria-pressed="false">Indian languages</button></div>
+        <p class="mt-cap" aria-live="polite">Ma'am for Classes 6 to 8, Science</p>
+      </div>
+      <div class="mt-stage" aria-hidden="true">
+        <div class="mt-ring r1"></div><div class="mt-ring r2"></div><div class="mt-disc"></div>
+        <img class="mt-img on" src="img/t36/b2-maam-science.webp?v=2" alt="">
+        <img class="mt-img" src="img/t36/b2-maam-science.webp?v=2" alt="">
+        <div class="mt-hi"><b>नमस्ते</b><small>Hindi</small></div>
+      </div>
+    </div>
+    <p class="langhead">Available in 14 languages. Ma'am and Sir speak and understand all of them, so your child can learn in their own language:</p>
     <div class="langs">
       <span>English</span><span>Hinglish</span><span>हिन्दी</span><span>ਪੰਜਾਬੀ</span><span>বাংলা</span><span>मराठी</span><span>ગુજરાતી</span><span>தமிழ்</span><span>తెలుగు</span><span>ಕನ್ನಡ</span><span>മലയാളം</span><span>ଓଡ଼ିଆ</span><span>অসমীয়া</span><span>اردو</span>
     </div>
@@ -163,17 +176,17 @@
     <h2>Every school subject, Nursery to Class 12</h2>
     <p class="lead">Whatever is in your child's school diary tonight, Ma'am or Sir can help, at their class level and from your school board's syllabus.</p>
     <div class="cboard">
-      <div class="stabs cb-tabs" role="group" aria-label="Show subjects for"><button type="button" data-k="n" aria-pressed="false" aria-controls="cb-n">Nursery to UKG</button><button type="button" data-k="p" aria-pressed="false" aria-controls="cb-p">Classes 1 to 5</button><button type="button" data-k="m" aria-pressed="true" aria-controls="cb-m">Classes 6 to 10</button><button type="button" data-k="s" aria-pressed="false" aria-controls="cb-s">Classes 11 and 12</button><button type="button" data-k="l" aria-pressed="false" aria-controls="cb-l">Languages</button></div>
+      <div class="stabs cb-tabs" role="group" aria-label="Show subjects for"><button type="button" data-k="n" aria-pressed="false" aria-controls="cb-n">Nursery to UKG</button><button type="button" data-k="p" aria-pressed="false" aria-controls="cb-p">Classes 1 to 5</button><button type="button" data-k="m" aria-pressed="true" aria-controls="cb-m">Classes 6 to 10</button><button type="button" data-k="s" aria-pressed="false" aria-controls="cb-s">Classes 11 and 12</button></div>
       <div class="cb-scene">
         <div class="cb-frame">
-          <div class="cb-board"><div class="cb-panel" id="cb-n" hidden><p class="cb-head">Nursery to UKG</p><ul><li>Letters and phonics</li><li>Numbers</li><li>Rhymes and stories</li><li>Shapes and colours</li><li>Good habits</li><li>General awareness</li></ul></div><div class="cb-panel" id="cb-p" hidden><p class="cb-head">Classes 1 to 5</p><ul><li>English</li><li>Hindi</li><li>Maths</li><li>EVS</li><li>Sanskrit</li><li>Computers</li><li>General Knowledge</li><li>Moral Science</li></ul></div><div class="cb-panel" id="cb-m"><p class="cb-head">Classes 6 to 10</p><ul><li>Maths</li><li>Science</li><li>Social Science</li><li>History</li><li>Geography</li><li>Civics</li><li>Economics</li><li>English</li><li>Hindi</li><li>Sanskrit</li><li>Computer Applications</li></ul></div><div class="cb-panel" id="cb-s" hidden><p class="cb-head">Classes 11 and 12</p><ul><li>Physics</li><li>Chemistry</li><li>Biology</li><li>Maths</li><li>Computer Science</li><li>Informatics Practices</li><li>Accountancy</li><li>Business Studies</li><li>Economics</li><li>History</li><li>Geography</li><li>Political Science</li><li>Sociology</li><li>Psychology</li><li>Physical Education</li><li>English</li><li>Hindi</li></ul></div><div class="cb-panel" id="cb-l" hidden><p class="cb-head">Languages</p><ul><li>English</li><li>Hindi</li><li>Sanskrit</li><li>Punjabi</li><li>Bengali</li><li>Marathi</li><li>Gujarati</li><li>Tamil</li><li>Telugu</li><li>Kannada</li><li>Malayalam</li><li>Odia</li><li>Assamese</li><li>Urdu</li></ul></div></div>
+          <div class="cb-board"><div class="cb-panel" id="cb-n" hidden><p class="cb-head">Nursery to UKG</p><ul><li>Letters and phonics</li><li>Numbers</li><li>Rhymes and stories</li><li>Shapes and colours</li><li>Good habits</li><li>General awareness</li></ul></div><div class="cb-panel" id="cb-p" hidden><p class="cb-head">Classes 1 to 5</p><ul><li>English</li><li>Hindi</li><li>Maths</li><li>EVS</li><li>Sanskrit</li><li>Computers</li><li>General Knowledge</li><li>Moral Science</li></ul></div><div class="cb-panel" id="cb-m"><p class="cb-head">Classes 6 to 10</p><ul><li>Maths</li><li>Science</li><li>Social Science</li><li>History</li><li>Geography</li><li>Civics</li><li>Economics</li><li>English</li><li>Hindi</li><li>Sanskrit</li><li>Computer Applications</li></ul></div><div class="cb-panel" id="cb-s" hidden><p class="cb-head">Classes 11 and 12</p><ul><li>Physics</li><li>Chemistry</li><li>Biology</li><li>Maths</li><li>Computer Science</li><li>Informatics Practices</li><li>Accountancy</li><li>Business Studies</li><li>Economics</li><li>History</li><li>Geography</li><li>Political Science</li><li>Sociology</li><li>Psychology</li><li>Physical Education</li><li>English</li><li>Hindi</li></ul></div></div>
           <div class="cb-ledge" aria-hidden="true"><img src="img/fx/maths-chalk.webp?v=1" alt=""><img src="img/fx/maths-eraser.webp?v=1" alt=""></div>
         </div>
-        <img class="cb-maam" src="img/h26/maam-point.webp?v=1" alt="" aria-hidden="true" width="512" height="562" loading="lazy">
+        <img class="cb-maam" src="img/cbt/m.webp?v=2" alt="" aria-hidden="true" loading="lazy">
       </div>
     </div>
     <script>
-    (function(){var c=document.querySelector('.cboard');if(!c)return;var bs=c.querySelectorAll('.cb-tabs button');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});});});})();
+    (function(){var c=document.querySelector('.cboard');if(!c)return;var bs=c.querySelectorAll('.cb-tabs button');['n','p','m','s'].forEach(function(k){var i=new Image();i.src='img/cbt/'+k+'.webp?v=2';});bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});var t=c.querySelector('.cb-maam');t.classList.remove('swap');void t.offsetWidth;t.src='img/cbt/'+b.getAttribute('data-k')+'.webp?v=2';t.classList.add('swap');});});})();
     </script>
   </div>
 </section>
@@ -600,6 +613,21 @@
   function f() { b.classList.toggle('show', scrollY > 900); }
   addEventListener('scroll', f, { passive: true }); f();
   b.addEventListener('click', function (e) { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+})();
+</script>
+<script>
+(function(){var root=document.querySelector('#teachers');if(!root)return;var st={t:'maam',b:'b2',s:'science'};
+var BN={b1:'Nursery to Class 5',b2:'Classes 6 to 8',b3:'Classes 9 to 12'},SN={general:'everyday lessons',english:'English',maths:'Maths',science:'Science',social:'Social Studies',lang:'Indian languages'};
+var imgs=root.querySelectorAll('.mt-img'),cur=0,cap=root.querySelector('.mt-cap');
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(){var src='img/t36/'+st.b+'-'+st.t+'-'+st.s+'.webp?v=2';var nx=imgs[1-cur];var pre=new Image();pre.onload=function(){nx.src=src;nx.classList.add('on');imgs[cur].classList.remove('on');cur=1-cur;};pre.src=src;
+root.querySelectorAll('.mt-ctrl').forEach(function(g){var k=g.getAttribute('data-g');g.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===st[k]?'true':'false');});});
+cap.textContent=(st.t==='sir'?'Sir':"Ma'am")+' for '+BN[st.b]+', '+SN[st.s];}
+var tour=null;root.querySelectorAll('.mt-ctrl button').forEach(function(b){b.addEventListener('click',function(){if(tour){clearInterval(tour);tour=null;}st[b.parentNode.getAttribute('data-g')]=b.getAttribute('data-v');show();});});
+var seq=[['sir','b1','general'],['maam','b3','social'],['sir','b2','maths'],['maam','b1','english'],['sir','b3','science'],['maam','b2','lang'],['sir','b2','social'],['maam','b3','maths'],['maam','b2','science']],si=0;
+if(!rm&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting&&tour===null&&si<seq.length*3){tour=setInterval(function(){var q=seq[si%seq.length];si++;st={t:q[0],b:q[1],s:q[2]};show();},3200);}else if(!e[0].isIntersecting&&tour){clearInterval(tour);tour=null;}},{threshold:.4});io.observe(root);}
+var G=[['नमस्ते','Hindi'],['Hello','English'],['Hi ji!','Hinglish'],['ਸਤ ਸ੍ਰੀ ਅਕਾਲ','Punjabi'],['নমস্কার','Bengali'],['नमस्कार','Marathi'],['નમસ્તે','Gujarati'],['வணக்கம்','Tamil'],['నమస్కారం','Telugu'],['ನಮಸ್ಕಾರ','Kannada'],['നമസ്കാരം','Malayalam'],['ନମସ୍କାର','Odia'],['নমস্কাৰ','Assamese'],['آداب','Urdu']],gi=0,hi=root.querySelector('.mt-hi');
+if(!rm){setInterval(function(){gi=(gi+1)%G.length;hi.classList.remove('pop');void hi.offsetWidth;hi.querySelector('b').textContent=G[gi][0];hi.querySelector('small').textContent=G[gi][1];hi.classList.add('pop');},1900);}
 })();
 </script>
 </body>
