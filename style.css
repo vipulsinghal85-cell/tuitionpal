@@ -635,3 +635,63 @@ details.cmpwrap[open] > summary::after { content: none; }
 .totop svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .totop:hover { background: #24449E; }
 @media (prefers-reduced-motion: reduce) { .totop { transition: none; } }
+
+/* 2026 hero: giant words, Ma'am in front, floating school things */
+.h26 { position: relative; overflow: hidden; background: #CFE3D0; color: #14264F; padding: 40px 0 36px; }
+.h26-words { position: absolute; inset: 0; pointer-events: none; font-family: Anton, "Nunito Sans", sans-serif; color: #F4F8F1; line-height: .9; }
+.h26-words span { position: absolute; font-size: clamp(120px, 21vw, 300px); letter-spacing: -2px; }
+.h26-words span:first-child { left: 2%; top: 10px; }
+.h26-words span:last-child { right: 2%; top: 42%; }
+.h26-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 32px; align-items: center; }
+.h26-text { position: relative; z-index: 3; }
+.h26 h1 { color: #14264F; }
+.h26 .lead, .h26 .note { color: #2E3D5C; }
+.h26 .kicker { color: #14264F; }
+.h26-stage { position: relative; width: 100%; max-width: 600px; aspect-ratio: 1 / 1.02; margin: 0 auto; }
+.h26-arc { position: absolute; left: 0; top: -2%; width: 100%; height: auto; z-index: 1; }
+.h26-arc2 { z-index: 3; }
+.h26-maam { position: absolute; left: 50%; top: 2%; width: 82%; height: auto; translate: -50% 0; z-index: 2; -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); mask-image: linear-gradient(to bottom, #000 80%, transparent 100%); filter: drop-shadow(0 28px 28px rgba(20,38,79,.18)); }
+.fl { position: absolute; z-index: 4; filter: drop-shadow(0 14px 16px rgba(20,38,79,.2)); animation: h26bob 4.6s ease-in-out infinite alternate; }
+.fl img, img.fl { display: block; height: auto; }
+@keyframes h26bob { from { translate: 0 -8px; } to { translate: 0 8px; } }
+.o-paper { left: -6%; top: 6%; width: 22%; rotate: -12deg; }
+.o-paper img { width: 100%; }
+.o-paper span { position: absolute; left: 0; right: 0; top: 30%; text-align: center; font-family: Anton, sans-serif; font-size: clamp(18px, 2.4vw, 32px); color: #C2610C; }
+.o-card { background: #14264F; color: #fff; border-radius: 6px; padding: .3em .45em; font-family: Anton, "Nunito Sans", sans-serif; font-size: clamp(20px, 2.6vw, 34px); line-height: 1.1; box-shadow: 0 14px 28px rgba(20,38,79,.2); filter: none; }
+.o-h2o { right: -2%; top: 4%; background: #fff; color: #1F7A4D; rotate: 8deg; animation-duration: 5.4s; animation-delay: -1s; }
+.o-hi { right: 2%; top: 46%; rotate: -10deg; animation-duration: 6s; animation-delay: -2s; }
+.o-scroll { right: -4%; top: 20%; width: 20%; rotate: 10deg; animation-duration: 5.8s; animation-delay: -3s; }
+.o-abc { left: -4%; top: 40%; width: 19%; rotate: -6deg; animation-duration: 5.2s; animation-delay: -1.5s; }
+.o-pencil { left: 8%; top: 24%; width: 13%; rotate: -4deg; animation-duration: 6.2s; }
+.o-star { left: 34%; top: -3%; width: 9%; rotate: 10deg; animation-duration: 5s; animation-delay: -2.5s; }
+.o-blocks { left: 2%; top: 70%; width: 18%; rotate: 8deg; animation-duration: 6s; animation-delay: -1s; }
+.o-books { right: 6%; top: 66%; width: 16%; rotate: -6deg; animation-duration: 5.6s; animation-delay: -2s; }
+.h26-bubble { position: absolute; right: 0; bottom: 2%; z-index: 5; max-width: 270px; background: #fff; border-radius: 20px 20px 4px 20px; padding: 14px 18px; font-size: 16px; line-height: 1.45; box-shadow: 0 14px 28px rgba(20,38,79,.14); }
+.h26-bubble b { display: block; font-size: 13px; color: #C2610C; margin-bottom: 2px; }
+.h26-subjects { position: relative; z-index: 3; margin-top: 28px; }
+.h26-subjects p { margin: 0 0 10px; font-weight: 800; font-size: 17px; }
+.h26-subjects ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.h26-subjects li { background: #fff; border: 1px solid #B9D3BC; border-radius: 999px; padding: 5px 14px; font-weight: 700; font-size: 15.5px; }
+@media (prefers-reduced-motion: reduce) { .fl { animation: none; } }
+@media (max-width: 900px) {
+  .h26 { padding-top: 16px; }
+  .h26-grid { grid-template-columns: 1fr; gap: 8px; }
+  .h26-stage { order: -1; max-width: 460px; }
+  .h26-words span:last-child { top: 26%; }
+  .h26-bubble { max-width: 220px; font-size: 14.5px; padding: 10px 14px; right: 2%; }
+  .o-paper { left: -2%; } .o-abc { left: 0; } .o-scroll { right: 0; } .o-h2o { right: 2%; }
+}
+
+/* One evening at home: four looping clips */
+.eve { position: relative; overflow: hidden; background: #14264F; color: #fff; padding: 88px 0 120px; }
+.eve-word { position: absolute; right: 2%; top: 20px; font-family: Anton, "Nunito Sans", sans-serif; font-size: clamp(110px, 20vw, 280px); line-height: .9; color: #1C3366; pointer-events: none; }
+.eve .wrap { position: relative; }
+.eve h2 { color: #fff; margin: 0; max-width: 14em; }
+.eve .lead { color: #CFE3D0; margin: 14px 0 48px; }
+.eve-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 28px; }
+.eve figure { margin: 0; }
+.eve figure.lift { translate: 0 44px; }
+.eve video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px; background: #0B1733; box-shadow: 0 22px 38px rgba(0,0,0,.28); }
+.eve figcaption { margin: 16px 4px 0; font-size: 17px; line-height: 1.5; color: #E6EEF8; max-width: 32em; }
+.eve figcaption b { display: block; font-size: 20px; color: #fff; margin-bottom: 2px; }
+@media (max-width: 760px) { .eve { padding: 64px 0 72px; } .eve-grid { grid-template-columns: 1fr; } .eve figure.lift { translate: none; } }
