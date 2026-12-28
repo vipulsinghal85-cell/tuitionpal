@@ -956,3 +956,15 @@ details.cmpwrap[open] > summary::after { content: none; }
   .mt-hi { padding: 8px 12px; min-width: 110px; } .mt-hi b { font-size: 21px; }
   .mt-lab { width: 100%; }
 }
+@media (max-width: 900px) { .cb-scene { grid-template-columns: 1fr; } }
+@media (max-width: 440px) {
+  .brand { font-size: 18px; gap: 8px; white-space: nowrap; }
+  .brand img { width: 34px; height: 34px; }
+  .nav .btn { padding: 10px 14px; font-size: 15px; }
+}
+@media (max-width: 440px) {
+  .top .wrap { padding: 0 14px; gap: 10px; }
+  .brand { font-size: 16.5px; gap: 7px; }
+  .brand img { width: 32px; height: 32px; }
+  .nav .btn { padding: 9px 13px; font-size: 14.5px; }
+}
