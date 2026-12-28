@@ -156,8 +156,8 @@
       </div>
       <div class="mt-stage" aria-hidden="true">
         <div class="mt-ring r1"></div><div class="mt-ring r2"></div><div class="mt-disc"></div>
-        <img class="mt-img on" src="img/t36/b2-maam-science.webp?v=2" alt="">
-        <img class="mt-img" src="img/t36/b2-maam-science.webp?v=2" alt="">
+        <img class="mt-img on" src="img/t36/b2-maam-science.webp?v=3" alt="">
+        <img class="mt-img" src="img/t36/b2-maam-science.webp?v=3" alt="">
         <div class="mt-hi"><b>नमस्ते</b><small>Hindi</small></div>
       </div>
     </div>
@@ -182,11 +182,11 @@
           <div class="cb-board"><div class="cb-panel" id="cb-n" hidden><p class="cb-head">Nursery to UKG</p><ul><li>Letters and phonics</li><li>Numbers</li><li>Rhymes and stories</li><li>Shapes and colours</li><li>Good habits</li><li>General awareness</li></ul></div><div class="cb-panel" id="cb-p" hidden><p class="cb-head">Classes 1 to 5</p><ul><li>English</li><li>Hindi</li><li>Maths</li><li>EVS</li><li>Sanskrit</li><li>Computers</li><li>General Knowledge</li><li>Moral Science</li></ul></div><div class="cb-panel" id="cb-m"><p class="cb-head">Classes 6 to 10</p><ul><li>Maths</li><li>Science</li><li>Social Science</li><li>History</li><li>Geography</li><li>Civics</li><li>Economics</li><li>English</li><li>Hindi</li><li>Sanskrit</li><li>Computer Applications</li></ul></div><div class="cb-panel" id="cb-s" hidden><p class="cb-head">Classes 11 and 12</p><ul><li>Physics</li><li>Chemistry</li><li>Biology</li><li>Maths</li><li>Computer Science</li><li>Informatics Practices</li><li>Accountancy</li><li>Business Studies</li><li>Economics</li><li>History</li><li>Geography</li><li>Political Science</li><li>Sociology</li><li>Psychology</li><li>Physical Education</li><li>English</li><li>Hindi</li></ul></div></div>
           <div class="cb-ledge" aria-hidden="true"><img src="img/fx/maths-chalk.webp?v=1" alt=""><img src="img/fx/maths-eraser.webp?v=1" alt=""></div>
         </div>
-        <img class="cb-maam" src="img/cbt/m.webp?v=2" alt="" aria-hidden="true" loading="lazy">
+        <img class="cb-maam" src="img/cbt/m.webp?v=3" alt="" aria-hidden="true" loading="lazy">
       </div>
     </div>
     <script>
-    (function(){var c=document.querySelector('.cboard');if(!c)return;var bs=c.querySelectorAll('.cb-tabs button');['n','p','m','s'].forEach(function(k){var i=new Image();i.src='img/cbt/'+k+'.webp?v=2';});bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});var t=c.querySelector('.cb-maam');t.classList.remove('swap');void t.offsetWidth;t.src='img/cbt/'+b.getAttribute('data-k')+'.webp?v=2';t.classList.add('swap');});});})();
+    (function(){var c=document.querySelector('.cboard');if(!c)return;var bs=c.querySelectorAll('.cb-tabs button');['n','p','m','s'].forEach(function(k){var i=new Image();i.src='img/cbt/'+k+'.webp?v=3';});bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});var t=c.querySelector('.cb-maam');t.classList.remove('swap');void t.offsetWidth;t.src='img/cbt/'+b.getAttribute('data-k')+'.webp?v=3';t.classList.add('swap');});});})();
     </script>
   </div>
 </section>
@@ -620,7 +620,7 @@
 var BN={b1:'Nursery to Class 5',b2:'Classes 6 to 8',b3:'Classes 9 to 12'},SN={general:'everyday lessons',english:'English',maths:'Maths',science:'Science',social:'Social Studies',lang:'Indian languages'};
 var imgs=root.querySelectorAll('.mt-img'),cur=0,cap=root.querySelector('.mt-cap');
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function show(){var src='img/t36/'+st.b+'-'+st.t+'-'+st.s+'.webp?v=2';var nx=imgs[1-cur];var pre=new Image();pre.onload=function(){nx.src=src;nx.classList.add('on');imgs[cur].classList.remove('on');cur=1-cur;};pre.src=src;
+function show(){var src='img/t36/'+st.b+'-'+st.t+'-'+st.s+'.webp?v=3';var nx=imgs[1-cur];var pre=new Image();pre.onload=function(){nx.src=src;nx.classList.add('on');imgs[cur].classList.remove('on');cur=1-cur;};pre.src=src;
 root.querySelectorAll('.mt-ctrl').forEach(function(g){var k=g.getAttribute('data-g');g.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===st[k]?'true':'false');});});
 cap.textContent=(st.t==='sir'?'Sir':"Ma'am")+' for '+BN[st.b]+', '+SN[st.s];}
 var tour=null;root.querySelectorAll('.mt-ctrl button').forEach(function(b){b.addEventListener('click',function(){if(tour){clearInterval(tour);tour=null;}st[b.parentNode.getAttribute('data-g')]=b.getAttribute('data-v');show();});});
