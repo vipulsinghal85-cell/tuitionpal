@@ -695,3 +695,72 @@ details.cmpwrap[open] > summary::after { content: none; }
 .eve figcaption { margin: 16px 4px 0; font-size: 17px; line-height: 1.5; color: #E6EEF8; max-width: 32em; }
 .eve figcaption b { display: block; font-size: 20px; color: #fff; margin-bottom: 2px; }
 @media (max-width: 760px) { .eve { padding: 64px 0 72px; } .eve-grid { grid-template-columns: 1fr; } .eve figure.lift { translate: none; } }
+
+/* ===== 2026 look for every section: colour bands, giant words, floating school things ===== */
+.t26 main > section, .t26 .facts { position: relative; overflow: hidden; }
+.t26 main > section > .wrap { position: relative; z-index: 2; }
+.t26 .gw { position: absolute; z-index: 0; right: 2%; top: 18px; font-family: Anton, "Nunito Sans", sans-serif; font-size: clamp(110px, 17vw, 250px); line-height: .9; letter-spacing: -2px; pointer-events: none; white-space: nowrap; }
+.t26 .fx { position: absolute; z-index: 1; width: clamp(80px, 7.5vw, 120px); height: auto; filter: drop-shadow(0 14px 16px rgba(20,38,79,.18)); animation: h26bob 5s ease-in-out infinite alternate; pointer-events: none; }
+.t26 .fx-r1 { right: 2.5%; top: 150px; rotate: 10deg; }
+.t26 .fx-l1 { left: 2.5%; top: 150px; rotate: -10deg; }
+.t26 .fx-l2 { left: 2%; bottom: 70px; rotate: -8deg; animation-duration: 6s; animation-delay: -2s; }
+.t26 .fx-r2 { right: 2%; bottom: 70px; rotate: 8deg; animation-duration: 6s; animation-delay: -2s; }
+@media (max-width: 1260px) { .t26 .fx { display: none; } }
+@media (prefers-reduced-motion: reduce) { .t26 .fx { animation: none; } }
+
+/* band colours: G green, S saffron, W white, N navy */
+.t26 .facts { background: #CFE3D0; padding: 0 0 26px; }
+.t26 .chips li { background: #fff; color: #14264F; box-shadow: 0 6px 14px rgba(20,38,79,.08); }
+.t26 .subj, .t26 #how, .t26 .tuit, .t26 .wash.keep, .t26 main > section:last-of-type { background: #FFFFFF; }
+.t26 .demo, .t26 .three, .t26 .band.lilac, .t26 #plans { background: #F4C98A; }
+.t26 .pains, .t26 .band.mint, .t26 .why, .t26 #faq { background: #CFE3D0; }
+.t26 #teachers { background: #14264F; }
+.t26 .subj .gw, .t26 #how .gw, .t26 .tuit .gw, .t26 .wash.keep .gw { color: #EEF4EE; }
+.t26 .demo .gw, .t26 .band.lilac .gw, .t26 #plans .gw { color: #FBE0B5; }
+.t26 .pains .gw, .t26 .band.mint .gw, .t26 .why .gw, .t26 #faq .gw { color: #E3EFE3; }
+.t26 #teachers .gw { color: #1C3366; }
+.t26 h1, .t26 h2, .t26 h3 { color: #14264F; }
+.t26 .lead { color: #2E3D5C; }
+.t26 .kicker { color: #B4540A; }
+.t26 .h26 .kicker { color: #14264F; }
+.t26 .demo { padding: 84px 0 40px; }
+.t26 .three { padding: 0 0 84px; }
+
+/* white cards everywhere */
+.t26 .trio li, .t26 .pains .notes > div, .t26 .planperks li, .t26 .nsteps li, .t26 .sg { background: #fff; border: 0; box-shadow: 0 14px 28px rgba(20,38,79,.08); }
+.t26 .trio li, .t26 .pains .notes > div { border-radius: 22px; }
+.t26 .trio p, .t26 .pains .notes p { color: #4A5573; }
+.t26 .planperks .pk2 { border: 2px solid #14264F; }
+.t26 .steps li:nth-child(odd) img { background: #CFE3D0; }
+.t26 .steps li:nth-child(even) img { background: #F4C98A; }
+.t26 .plan, .t26 .plan:not(.premium), .t26 .plan.premium { background: #fff; border: 0; box-shadow: 0 18px 36px rgba(20,38,79,.12); }
+.t26 .plan.premium { outline: 3px solid #14264F; outline-offset: -3px; }
+.t26 .aiswitch[data-mode="us"] li { background: #fff; box-shadow: 0 10px 22px rgba(20,38,79,.07); }
+.t26 .vs th:last-child, .t26 .vs td:last-child { background: #E3EFE3; }
+.t26 .cal { box-shadow: 0 14px 30px rgba(20,38,79,.1); }
+
+/* section-specific text on colour */
+.t26 #teachers h2 { color: #fff; }
+.t26 #teachers .lead, .t26 #teachers .langhead { color: #D6E0F7; }
+.t26 .band.sun .lineup { background: #fff; }
+.t26 .why .kicker { color: #B4540A; font-family: "Kalam", cursive; }
+.t26 .why .lead { color: #2E3D5C; }
+.t26 .why .punch { color: #14264F; }
+.t26 .band.peach .faq details, .t26 #faq .faq details { border-color: rgba(20,38,79,.16); }
+.t26 #faq .faq details p { color: #2E3D5C; }
+
+/* subjects, grouped by stage */
+.t26 .subj { padding: 84px 0; }
+.t26 .subj .lead { margin-bottom: 34px; }
+.sgroups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.sg { border-radius: 22px; padding: 22px 24px; }
+.sg-wide { grid-column: 1 / -1; }
+.sg h3 { margin: 0 0 12px; font-size: 19px; }
+.sg ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sg li { border-radius: 999px; padding: 5px 13px; font-weight: 700; font-size: 15.5px; background: #EEF4EE; color: #14264F; }
+.sg:nth-child(2) li, .sg:nth-child(4) li { background: #FCEBD0; }
+@media (max-width: 760px) { .sgroups { grid-template-columns: 1fr; } .t26 .subj { padding: 60px 0; } }
+.t26 .eve h2, .t26 .promise h2, .t26 .promise h3, .t26 .cta h2, .t26 .pt h3 { color: #fff; }
+.t26 .eve .lead { color: #CFE3D0; }
+.t26 .promise .lead { color: #D3DCF5; }
+.t26 .cta p { color: #D6E0F7; }
