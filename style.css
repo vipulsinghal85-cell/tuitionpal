@@ -841,3 +841,12 @@ details.cmpwrap[open] > summary::after { content: none; }
   .t26 .tuit .row { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
   .t26 .tuit .calpic { position: sticky; top: 110px; padding-top: 96px; }
 }
+.t26 .spk .phone { max-width: 300px; }
+.t26 .spk26 { position: relative; aspect-ratio: 1 / 1; max-width: 480px; width: 100%; margin: 0 auto; }
+.spk-sir { position: absolute; left: 12%; bottom: 0; width: 78%; height: auto; -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); mask-image: linear-gradient(to bottom, #000 82%, transparent 100%); filter: drop-shadow(0 24px 24px rgba(58,30,6,.18)); }
+.spk-bub { position: absolute; left: -2%; top: 4%; width: 44%; z-index: 2; animation: h26bob 5s ease-in-out infinite alternate; }
+.spk-bub img { width: 100%; height: auto; display: block; filter: drop-shadow(0 14px 16px rgba(58,30,6,.18)); }
+.spk-bub span { position: absolute; inset: 18% 10% 30% 12%; display: grid; place-items: center; text-align: center; font-weight: 900; font-size: clamp(16px, 2vw, 22px); line-height: 1.15; color: #14264F; rotate: -4deg; }
+.spk-abc { position: absolute; right: -2%; top: 10%; width: 26%; height: auto; animation: h26bob 6s ease-in-out infinite alternate; animation-delay: -2s; filter: drop-shadow(0 14px 16px rgba(58,30,6,.18)); }
+.spk-book { position: absolute; right: 0; bottom: 6%; width: 28%; height: auto; z-index: 2; animation: h26bob 5.5s ease-in-out infinite alternate; animation-delay: -1s; filter: drop-shadow(0 14px 16px rgba(58,30,6,.18)); }
+@media (prefers-reduced-motion: reduce) { .spk-bub, .spk-abc, .spk-book { animation: none; } }
