@@ -780,3 +780,18 @@ details.cmpwrap[open] > summary::after { content: none; }
 .o-blocks { left: -4%; top: 82%; width: 15%; }
 .h26-bubble { right: -2%; bottom: -2%; }
 @media (max-width: 900px) { .o-paper { left: -2%; } .o-abc { left: 0; } .o-h2o { right: 0; } .o-books { right: 0; } .o-blocks { left: 0; } }
+
+/* Story order: colours by band class */
+.t26 main > section.bg-g { background: #CFE3D0; }
+.t26 main > section.bg-s { background: #F4C98A; }
+.t26 main > section.bg-w { background: #FFFFFF; }
+.t26 main > section.bg-n { background: #14264F; }
+.t26 main > section.bg-g .gw { color: #E3EFE3; }
+.t26 main > section.bg-s .gw { color: #FBE0B5; }
+.t26 main > section.bg-w .gw { color: #EEF4EE; }
+.t26 main > section.bg-n .gw { color: #1C3366; }
+.t26 section.bg-s .kicker, .t26 section.bg-s.why .kicker { color: #14264F; }
+.t26 section.bg-w .trio li, .t26 section.bg-w .pains .notes > div, .t26 section.bg-w.pains .notes > div, .t26 section.bg-w .sg, .t26 section.bg-w .dsteps li { box-shadow: 0 10px 24px rgba(20,38,79,.07); outline: 1px solid #E3ECE3; }
+.t26 section.bg-g .steps li:nth-child(odd) img { background: #FFFFFF; }
+.t26 section.bg-g .steps li:nth-child(even) img { background: #F4C98A; }
+.t26 section.bg-g .steps p { color: #2E3D5C; }
