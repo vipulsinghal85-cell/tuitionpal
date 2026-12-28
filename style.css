@@ -983,3 +983,16 @@ details.cmpwrap[open] > summary::after { content: none; }
   .t26 .gw { top: 10px; right: 4%; font-size: clamp(84px, 24vw, 120px); }
   .t26 main > section.three { padding-top: 0; }
 }
+
+/* Phones: the teacher photo sits right above the buttons, so every tap shows the change */
+@media (max-width: 900px) {
+  .mt-copy { display: contents; }
+  .mt-grid { gap: 0; }
+  .mt-copy h2 { order: 1; } .t26 #teachers .mt-copy .lead { order: 2; margin-bottom: 14px; }
+  .mt-stage { order: 3; max-width: 300px; margin-bottom: 14px; }
+  .mt-ctrl { order: 4; gap: 6px; margin-bottom: 8px; }
+  .mt-cap { order: 5; margin-top: 6px; font-size: 19px; text-align: center; }
+  .mt-lab { width: 62px; font-size: 13px; }
+  .mt-ctrl button { font-size: 14px; padding: 6px 11px; }
+}
+@media (max-width: 440px) { .mt-ctrl[data-g="s"] .mt-lab, .mt-ctrl[data-g="b"] .mt-lab { width: 100%; } }
