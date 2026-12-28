@@ -869,3 +869,23 @@ details.cmpwrap[open] > summary::after { content: none; }
   .t26 .spk26 .spk-bub { left: 0; top: 0; width: 40%; }
   .t26 .spk26 .spk-bub span { font-size: 14px; }
 }
+
+/* Speaking: heading beside Sir and the phone, features as cards */
+.spk-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.spk-top .sechead { margin: 0; }
+.t26 .spk-top .spk26 { margin: 0 0 0 auto; }
+.spk-cards { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.spk-cards > li { background: #fff; border-radius: 20px; padding: 18px 20px; box-shadow: 0 10px 22px rgba(58,30,6,.08); font-size: 16.5px; line-height: 1.5; }
+.spk-cards > li > i { display: block; font-style: normal; font-size: 26px; line-height: 1; margin-bottom: 8px; }
+.spk-cards > li > b { color: #14264F; }
+.spk-cards > li.tall { grid-row: span 2; }
+.spk-cards > li.wide { grid-column: span 2; }
+.t26 .spk-cards > li.soon { margin: 0; background: #FFF4C2; border: 2px solid #F59E0B; }
+.spk-cards .sub { margin: 10px 0 0; padding-left: 18px; }
+.spk-cards .sub li { margin: 6px 0; font-size: 15.5px; }
+@media (max-width: 900px) {
+  .spk-top { grid-template-columns: 1fr; }
+  .t26 .spk-top .spk26 { margin: 0 auto; }
+  .spk-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) { .spk-cards { grid-template-columns: 1fr; } .spk-cards > li.tall { grid-row: auto; } .spk-cards > li.wide { grid-column: auto; } }
